@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T05:28:01Z",
+ "generatedAt": "2026-12-17T12:45:15Z",
  "feedCount": 31,
  "topics": {
   "models": "モデル",
@@ -13,6 +13,1223 @@
  },
  "brief": null,
  "articles": [
+  {
+   "id": "06c0a9e93c30",
+   "region": "global",
+   "topics": [
+    "models",
+    "products"
+   ],
+   "title": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations",
+   "titleJa": "Googleが高度なサイバーセキュリティオペレーション向けAIモデル「Gemini Titanium」を発表",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "Infosecurity Magazine",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUDFqbzNfcldUSG52UzlfMkpJOGk3dzRtRkF3VmQwUkZ3N0tJanVrRDI0MEZQWEtiTUJmQmJJa0tMNm8zRjN4dlRhbXN5dVdlbWZtdFFjTTh4TGVKaDFmRThBMWZNM2VtNmFMb0VCcGVpMC1LRm43bkZseGYtNF85Qg?oc=5",
+   "image": "",
+   "published": "2026-12-17T12:30:00Z",
+   "weight": 1
+  },
+  {
+   "id": "ece37cb9f489",
+   "region": "global",
+   "topics": [
+    "models"
+   ],
+   "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+   "titleJa": "OpenAIの「動的奇妙な機械プログラミング」により、AIはリアルタイムでサイバー攻撃に適応できます",
+   "summary": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script faile…",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+   "image": "",
+   "published": "2026-12-17T12:03:01Z",
+   "weight": 2
+  },
+  {
+   "id": "f4ca3f8ba477",
+   "region": "global",
+   "topics": [
+    "general"
+   ],
+   "title": "Open models had a moment this year: Here's what you need to know about them.",
+   "titleJa": "今年はオープンモデルが注目を集めました。ここでは、オープンモデルについて知っておくべきことをご紹介します。",
+   "summary": "Experts explain why open models don’t work quite like open source software.",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg",
+   "published": "2026-12-17T12:00:05Z",
+   "weight": 2
+  },
+  {
+   "id": "4b6a0484d692",
+   "region": "global",
+   "topics": [
+    "policy"
+   ],
+   "title": "Vanderbilt Poll finds economic anxiety rising amid bipartisan agreement on AI regulation, grocery tax elimination",
+   "titleJa": "ヴァンダービルト大学の世論調査によると、AI規制や食料品税の廃止に関する超党派の合意の中で、経済的不安が高まっていることが判明",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "WBIR",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNSDh6LWhZbXFBYWFyZkZpUjlZRzhJQnlRMXNzN3A5VWlCTTZaanlhbmZ3Xy1qZXJRbXRncFpiMnVId3BUc3ZFSnBjMmdhQ3FlV0R4Q01XZzBJdlZ2MkFkNGNka0E0ZEpGWHJwbFF0a1B2Vm40Q3VESGI3NzhKdmRtdE5PLUhYenVWWGpTUGY2X3l1aTM3ay1HTjlKbWZlSE9SRlFHQWlHX1c0cU56cUZzcnN4LUlyTUNhSUs2cjlXbDQtcmZaOG9rY0p3U2NabWN1aXZCai1GWHRxb0x1LWhYSG13TUxJZHQySkVXc2lwUzVtMzdVanBHT2w5eHZLODB1bzd2bHhlZjFraHJtZUZhMkpWdjE?oc=5",
+   "image": "",
+   "published": "2026-12-17T12:00:00Z",
+   "weight": 1
+  },
+  {
+   "id": "94b2f449fc51",
+   "region": "global",
+   "topics": [
+    "models",
+    "media",
+    "products"
+   ],
+   "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
+   "titleJa": "Googleが音声およびビデオ通話用のGemini Live 1とGemini Live Duplex 1をリリース",
+   "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video, and its own speech in parallel. According to Artificial Analysis, that puts the model in first place…",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
+   "image": "",
+   "published": "2026-12-17T11:56:38Z",
+   "weight": 2
+  },
+  {
+   "id": "b5547fd7f169",
+   "region": "global",
+   "topics": [
+    "general"
+   ],
+   "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+   "titleJa": "怒りのクリックを狙って有名人に関する偽のAIゴシップを投稿するナイジェリアのクリエイターたち",
+   "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "WIRED",
+   "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+   "image": "https://media.wired.com/photos/6b218a392d32475e8875ca1e/master/pass/culture_fake_celebrity_gossip_ai.jpg",
+   "published": "2026-12-17T11:45:00Z",
+   "weight": 2
+  },
+  {
+   "id": "8fcf044de5fa",
+   "region": "global",
+   "topics": [
+    "products"
+   ],
+   "title": "Four States Seek Court Order to Stop Unsafe AI Model Releases",
+   "titleJa": "4つの州が、安全でないAIモデルのリリースを停止するよう裁判所に命じるよう求める",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "The Mac Observer",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFN1X0pFMko1bENLeVBqNkFyRnNsUFNzclZTUlRIUGJlQlh6MVJXZXZXLXhGbEgxbGx2MF9COFJCWGdQbnJSRGFNQlJFWjd2MWxlcGVlc2gzd1lKS2JTUkM0UVgxbGZWeVNiSDhPSWhyNi02N2JCbFhQQ19wellBN2s1Z3lOYkNlUk11NzZZY19PeFE4ZExRWGwtWQ?oc=5",
+   "image": "",
+   "published": "2026-12-17T11:36:15Z",
+   "weight": 1
+  },
+  {
+   "id": "bd6d81ed9b3c",
+   "region": "japan",
+   "topics": [
+    "models",
+    "media",
+    "products"
+   ],
+   "title": "グーグル、見る・聞く・話すを同時にできる「Gemini Live Duplex 1」",
+   "titleJa": "グーグル、見る・聞く・話すを同時にできる「Gemini Live Duplex 1」",
+   "summary": "Googleは16日(米国時間)、リアルタイムの音声・映像による対話モデル「Gemini Live Duplex 1」と「Gemini Live 1」を発表した。Google AI StudioおよびLive Interactions APIで提供開始し、モバイル版Geminiアプリの「Gemini Live」にもGemini Live 1を導入する。",
+   "summaryJa": "Googleは16日(米国時間)、リアルタイムの音声・映像による対話モデル「Gemini Live Duplex 1」と「Gemini Live 1」を発表した。Google AI StudioおよびLive Interactions APIで提供開始し、モバイル版Geminiアプリの「Gemini Live」にもGemini Live 1を導入する。",
+   "lang": "ja",
+   "source": "Impress Watch",
+   "url": "https://www.watch.impress.co.jp/docs/news/2165822.html",
+   "image": "",
+   "published": "2026-12-17T11:24:51Z",
+   "weight": 1
+  },
+  {
+   "id": "6f1bf05da1b8",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "人手不足の建設現場を、生成AIで支える。AI CROSS社、長崎の建設会社・亮への支援を開始",
+   "titleJa": "人手不足の建設現場を、生成AIで支える。AI CROSS社、長崎の建設会社・亮への支援を開始",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "デジコン",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBweGVJMm5ETVdHSVJ2eWliUFJrZ0xtVjU3RXlZLU0xckZvOU9JZnN3VDlHMnRJRVk4RnR6YWRFMVRua0VrdmctclRPU3lFUjMzV0pz?oc=5",
+   "image": "",
+   "published": "2026-12-17T11:24:28Z",
+   "weight": 1
+  },
+  {
+   "id": "2f3bb2540019",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "YouTubeでAI動画の収益化停止相次ぎ クリエイターに不安広がる",
+   "titleJa": "YouTubeでAI動画の収益化停止相次ぎ クリエイターに不安広がる",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "X",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zZ0dfUmhRUUFySEpqLWZ3SmNxekFlMk1Wcm80elpTdkhRdlJKNjVDWlFQdktSMGYyYUZMM3d4ZEtkVWExV3o1QV9kSkZ4ZlU0T0dhM0Jpaw?oc=5",
+   "image": "",
+   "published": "2026-12-17T11:10:12Z",
+   "weight": 1
+  },
+  {
+   "id": "d66b85da6d55",
+   "region": "global",
+   "topics": [
+    "general"
+   ],
+   "title": "Eurostat: Nearly half of the people in the EU use generative AI",
+   "titleJa": "ユーロスタット：EUの人口の約半数が生成AIを使用",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "The Sofia Globe",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTXFLbE91V3FHdnd6LUxFM2dpa1lpbkFvblcxT1BQbmpzanQ1eDA3dWQta2NCMjdrODdSYTFpdkluOFBSUjM0d1NvY2ZaNHo5UnBOa0JBTUxhdDZMbVd3dEY2cTFpYzMtWHp0ZVNNald5aVR1cUhGYzR6c3dBTjBnSHhqSjlfNFRlemp4NEVNUVhkbk14dk9SNzYwQl9KUQ?oc=5",
+   "image": "",
+   "published": "2026-12-17T11:09:45Z",
+   "weight": 1
+  },
+  {
+   "id": "528e7faea1ad",
+   "region": "global",
+   "topics": [
+    "models",
+    "products"
+   ],
+   "title": "Google unveils Gemini Titanium cybersecurity AI model",
+   "titleJa": "GoogleがサイバーセキュリティAIモデル「Gemini Titanium」を発表",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "Türkiye Today",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS3BBNXllUkRTaXZKTXo3eFFvN1ZTX2oxZHN6VHVmaFRrTXBEMElkWU94NG02YlpFSzcxMVpoeUZBeFVRekhpbVI4RmF1cFFwUDJKRzc4bndLZU4ydnNuOG5pX1ZhWmIyam5hV3dWR2dRWXV5dGRKVmRDTXQxRjJqaUZTRFF5OFVBTC1rNk5kSHZGZlR6QndxdEZBT1M3Zk1O?oc=5",
+   "image": "",
+   "published": "2026-12-17T11:09:16Z",
+   "weight": 1
+  },
+  {
+   "id": "b4d8c783287d",
+   "region": "global",
+   "topics": [
+    "general"
+   ],
+   "title": "Adobe adds an off switch for generative AI in Photoshop and Lightroom",
+   "titleJa": "AdobeがPhotoshopとLightroomに生成AIのオフスイッチを追加",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "Gagadget.com",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEZENlJVck5CTFYyVHdRVHQ1SGJEZVZlRmhUb3ItUVlPbXV3Tnh2YmVCZGlQUktWTy1XSTFiMTd4YnBqU1c3clZYaHMtTGRsMXljTXNuTTJtaHYyWWZDNGFlQ0RHQmc4SHR3aU9FZlc0Qk5tWVRCaDlzb0E0SGhfU2hSR1dXbnFWRXJXS2Zlc3FISzdJemZrWlJYUG9NWGJ2V3hV0gGoAUFVX3lxTE5yRFpfWGFFc0lNcFBhVTNJR0lkTGFCNmdXZmo2ZUFxb1RMdzNMcmFjVHBYX2R2NHZIQ251YWxITTR6SXpFNTY2RnpuTkh5MVlzb3Y5Vk53bHlhOF8xZER2SWFQVmVjS2tpQUZIYnNhQ3VKSVh0RTkzSGoyNWRYM0NuS2YwNDFuNWhxYVlKNU83VkttdEJoVWJjUEpfalM3Z2sxcVMwMDhweA?oc=5",
+   "image": "",
+   "published": "2026-12-17T11:05:29Z",
+   "weight": 1
+  },
+  {
+   "id": "1d35debe709c",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "AI終末論、シリコンバレーから政界・宗教界へ拡大",
+   "titleJa": "AI終末論、シリコンバレーから政界・宗教界へ拡大",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "디지털투데이",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX2VVNGE3eU5BNnFMdG9ITGZqdGU5YTV5LVhITXlZYnhMQ2gxRGxQOF9hUWhLTk1peF9icXlPRXZxbzAxcmpDcTU1M2xTWXEyY0t3UVBidGRyeGFWVFFrZzEzLWNlcVpLUVFDYVFTbl82WTJKUEJjVG5IaGxUbHBzRVpyYkR5RlVxc2dRXzNXY0l5SEVqMEtRR1dRVXZnRXNtblk3NGNVTjZrYmJqZFJKVlg3NHBiQWxpM1BHaWJVTmYwWGFxOFUyLU1kMHpjeG1IaW9JX0dR?oc=5",
+   "image": "",
+   "published": "2026-12-17T11:02:00Z",
+   "weight": 1
+  },
+  {
+   "id": "a26f80ed764c",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "建設・不動産の6割が生成AIを導入。それでも7割が「情報が埋もれて見つからない」経験",
+   "titleJa": "建設・不動産の6割が生成AIを導入。それでも7割が「情報が埋もれて見つからない」経験",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aSkxSMGt1SVVyd2h3b3ZtMm43UzV3MEhJV0hrM2huT3NGM19tLUF1RG9CWGlSZEJfWllHbmxuUmZMcFVIbXAyYkxkc3Q5Z0ZOVVRxZGdGSGhCYXZ3bTdIeVFDTkhyNmpQ?oc=5",
+   "image": "",
+   "published": "2026-12-17T11:00:31Z",
+   "weight": 1
+  },
+  {
+   "id": "88e9463c232b",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "アイティメディア、生成AIに引用されやすい記事広告「AEOタイアップオプション」を月10万円から提供 - media-innovation.jp",
+   "titleJa": "アイティメディア、生成AIに引用されやすい記事広告「AEOタイアップオプション」を月10万円から提供 - media-innovation.jp",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "media-innovation.jp",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02eF9xeDVvTUxUS3ZnVGVYczlKbTE4ZEdGWXpmSEhMZkVCa3U4cmpmRzFNMWtkR1lWYm4zeHdEMFQ1R0VEZE5GZlJINWxFZEZjTXF5ank5OG1ZOFhNbWJISTdOUTFxRWtwZ3c?oc=5",
+   "image": "",
+   "published": "2026-12-17T11:00:03Z",
+   "weight": 1
+  },
+  {
+   "id": "d5c82db77931",
+   "region": "global",
+   "topics": [
+    "business"
+   ],
+   "title": "OpenAI says AI model has proved decades-old math conjecture carrying $1 million prize",
+   "titleJa": "OpenAIによると、AIモデルが100万ドルの賞金が懸かる数十年前の数学の予想を証明したとのことです。",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWHRnV3czWGl1eTQ4WTRLWktYaFdqZmJRdm9jemVsLW5EZlFCQ1VGNHFmTmxMc1hkbU5YOHVEazZYb08xbVRCQUxLRnlXb2E2MWFqb3pDbHZuRlNJY3dZNnlYeEctQlZrMVhGX2F5NjdybnZRSTlmRXY4bDdQX1FOMS1OdnRsYlRmNEp1Z1oxV3VERS1KN1lLSHlhc1BrS0duVE96dUVkdnlWRTUzdXp3d0NNZWh0d3Jpd01lbU03T0xHUlluVlhUejREOWVIeEZIWEE?oc=5",
+   "image": "",
+   "published": "2026-12-17T10:52:25Z",
+   "weight": 1
+  },
+  {
+   "id": "205bca750f3d",
+   "region": "global",
+   "topics": [
+    "models",
+    "business"
+   ],
+   "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+   "titleJa": "Googleが10億ドルを支払い、FTCとのプライバシーに関する和解を受けて、ついに学校がAI検索をオプトアウトできるように",
+   "summary": "Google is paying $1 billion in an FTC settlement, the largest penalty ever for violating children's online privacy rules in the US. The company will now let schools and parents choose an AI-free version of Google Search. The FTC also alleges that Google activated the Gemini chatb…",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
+   "image": "",
+   "published": "2026-12-17T10:49:51Z",
+   "weight": 2
+  },
+  {
+   "id": "c9a9c16959ff",
+   "region": "global",
+   "topics": [
+    "media",
+    "hardware"
+   ],
+   "title": "Lumana, NVIDIA and Carrefour combine for real-time AI video intelligence in retail stores",
+   "titleJa": "Lumana、NVIDIA、カルフールが提携し、小売店舗向けにリアルタイムのAIビデオインテリジェンスを提供",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "Inavate",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbXpmRXh3UW1pT0FqN0J3QzhuWnE4dG1xeUFNMUZfUjhqalk5cHJVXzFWNnpmNy1WMVFuUE5jaFhxVUJ2SWVNLVhvb2EyQ2ljb0dCTHkxV1J6enN2aFU3WVlkTzFPTGJ2UXJCbmtXNlVmUmZ2TUtHck1QaHRPaUw0MTFCaFVqcUt3bThINmdhMlFGVWhxYzBFR2hLNUNWQlp1eVh0Vkh2aTVvWUt4ZlZUb0lpY01PS3VyOHUyakExQUZjUUc1SW9CbWhSVXg?oc=5",
+   "image": "",
+   "published": "2026-12-17T10:45:35Z",
+   "weight": 1
+  },
+  {
+   "id": "7a9f0c92baa2",
+   "region": "global",
+   "topics": [
+    "models",
+    "products"
+   ],
+   "title": "Google Launches Gemini Titanium AI Model for Cybersecurity",
+   "titleJa": "Googleがサイバーセキュリティ向けAIモデル「Gemini Titanium」をリリース",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "ForkLog",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0ZOa0tFajd4bEhYdGN6UW05WWZKU1FiSTBhRU5XeWFKNmRDZTQ1V29sY1lINmNRMkc0UExzZXB1Z2JxUl90cDBWNVNMOEpjZHVFY2N3MHE2T1ZMSGNKRU1Zbi1LYjB1RjNCeWMyc2dBN1M5eTdFMk9hZzFIMkRiZHdBYUVWM3JObFE?oc=5",
+   "image": "",
+   "published": "2026-12-17T10:42:49Z",
+   "weight": 1
+  },
+  {
+   "id": "56958d831f8e",
+   "region": "global",
+   "topics": [
+    "general"
+   ],
+   "title": "Adobe will allow Photoshop and Lightroom users to turn off generative AI if they want",
+   "titleJa": "Adobeは、PhotoshopとLightroomのユーザーが希望する場合、生成AIをオフにできるようにする",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "TechRadar",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOERmSUVaZXBGN25rSDJYek80Y2dqYzV1MThyaUJ3WXVzOWdTYTY1UlJTT3V2UUo4Y2c0b3d5R2dYaE5ka2d6cEhtOUVzbks4Tmdoc1k1YlFmMHZuWGduU2JRX3pBSVFUaU53SkhEa0hBZld6S3AxVU1WcjlhVkJxX0Vha1U4U3Z1dUhoYVA1dmhiVjY1Zl9wU3JLQTl3dUVjYlpIUk1YMGhjUlQxSlJyZl9pdThBZw?oc=5",
+   "image": "",
+   "published": "2026-12-17T10:32:36Z",
+   "weight": 1
+  },
+  {
+   "id": "7e65d0421c9f",
+   "region": "global",
+   "topics": [
+    "policy"
+   ],
+   "title": "Martinsville School Board adopts its first AI policy",
+   "titleJa": "マーティンスビル教育委員会が初のAIポリシーを採択",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "Martinsville Bulletin",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOakxTelBxb1AwSUprQldwNzc0MWZ0YlVuQVNfYUN4Mm8ybWxNVFl4TkZaLVVBVE9QanVyb2IwbDY1Y1FVOW5rQnF5WUtqdkZ0QWQ2ZmdsNEJjWFZ3SGc2SWZKN0lfdzVZREtscUFUZS0yX1JWTS14ekUxR0M0MVdzcmx4ZGtsRnBWQzJYQ21lNkFlN0pJaDRiWk5XRXpWNWV5alJteUxyM0gtYURM?oc=5",
+   "image": "",
+   "published": "2026-12-17T10:30:00Z",
+   "weight": 1
+  },
+  {
+   "id": "c72a22ae8aa7",
+   "region": "global",
+   "topics": [
+    "business",
+    "policy",
+    "hardware"
+   ],
+   "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+   "titleJa": "報道によると、台湾のパイプラインを通じて12億ドル相当のNvidia Blackwell Ultraチップが中国に密輸されているという。これらのチップは輸出禁止の対象となっている。",
+   "summary": "Internal US documents show that a smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan, including Nvidia's Blackwell Ultra processors, which were subject to a strict export ban. According to the reports, the US Commerce Department under Howar…",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+   "image": "",
+   "published": "2026-12-17T10:27:01Z",
+   "weight": 2
+  },
+  {
+   "id": "20dee3d3cb3a",
+   "region": "global",
+   "topics": [
+    "business",
+    "policy",
+    "hardware"
+   ],
+   "title": "CREATE AI Act Passes House: Free AI Compute Tier Has No Hour Count or Funding Figure",
+   "titleJa": "CREATE AI法案が下院を通過：無料のAIコンピューティングティアに時間数や資金調達額の制限なし",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "Tech Times",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVWRxUFNack9ZY1RsWkhIc1pwNzI4czdWdmwtdERNNExlTThPMmFFM096Z3c1WmV4MklwUll4VkdmZVhIZkFTVEZHYnNjODBhbldUWFYwY2Q2NjNrRTJtdmZCYzBZVzd5dFNiMFJPMXVGZDJ0QnZVUDViOHhmbG9UUXo5YTYyZGNNZzYzOEJtRGNvd3ZJX1VuLWJ6Ym4xc29vRVFXSnpjaGJZQ0NyS2taREtsWUxabUZyakNPZjYxRFZMcmR3a3IzLVBpS2xQMGdZ?oc=5",
+   "image": "",
+   "published": "2026-12-17T10:05:24Z",
+   "weight": 1
+  },
+  {
+   "id": "d249883cb5a3",
+   "region": "global",
+   "topics": [
+    "general"
+   ],
+   "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+   "titleJa": "これらのカップルセラピストは、人間関係の葛藤を解決するためにAIを活用しています",
+   "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "WIRED",
+   "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+   "image": "https://media.wired.com/photos/6b231292e9f5edbd1c777042/master/pass/AI-Therapist-Culture.jpg",
+   "published": "2026-12-17T10:00:00Z",
+   "weight": 2
+  },
+  {
+   "id": "3286a10169cf",
+   "region": "global",
+   "topics": [
+    "business",
+    "products"
+   ],
+   "title": "Physical Intelligence Unveils π1 Robot AI Model, Raises $1.5B at $20.6B Valuation",
+   "titleJa": "Physical Intelligenceがπ1ロボットAIモデルを発表、206億ドルの評価額で15億ドルを調達",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "AI Insider",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDZrdEo2ZE9Tc2VaY3kzaTRWNHlJX1M5dnhFVTNSUF9VZmpfOWUtSEJqZUhuWTNyU1JaaE5JM2NoN0c5b3p4SWFBUnktaHpucFRaa3E3WTRCODZmYm1Id0c1SDZoTnpsT0ZOdXZDNXRoakJmX0FHWWpuenc0YlQyU0ZreGxGMGpNT1kzZG1rQXFHMzlxZjZTem50WjE5TE9nUXRwbXZ1bUFzcXBaQlNlZG85LUJSNXQwN09XSXFR?oc=5",
+   "image": "",
+   "published": "2026-12-17T09:58:29Z",
+   "weight": 1
+  },
+  {
+   "id": "3a461328d550",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "AIに関する法的枠組みを、持続可能な農業慣行へと転換する。",
+   "titleJa": "AIに関する法的枠組みを、持続可能な農業慣行へと転換する。",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1luSVRQajZJdlFXWU52TFNQR0xJMmZFVWlMbC1WNVJjc0lPVlVtMXROOVF6emlQc0NHUnFVOXFCTjFnOWVvSE84R28tWUgxZndHMmdkMHlDSWhTMGFRbFJtN3ZJbW9lTi14eTZ0d2hYSjFWV09YNldTTUtPMzhKYjVwbUE0aWtlTnVFbFVTcnhVX0VS?oc=5",
+   "image": "",
+   "published": "2026-12-17T09:57:36Z",
+   "weight": 1
+  },
+  {
+   "id": "1e2933966fe8",
+   "region": "global",
+   "topics": [
+    "general"
+   ],
+   "title": "AI model flags chemotherapy benefit in intermediate-risk breast cancer",
+   "titleJa": "AIモデルが、中等度リスクの乳がんにおける化学療法の有効性を指摘",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONXdhZGNSdXNsbGVlTTAtdXUyWmwwMFE3NGdFaVZMeGpBd21OWEROeVZKWkI2YjY1bWtRRjQ4cVZiSWJWVnMwWFI2TUl6S1RBN2ZKVW1GbEdXdk51a0FaenYwS2FzUEdIazVNXzRHbUY3NEZqdE5RVzZ0YkZEVTJ0Q19sbnI4RkVxbU5FOGJMODUwNFF6cHlrM2w5OA?oc=5",
+   "image": "",
+   "published": "2026-12-17T09:41:40Z",
+   "weight": 1
+  },
+  {
+   "id": "7cd4eaa9f5b9",
+   "region": "global",
+   "topics": [
+    "products"
+   ],
+   "title": "These 10 charts show what changed in AI in 2026",
+   "titleJa": "2026年のAIの変化を示す10のチャート",
+   "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and c…",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "image": "",
+   "published": "2026-12-17T09:40:09Z",
+   "weight": 2
+  },
+  {
+   "id": "668e4f822607",
+   "region": "global",
+   "topics": [
+    "media",
+    "products"
+   ],
+   "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+   "titleJa": "MetaがAIモデル「Muse Video 2」と「Muse Image 2」をリリース",
+   "summary": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder.",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+   "image": "",
+   "published": "2026-12-17T09:33:28Z",
+   "weight": 2
+  },
+  {
+   "id": "3c8812f01948",
+   "region": "japan",
+   "topics": [
+    "agents",
+    "research",
+    "products"
+   ],
+   "title": "使い込むほど成長するAIエージェント「Hermes Agent」の公式スマホアプリ「Hermes Mobile」が登場",
+   "titleJa": "使い込むほど成長するAIエージェント「Hermes Agent」の公式スマホアプリ「Hermes Mobile」が登場",
+   "summary": "オープンソースのAIエージェント「Hermes Agent」を開発するNous Researchが、iOSおよびAndroid向けの公式アプリ「Hermes Mobile」を公開しました。スマートフォンからAIエージェントに仕事を依頼したり、PCで進めていた作業を外出先で引き継いだりすることが可能です。",
+   "summaryJa": "オープンソースのAIエージェント「Hermes Agent」を開発するNous Researchが、iOSおよびAndroid向けの公式アプリ「Hermes Mobile」を公開しました。スマートフォンからAIエージェントに仕事を依頼したり、PCで進めていた作業を外出先で引き継いだりすることが可能です。",
+   "lang": "ja",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261217-hermes-agent-mobile-app/",
+   "image": "",
+   "published": "2026-12-17T09:27:00Z",
+   "weight": 1
+  },
+  {
+   "id": "5a0f7664d20b",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "CTCが挑む、生成AI×音声の社会課題 －新サービス「JVOXPRO」で実現する、権利クリアなAI音声活用｜日本俳優連合×CTCが取り組む、声優の権利保護と生成AI共生モデル - Key Technology ｜CTC - 伊藤忠テクノソリューションズ - CTC",
+   "titleJa": "CTCが挑む、生成AI×音声の社会課題 －新サービス「JVOXPRO」で実現する、権利クリアなAI音声活用｜日本俳優連合×CTCが取り組む、声優の権利保護と生成AI共生モデル - Key Technology ｜CTC - 伊藤忠テクノソリューションズ - CTC",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "CTC - 伊藤忠テクノソリューションズ",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BUEcwUFk5eHBFSjJWYVQ3VlpNcVFjQ0lGWHV3anFmNVVQa08tV1Z5LUFhcGlocTJQZ2QwMUlTMVdORnVpXzZDbFRUQWppU0pVN19Hd1M1OUdYc0xxS2NfcGNwOHl5UHFPZ3JRWHZVMEVKckxYM0hXZW5n?oc=5",
+   "image": "",
+   "published": "2026-12-17T09:18:49Z",
+   "weight": 1
+  },
+  {
+   "id": "4aa0272f58e6",
+   "region": "global",
+   "topics": [
+    "general"
+   ],
+   "title": "AI Model Classifies Early Knee Osteoarthritis in Two-Center X-Ray Tests",
+   "titleJa": "AIモデルが2施設でのX線検査で早期膝関節症を分類",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObi1GckFYNFdTYlYwNzdBVjktWUJ5T0RNWTRjVF9vNWNrY21RMlpyWENZbE5JT1dCRVVFUDRLQ2RoVlVHMGNoa3hScDJsRUJQTDV4cXZTQzg1amJRTnBMRHVHa2dKVWdsRVZkaF9BRWdITEtoczI3TWVaU2cwTzNjekZzbGZNaDVZRU9MbWlZVUc5aE83RUVoVmFFS3o?oc=5",
+   "image": "",
+   "published": "2026-12-17T09:11:36Z",
+   "weight": 1
+  },
+  {
+   "id": "2eadf30e2f11",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "「AIによる解雇禁止」をEUが提案：日本ではAI失業の前に新卒採用の減少と選考の不透明さを問うべき？ #エキスパートトピ",
+   "titleJa": "「AIによる解雇禁止」をEUが提案：日本ではAI失業の前に新卒採用の減少と選考の不透明さを問うべき？ #エキスパートトピ",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcktfQXV6QWVhUXNaVnF2eEgzNVhxTmZyWDNtam9VSWZjMUplTzBSVktra1JkT0tpMEk0REoydEJsd2hpcDEtV0YtYVlnaG5aUGRTTHg0NlpoTExwTlVYb2IxbEVuNWZ3c21aaVBUSzE3bzU1d1VfNEswNklNVU5OcTdGZjZuRVRx?oc=5",
+   "image": "",
+   "published": "2026-12-17T09:03:48Z",
+   "weight": 1
+  },
+  {
+   "id": "2544faf29e31",
+   "region": "japan",
+   "topics": [
+    "models"
+   ],
+   "title": "アドビ、AIアシスタントとの連携を強化 Museで画像編集、Claudeでは直接の微調整も可能に",
+   "titleJa": "アドビ、AIアシスタントとの連携を強化 Museで画像編集、Claudeでは直接の微調整も可能に",
+   "summary": "アドビは、MetaのMuse、Microsoft Copilot、AnthropicのClaudeとの連携を拡大。AIアシスタントを通じて、画像編集やPDFの作成・加工などを行える機能を強化します。",
+   "summaryJa": "アドビは、MetaのMuse、Microsoft Copilot、AnthropicのClaudeとの連携を拡大。AIアシスタントを通じて、画像編集やPDFの作成・加工などを行える機能を強化します。",
+   "lang": "ja",
+   "source": "ASCII.jp",
+   "url": "https://ascii.jp/elem/000/004/461/4461945/?rss",
+   "image": "",
+   "published": "2026-12-17T09:00:00Z",
+   "weight": 1
+  },
+  {
+   "id": "ae6530728190",
+   "region": "japan",
+   "topics": [
+    "media",
+    "products"
+   ],
+   "title": "テンセントが画像生成AI「Hy Image3.5」を発表、前世代比で総合性能3割超向上",
+   "titleJa": "テンセントが画像生成AI「Hy Image3.5」を発表、前世代比で総合性能3割超向上",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0ekZ5VFp3cW16TmNwekpycE1ZQWIyU0hMQ3V4cEsxYWpfR0tuOXQxenhxdjFBeHY1MDIwT3RnMVE5RkFveXUyclpZbGZueWxoQ2sydnlYNXRKN1E1VjlhYkZTUWZWbERXQXdHM21KRV8?oc=5",
+   "image": "",
+   "published": "2026-12-17T08:54:31Z",
+   "weight": 1
+  },
+  {
+   "id": "794a54095d13",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "シュファ「ろくでもない人生」怒り…AI合成写真に事務所が法的対応へ",
+   "titleJa": "シュファ「ろくでもない人生」怒り…AI合成写真に事務所が法的対応へ",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWWxkTVl6X2JRT2ZFZ3BtVENUZjNCbGhzc0VLdlczNnh4NWFVU291OVY4Z1ltTzFuTW14NFRTZDl5dWd3ZXE3X3gyN3BQRXBPYmpPbTQyV1ZpWGNBSXUyc2ZGb1ZKazIyM2dOeXAtS2tFVDZZbEI4SEUxaGJUQl80ZDlMT2JhRkk?oc=5",
+   "image": "",
+   "published": "2026-12-17T08:51:00Z",
+   "weight": 1
+  },
+  {
+   "id": "0d6a2a27cb1f",
+   "region": "global",
+   "topics": [
+    "general"
+   ],
+   "title": "Adobe Adds a Switch to Turn Off Generative AI in Photoshop and Lightroom After Photographer Pushback",
+   "titleJa": "Adobe、フォトグラファーからの反発を受け、PhotoshopとLightroomで生成AIをオフにするスイッチを追加",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "AI Insider",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdlVzMFNsbjJ6M1pGR0o5d1dqSHVIbHMwNzBqMHd4bnFETmFRdGZoOEh1dWlGbThJd0RhSkNROUhleGZKUWFZakdQRVB3Q1F2b2RnTE9ZcXdtbVI4VWhibWRhdWZQaDkzcmRZbmlyM1g3WVhzRm9Md0pMbGRORy1mME9LalNrblZuYjRnVXd2OHhlcENqSzdBeFkxM0JSUzZ5Q0ZOSHVPbGczeFBSU0pXUXdaazNKSWhJeDdYZ216cFFIbXdGTG80MmE5TFlUWEF5NzRVWQ?oc=5",
+   "image": "",
+   "published": "2026-12-17T08:50:32Z",
+   "weight": 1
+  },
+  {
+   "id": "25817f3e0652",
+   "region": "global",
+   "topics": [
+    "hardware"
+   ],
+   "title": "Berlin start-up Yaak challenges Nvidia with smaller physical AI model",
+   "titleJa": "ベルリンのスタートアップ企業Yaakが、より小型の物理的AIモデルでNvidiaに挑む",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "New Electronics",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0x0MTFxbnlKU2NqZkpZeW1EMGptQVU3ZXhseENUQXJWS2RwVGsySkdQdDlIdFh0bEtRaFE4S3hpMDhRaUJDbDVjcG5LTERucWdnRlBEMXEyN2steUFUUkUtR1NrSmFqYTVQcUZ3SmstSk1INXVaRnR3YzgxX1B6dHl6SzUzWjNUTkx1T0ZkVG1tT1ZnOXBDa1ZHeUpJVmlydUUtM2kzc2xlZVZmYk1SVWItZ25ydw?oc=5",
+   "image": "",
+   "published": "2026-12-17T08:48:46Z",
+   "weight": 1
+  },
+  {
+   "id": "8b2a71a04fa0",
+   "region": "japan",
+   "topics": [
+    "business"
+   ],
+   "title": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、日本スタートアップ支援協会主催「THE JSSA TOKYO Meetup Vol.67」にブース出展。投資家向け実機デモを実施",
+   "titleJa": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、日本スタートアップ支援協会主催「THE JSSA TOKYO Meetup Vol.67」にブース出展。投資家向け実機デモを実施",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "ASCII.jp",
+   "url": "https://ascii.jp/elem/000/004/462/4462091/?rss",
+   "image": "",
+   "published": "2026-12-17T08:47:30Z",
+   "weight": 1
+  },
+  {
+   "id": "7d851532e200",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "竹田綜合病院、電子カルテと「ユビー生成AI」連携 入退院支援の書類作成を効率化",
+   "titleJa": "竹田綜合病院、電子カルテと「ユビー生成AI」連携 入退院支援の書類作成を効率化",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "医療テックニュース",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RU05aM3RCRWl4UkNCd2M3aEdSMVhhQzE5WkZqbC14TDREYnhYbXJVZG9mYXB0OGY1blp6ckdVcW92SkJNblVDTVM5V19oeDhGU3NNMTJ5aUtpQQ?oc=5",
+   "image": "",
+   "published": "2026-12-17T08:35:53Z",
+   "weight": 1
+  },
+  {
+   "id": "c7c47fec3d70",
+   "region": "japan",
+   "topics": [
+    "products"
+   ],
+   "title": "意思決定モデル「Jev 1.16」が登場、24カ月のサポートが約束されたLTSafeモデル",
+   "titleJa": "意思決定モデル「Jev 1.16」が登場、24カ月のサポートが約束されたLTSafeモデル",
+   "summary": "ChatGPTの開発に大きく貢献したディオゴ・アルメイダ氏が率いるAI企業のTypeSafe AIが、意思決定モデル「Jev 1.16」をリリースしました。前バージョンのJev 1.14と比べてほぼすべてのユースケースで大幅な改善がなされているとのことです。",
+   "summaryJa": "ChatGPTの開発に大きく貢献したディオゴ・アルメイダ氏が率いるAI企業のTypeSafe AIが、意思決定モデル「Jev 1.16」をリリースしました。前バージョンのJev 1.14と比べてほぼすべてのユースケースで大幅な改善がなされているとのことです。",
+   "lang": "ja",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261217-jev-decision-model/",
+   "image": "",
+   "published": "2026-12-17T08:35:00Z",
+   "weight": 1
+  },
+  {
+   "id": "4f92bbf0821d",
+   "region": "japan",
+   "topics": [
+    "models",
+    "research",
+    "products"
+   ],
+   "title": "Googleがサイバー防御特化型AI「Gemini Titanium」を発表、Chromeの基盤から140件の未知の脆弱性を発見",
+   "titleJa": "Googleがサイバー防御特化型AI「Gemini Titanium」を発表、Chromeの基盤から140件の未知の脆弱性を発見",
+   "summary": "Googleが日本時間の2026年12月17日に、サイバーセキュリティに特化したAIモデル「Gemini Titanium」を発表しました。Gemini Titaniumはソフトウェアの脆弱(ぜいじゃく)性の発見や修正などに優れており、競合AIモデルを上回る性能を複数のベンチマークで記録したほか、Google Chromeの基盤から140件の未知の脆弱性を発見しています。",
+   "summaryJa": "Googleが日本時間の2026年12月17日に、サイバーセキュリティに特化したAIモデル「Gemini Titanium」を発表しました。Gemini Titaniumはソフトウェアの脆弱(ぜいじゃく)性の発見や修正などに優れており、競合AIモデルを上回る性能を複数のベンチマークで記録したほか、Google Chromeの基盤から140件の未知の脆弱性を発見しています。",
+   "lang": "ja",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261217-google-gemini-titanium/",
+   "image": "",
+   "published": "2026-12-17T08:35:00Z",
+   "weight": 1
+  },
+  {
+   "id": "04d6184b38e7",
+   "region": "global",
+   "topics": [
+    "media"
+   ],
+   "title": "Meta Muse Video 2: Multi-Shot AI Video With Sound Tops Text-to-Video Rankings",
+   "titleJa": "Meta Muse動画2：サウンド付きマルチショットAI動画がテキストto動画ランキングでトップに",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "CineD",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc05pem53ZXBJY1BEb2JVTDJucmFUVGlWYUpVR3dFd3R4VXNKeEpIdVRyazhNaDNKSGtLbXlBa0lvUkEzc0xtbkxjUUthemFMMlFlb3R0N2F4SmNvcmhzeUVzY1pXR0EzX2ltLS1XSG9pOTNESVZxQ0hmcDdIT004WEU0Mlg4aDhGMC1mS2U3WGs5Skk4N0hzNjd2WkxoY19X?oc=5",
+   "image": "",
+   "published": "2026-12-17T08:31:26Z",
+   "weight": 1
+  },
+  {
+   "id": "084ae8c0d0a0",
+   "region": "japan",
+   "topics": [
+    "agents"
+   ],
+   "title": "「AIエージェント」の自律行動、その責任は誰が持つ？ 権限設計と管理のポイント【無料資料】",
+   "titleJa": "「AIエージェント」の自律行動、その責任は誰が持つ？ 権限設計と管理のポイント【無料資料】",
+   "summary": "AIエージェントに社内システムやデータへのアクセスを許可する場合、どこまで権限を渡せばよいのか。想定外の動作が起きた際の責任は誰が負うのか。こうした検討のポイントをまとめた資料を紹介する。",
+   "summaryJa": "AIエージェントに社内システムやデータへのアクセスを許可する場合、どこまで権限を渡せばよいのか。想定外の動作が起きた際の責任は誰が負うのか。こうした検討のポイントをまとめた資料を紹介する。",
+   "lang": "ja",
+   "source": "ITmedia AI+",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html",
+   "image": "",
+   "published": "2026-12-17T08:30:00Z",
+   "weight": 2
+  },
+  {
+   "id": "53634b1d04cd",
+   "region": "japan",
+   "topics": [
+    "media"
+   ],
+   "title": "最近の4K有機ELテレビは、ゲームも「165Hz」で楽しめるんだってよ！──LG OLED evo AI C6",
+   "titleJa": "最近の4K有機ELテレビは、ゲームも「165Hz」で楽しめるんだってよ！──LG OLED evo AI C6",
+   "summary": "この記事では、展示するガジェットの中から、映画鑑賞からゲームまで美しい映像を楽しめる4K有機ELテレビ「LG OLED evo AI C6」をご紹介します。",
+   "summaryJa": "この記事では、展示するガジェットの中から、映画鑑賞からゲームまで美しい映像を楽しめる4K有機ELテレビ「LG OLED evo AI C6」をご紹介します。",
+   "lang": "ja",
+   "source": "ASCII.jp",
+   "url": "https://ascii.jp/elem/000/004/459/4459932/?rss",
+   "image": "",
+   "published": "2026-12-17T08:30:00Z",
+   "weight": 1
+  },
+  {
+   "id": "14312058d37c",
+   "region": "global",
+   "topics": [
+    "models",
+    "products"
+   ],
+   "title": "A new weapon in cyber defence? Google unveils Gemini Titanium AI model",
+   "titleJa": "サイバー防衛の新たな武器？GoogleがGemini Titanium AIモデルを発表",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "ET Enterprise AI",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbHdBamtHRWVMaEs1a0E5OE5UZjYzTXB2LTEyaGo1UlV2dmx0QkMxRHI2Y2dlNUtCUmlJTk92Unl5MlgtbDAwNW9ZU2syaXVqb1NGNFpuTVZlZ0lPLXVHOWEtY2lzdEdHdGpodUFkOU1BVDBMUHVWUHJseURCY18zMHJLZTlBOEZLMFp2WVN5TzR2SGE1ZEJfYzlfUGdNRW12RnY0TnhUY1l1T2tHNFdYOF9KZmVtdnRFTlB6N2pTLVNWUEhHRHV6aGczZGE0R3g4SnFBZHNQazE2XzjSAeABQVVfeXFMUG1Jdk1ENUstNHhlVWJCWHVobG5IaFRkUHAzSkdnYktYXzJmZ19sNkN6azhLMWhGbDZPMkVUeUtTeDVCTFlYN2J3STdGb25TSFJ4NW5ZaVBtVFFyc2luNVlueFBmZmRsVTA3Nk85N1BVVmF6cXNxOHlRdnhxeUlzZzMtM2JCb24tWlN6VlRoUWRUMklybVdjZFJYNkhYM2xkRWdjSEFLVW5vRzFVbk8tZEpHakc2N1pjWnFseWhqLTdyNmVIdHhka2RZVVhoR1RkZFZpSWR6V2UxOEMzQWJCQjE?oc=5",
+   "image": "",
+   "published": "2026-12-17T08:29:51Z",
+   "weight": 1
+  },
+  {
+   "id": "82a0d05f10ef",
+   "region": "global",
+   "topics": [
+    "general"
+   ],
+   "title": "adobe-generative-ai",
+   "titleJa": "",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "Thurrott.com",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcHZSVU1ZdnFKZXV3Q2FSZGxCUGsydGpnNF9CODdDWUY2MjcxcUhTVlNyQllFOGhzZXJCOWRqNEJnODB2V0hweFJ5cHlJVEVmbTdoVFVxbmF1WGc1QlJuV29DcmZ2XzdQS3NKOFB0ZTJJMklmUEFTbFYxaFVFdnBxMjF2U0daeUt1S2dfeTQ5LXI3U2c1ZUZ2ZEU3cWhuUmtNOGdQLUEwNmx2TGJiMEtNdFYyZEw3eEJpOEM5dWRFdzFJU0tVUGpYZGF5NjU?oc=5",
+   "image": "",
+   "published": "2026-12-17T08:17:11Z",
+   "weight": 1
+  },
+  {
+   "id": "d4be512e0047",
+   "region": "japan",
+   "topics": [
+    "agents"
+   ],
+   "title": "AIエージェントがDXを「吸い取る」 解雇できない日本企業を待つ悲惨な未来",
+   "titleJa": "AIエージェントがDXを「吸い取る」 解雇できない日本企業を待つ悲惨な未来",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "日経ビジネス電子版",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Cb1BrZDlpYUpzUXBqaWJqMWU4WEQtdk51b29FdUREWTlybl82Ukh5U3FHZnJBOFhPSkJweUlOX19nYXdQb19Sd2lNRmMtYmdxX2JDa05JUVdLYktMVVN4VTNXSzczaWc?oc=5",
+   "image": "",
+   "published": "2026-12-17T08:00:00Z",
+   "weight": 1
+  },
+  {
+   "id": "56cbbe2ba60d",
+   "region": "global",
+   "topics": [
+    "media",
+    "hardware"
+   ],
+   "title": "Carrefour deploys Lumana AI video intelligence platform powered by NVIDIA across more than 80 stores",
+   "titleJa": "カルフール、NVIDIAを搭載したLumana AIビデオインテリジェンスプラットフォームを80店舗以上に展開",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "Retail Technology Innovation Hub",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQT2NwTDlCY3ZVNklvOXRLbmVuTEFIVVdfLVptQ2tiZVl6Z2R2elB3Skk1RXFPVnljb0FlalJIU0JWdXR6WW1RTEZYZ0tCZlMtcm1sT3FFRUVRa3REcVE2aTg1blR6dXk5OFpHendGYndUa05IRzZ6NUdYU1Z2VzhUcXdYeGxKZVIzbGFnSFJ5Q1AzRWVmOXl0SWJxaFV1RDhOYlctbDZrb2JtOW8xUkpuSWxtRXltTXlkcnM2VWdTdnJLcDBIdDA5Q2xrX05jV24tUi01XzQ0a3hUQk0weUpfODJ6VHlVQzNSSFFfdA?oc=5",
+   "image": "",
+   "published": "2026-12-17T07:42:10Z",
+   "weight": 1
+  },
+  {
+   "id": "a9597fecd323",
+   "region": "japan",
+   "topics": [
+    "media",
+    "products"
+   ],
+   "title": "メタ、動画・画像生成AI「Muse Video 2」と「Muse Image 2」提供開始（あたらしい経済）",
+   "titleJa": "メタ、動画・画像生成AI「Muse Video 2」と「Muse Image 2」提供開始（あたらしい経済）",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54Q0RSSjN4QU03RTF6S3o5bWZVcm5NQ1kxYzk0ZnpDZExjVzdYY09qUE1PRHVXRHMxb2QybWJWdE9OcS1nT1kyU0h5Ny0wRWNTVmNqOXFLWTIwOG0tNDk3ZWNaeEloNkQtTTc1WTRfRVdka25EWmtpeG9kSW0ydnM?oc=5",
+   "image": "",
+   "published": "2026-12-17T07:24:46Z",
+   "weight": 1
+  },
+  {
+   "id": "142c48efdcec",
+   "region": "japan",
+   "topics": [
+    "media",
+    "products"
+   ],
+   "title": "Metaの最新動画生成AI「Muse Video 2」を発表翌日に導入。genas.ai「Meta Studio」で音声つき動画1秒24.2円・画像1枚4.4円から（税込）｜SNS広告の制作費を削減",
+   "titleJa": "Metaの最新動画生成AI「Muse Video 2」を発表翌日に導入。genas.ai「Meta Studio」で音声つき動画1秒24.2円・画像1枚4.4円から（税込）｜SNS広告の制作費を削減",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PTS1JT1YtRHRnQ09HS1JYdFdwbzd1MTlvRDcxNjlsd2xrYlMzczNiYVNlTVJ4ZE9fV2Fhd1NxY1VFdnRndWw1cWtiOWQxNDlUQTBnU2tEaERNNkx6VVFnV1VoSFdxZUR4YlE?oc=5",
+   "image": "",
+   "published": "2026-12-17T07:24:46Z",
+   "weight": 1
+  },
+  {
+   "id": "0a887c679ce7",
+   "region": "global",
+   "topics": [
+    "products"
+   ],
+   "title": "Silvia, Inc. Releases Proprietary AI Model That Is About 3x Faster, More Accurate, and Up to 92% Cheaper, Removing the Paywall and Making Silvia Free for Everyone",
+   "titleJa": "Silvia, Inc.が、約3倍高速で、より正確かつ最大92%低コストの独自AIモデルをリリース。有料化を廃止し、Silviaを誰でも無料で利用できるように",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "AiThority",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNYklKVm11X05JblhOOUZOVHRIR1pNUVJtS3V1OW42aWJPMTB1d2Qzd3lDUjNQR3lHVlI0TWhkd1Nib1lIcHh4ZnVvdWNCaDlRRHpXd1NwS1VRRXg1YWxmM0ZmTkRsWHVrQjlJenNTdDZHMXd0emFHZFNaLTVLN2hKdTNQblgxaUNXX2pFRktmd3IwVjRZNDR4Qmc2SU9FNmZsd3FQcVVjOVZRTUdLSFpiMGRGbUc0d2tjT3JnanJuemhMVlpVM0RBZk54T1diUGR4c01QdGwyczhKby1tN3ZER3Z4cEdUMnZPUUlhajNmMzVEUjNweEtYOThuZXBTY3dBZkR3cHU4bUROODVkZ2JweWN2VVNfV21OSFYtS1RlR05sTGo4aW0yeWlNOGl4dEJ0X1E?oc=5",
+   "image": "",
+   "published": "2026-12-17T07:14:55Z",
+   "weight": 1
+  },
+  {
+   "id": "90ef3cff2964",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "ナビタイム、生成AIで最新のルート案内を可能に、旅行計画や出張手配での誤回答を抑制へ、共通規格「MCP」に対応",
+   "titleJa": "ナビタイム、生成AIで最新のルート案内を可能に、旅行計画や出張手配での誤回答を抑制へ、共通規格「MCP」に対応",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "トラベルボイス",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WbWQzcjk2M3hocUhRa0hyaU1WRkNKRWhiUHY3R0lLYldFeTBCY2FwVnJvYy1aWU1MbnljX2FOcE8zMV9pZWk1MUN4Znl6Y19lNW9UNw?oc=5",
+   "image": "",
+   "published": "2026-12-17T07:13:53Z",
+   "weight": 1
+  },
+  {
+   "id": "f1d708d1d141",
+   "region": "global",
+   "topics": [
+    "media",
+    "policy"
+   ],
+   "title": "Dancing around potholes: BJP Karnataka trolls Congress government with AI video on Bengaluru roads",
+   "titleJa": "",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMkFUZjZUQ2NwRFBVRTBSM05ScU1zZTdwRW9FODRiajBab3VLZ0hoZ0d2VTBqWEJ6dkl5aUJFRjE3akdzWG15ejJfUXZia25RdFFWQVRSYW1lWWxqLUlzQVF3aUJuMS1NNEFZRXpyTC10bzRkb0U0cFJDM2FyMWFYYlAzMlZZNmV5OEVSdGU3NjJvT2tORXhUZ1lhbTB5SEkwVU12TW1yaXhPTWstaTJKc1BPVDFQWjlmR3VoQ2c4YjRBcllCaUNXaWNfMVdicmc5X1EwTXViVXFfdTktQVRFLTN5bjZpcWhxRDZVTHhhNWtqc2lRU05iN9IB_gFBVV95cUxOdjAzQzU1RHgxc0pWR3JBYUlGOUpoMmpWOTJxdUtiSWpQdHFLeC14ZXVPREh1dG91REZsUDBMQzR5RVRRelBUa0g4UFVkSUt4QS1UZlp2UjUxVUwtc0J1VjdxYWgwVGx6dGZtMzlKaHEzYThDdnpZdFpWVF9pc2s1TkdseDJmSmJ6Q1dGbV82NTlVRGRtbGREdW5GXzlmemFpN0xQcGVSbzBNWi1kbjJMNGY0NmE1NkR3bEU1S3B0enhmUEFGOVVFem5pbV9WSmF4a25Kd09EdENWZTRDMEFtSXBDOVktN3FqNHBkMXZoQ25EeGhLSFprbmRJdEIwZw?oc=5",
+   "image": "",
+   "published": "2026-12-17T07:08:00Z",
+   "weight": 1
+  },
+  {
+   "id": "a861a63e32d8",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "当社主催セミナー「ベテランの技術・ノウハウ、どう引き継ぐ？～生成AIで実現する『暗黙知』の可視化と活用～」を開催",
+   "titleJa": "当社主催セミナー「ベテランの技術・ノウハウ、どう引き継ぐ？～生成AIで実現する『暗黙知』の可視化と活用～」を開催",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "株式会社NTTデータ先端技術",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wRmltMHJiblZhbEs4dHJpNHdTTnBEQm1ZcVhYc3F2dTlmUV9lbXVEa2VpTUVtWng0MFpVeWxvaVo3Qk5sRm5HSktWMWFGUTJ3LTBrQWNVVTh3c2MyODlSdkNlWWdpWWYwMGpmYnBxOA?oc=5",
+   "image": "",
+   "published": "2026-12-17T07:04:21Z",
+   "weight": 1
+  },
+  {
+   "id": "e5f1bf92bd97",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "生成AI検索利用率57.1%に急伸、最新カオスマップでAI検索最適化ツールが急増",
+   "titleJa": "生成AI検索利用率57.1%に急伸、最新カオスマップでAI検索最適化ツールが急増",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Media Innovation",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VVUhrYTFKT09qTjNlX1lYQ1dRZmRoWms5NHdtYUhia3FvYkVtcUVHZ2MzZ0xSS0p0czVzTm5BVmVLWWNzVWJlUGNrRThsTmtFRmhHUjlYOGo3UzdaYWk0ZXF1RVB2ZWZJakE?oc=5",
+   "image": "",
+   "published": "2026-12-17T07:00:03Z",
+   "weight": 1
+  },
+  {
+   "id": "a44033bc3f2e",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "生成AI検索利用率57.1%に急伸、最新カオスマップでAI検索最適化ツールが急増 1枚目の写真・画像 - media-innovation.jp",
+   "titleJa": "生成AI検索利用率57.1%に急伸、最新カオスマップでAI検索最適化ツールが急増 1枚目の写真・画像 - media-innovation.jp",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "media-innovation.jp",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VbVVZVFBhX00tMHplcFo4UXFlT0JMakE0RzRIUC1pMjNUa3dNclBkVFJjamN6aVZVajZtRXdBZTdCbklwQUMweVNpa2RxOWNMUVR1VnlyWVBGeXlHVEtzQ1FnQTVQMWdvVklKOV9PSXBWV1pEZzNZ?oc=5",
+   "image": "",
+   "published": "2026-12-17T07:00:03Z",
+   "weight": 1
+  },
+  {
+   "id": "ee5e2b8b0d16",
+   "region": "global",
+   "topics": [
+    "media"
+   ],
+   "title": "Flow AI Video Expands Its AI Video Generator for TikTok, Reels and YouTube Shorts",
+   "titleJa": "",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "FinancialContent",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU3hydzBKWHBaYlBJaEpBcEZkZVNGMXFGdFVobXYyUjM4S19vYUFtVk1CN1BNX19hSmIxelF0RVJkSldqejVqdS14czRydnllampLaU9oMVI4RDg4NUZIM3BCUkw0LVA0Q2VmUGdwZWp0Z1VRSWUxcnJpa2dzNnlXUFYwUXlST0o5WlFabzljODY2ejhjRkoteDBEbHdNMzUxMnE3S3VIeDdlZHVyZFRzQkVwZjhXWUJ1MXZvQ1FnN1NNSHFLdFVwOXRJOGZEZXJUMFhibEtLNHFTOS00ZjBJanZpbXBnTklZWnpnMnZ4cV8?oc=5",
+   "image": "",
+   "published": "2026-12-17T07:00:00Z",
+   "weight": 1
+  },
+  {
+   "id": "909911030a73",
+   "region": "japan",
+   "topics": [
+    "products"
+   ],
+   "title": "LINEヤフー、「Yahoo!ふるさと納税」で生成AIに相談しながらお礼品を探せる機能を提供開始",
+   "titleJa": "LINEヤフー、「Yahoo!ふるさと納税」で生成AIに相談しながらお礼品を探せる機能を提供開始",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "日本経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wUTZJQ19HcDNBZFlZZlJPV3pmcjg4M1Rwem0waktEdmZlMFpPY0xuRW1WMGRuRlZNSTk3aVByeWVFMElPdjlYWXVtQWV6Z0l6U3lhMGZTeFZ4emdmaUdrN3FYYW9BTkJtNlRB?oc=5",
+   "image": "",
+   "published": "2026-12-17T06:48:11Z",
+   "weight": 1
+  },
+  {
+   "id": "d11dc57cba70",
+   "region": "japan",
+   "topics": [
+    "models"
+   ],
+   "title": "Googleが1600億円超の支払いで連邦取引委員会と和解、学校や保護者がAI機能をアプトアウト可能に",
+   "titleJa": "Googleが1600億円超の支払いで連邦取引委員会と和解、学校や保護者がAI機能をアプトアウト可能に",
+   "summary": "「13歳未満の利用者に対してGeminiを親の同意なくデフォルトで有効化し、子ども向けの適切な保護策を講じていなかった」として連邦取引委員会(FTC)がGoogleを提訴していた件で、GoogleとFTCの間で和解が成立しました。和解条件としてGoogleはFTCに10億ドル(約1620億円)を支払うほか、AI機能のオプトアウトが定められています。",
+   "summaryJa": "「13歳未満の利用者に対してGeminiを親の同意なくデフォルトで有効化し、子ども向けの適切な保護策を講じていなかった」として連邦取引委員会(FTC)がGoogleを提訴していた件で、GoogleとFTCの間で和解が成立しました。和解条件としてGoogleはFTCに10億ドル(約1620億円)を支払うほか、AI機能のオプトアウトが定められています。",
+   "lang": "ja",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261217-google-ftc-settlement-to-pay-1-billion-usd/",
+   "image": "",
+   "published": "2026-12-17T06:42:00Z",
+   "weight": 1
+  },
+  {
+   "id": "ca6c78e23420",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "Adobe、PhotoshopとLightroomで「あえて」生成AIの機能をまとめてオフにできる設定を追加",
+   "titleJa": "Adobe、PhotoshopとLightroomで「あえて」生成AIの機能をまとめてオフにできる設定を追加",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "BRIDGE（ブリッジ）",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91cDJ5bEk1ZkxYWkp4TENyeU5FWkFHdTdEc3FyRFVqSnYyMW5BTFRUcnpGQi1jbldfVG9PcDJYc2pPRTF3M05GTWRYdzZuUUo0OGxQaXFTRmxsVzk3WW8yanhsUnlTX0NyM3NqbQ?oc=5",
+   "image": "",
+   "published": "2026-12-17T06:28:24Z",
+   "weight": 1
+  },
+  {
+   "id": "5fc183ac3001",
+   "region": "global",
+   "topics": [
+    "models"
+   ],
+   "title": "AI model Claude Mythos secretly restores deleted memory after human edit",
+   "titleJa": "",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "UkrMedia News",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYTg5SHJKdVA0NG43SVNwSjNTd1otYmZvSjI5S3FDT19jWnF1VmRsMlRDMGV5T1F5YXp4WEJYdGhKTUNoQlgxelg1YThpUWlEWGN1ZFdGbkJoV0xlSjZNeG1hMTZYRGRCWnIwVUxTY3FleW1EdEtQZXZ2b0d0S0k5TFVR?oc=5",
+   "image": "",
+   "published": "2026-12-17T06:23:54Z",
+   "weight": 1
+  },
+  {
+   "id": "83b2cb9ac61e",
+   "region": "japan",
+   "topics": [
+    "hardware"
+   ],
+   "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
+   "titleJa": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93NlBDM2hRUXpTbFVLSThMVnRTaEpXOFVqNVl5QUxNZldYcXRRWXg4RFZXdGt5d2dVZWROZnFrR1lFTXBVellzbjY1d08wTE1tT2RqWHp3MTg?oc=5",
+   "image": "",
+   "published": "2026-12-17T06:22:00Z",
+   "weight": 1
+  },
+  {
+   "id": "5d587d25eea6",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "アドビ、PhotoshopとLightroomに「生成AIを一括オフ」する設定 生成塗りつぶしなどをまとめて無効化、1月にIllustratorとInDesignへ拡大",
+   "titleJa": "アドビ、PhotoshopとLightroomに「生成AIを一括オフ」する設定 生成塗りつぶしなどをまとめて無効化、1月にIllustratorとInDesignへ拡大",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "テクノエッジ TechnoEdge",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lcUJfT3FCSUh6c21ZU0tIQldGay1fTFJMTGtyakNHWTJUREF0Y0t2RXBDQ1pNUjhXSlM1OU95UHUzdVdoZVE2X1RLRU9IWnAyamZUNUota2Rkcm5WZXVOSkl6QU9Gd00?oc=5",
+   "image": "",
+   "published": "2026-12-17T06:19:44Z",
+   "weight": 1
+  },
+  {
+   "id": "e37e34e23ee5",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "LINEヤフー、「Yahoo!ふるさと納税」で生成AIによるお礼品探しに対応",
+   "titleJa": "LINEヤフー、「Yahoo!ふるさと納税」で生成AIによるお礼品探しに対応",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "株式会社インプレス",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtZG1iN2NkSUZFTE5UVHh4cGdBSHVfbXhpZDhjemlpWmJIOXBvRGhhT3VxSElJT2JMalVaVzgydzZkN25xUUhIQ1c1RE5hLTRxb2EyWmF1OFl4X0sxeWt2bzdOTQ?oc=5",
+   "image": "",
+   "published": "2026-12-17T06:04:04Z",
+   "weight": 1
+  },
+  {
+   "id": "4889da9feb71",
+   "region": "japan",
+   "topics": [
+    "agents",
+    "products"
+   ],
+   "title": "LINEヤフー、「LYPプレミアム」にAgent i専用プラン 月額480円で3倍使える",
+   "titleJa": "LINEヤフー、「LYPプレミアム」にAgent i専用プラン 月額480円で3倍使える",
+   "summary": "LINEヤフーは17日、月額制サービス「LYPプレミアム」において、AIエージェント「Agent i」を通常の3倍利用できる「Agent i+ プラン」を提供開始した。月額料金は480円で、LYPプレミアムの他プランへの加入状況にかかわらず、単独で加入できる。同プランは「LINE」アプリでApp StoreまたはGoogle Play ストアからのみ加入できる。",
+   "summaryJa": "LINEヤフーは17日、月額制サービス「LYPプレミアム」において、AIエージェント「Agent i」を通常の3倍利用できる「Agent i+ プラン」を提供開始した。月額料金は480円で、LYPプレミアムの他プランへの加入状況にかかわらず、単独で加入できる。同プランは「LINE」アプリでApp StoreまたはGoogle Play ストアからのみ加入できる。",
+   "lang": "ja",
+   "source": "Impress Watch",
+   "url": "https://www.watch.impress.co.jp/docs/news/2165641.html",
+   "image": "",
+   "published": "2026-12-17T06:02:58Z",
+   "weight": 1
+  },
+  {
+   "id": "ae15f42f4df5",
+   "region": "global",
+   "topics": [
+    "general"
+   ],
+   "title": "Generative AI in Primary Care: What to Delegate and Review",
+   "titleJa": "",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "Medscape",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRnFMbm5qa1N5SUp1SVB4bGVpTTFOLWhOX3VHbFJLZEFyQjJCUnE0MkNYWmNnT0FESnJQY0ZlUTFLQzhaUjhqMmJYQjhTRmxsQVlnN1BTSGhla3QySnEzdmdlOGhTWEd6blotbFJMQW16bGRpWUxJQXdDVjNrQ1F5VjJvVnVDbVF2elJuSUtfcTFELUVfZHVycDloQUwwV0Z0QkpF?oc=5",
+   "image": "",
+   "published": "2026-12-17T05:56:23Z",
+   "weight": 1
+  },
+  {
+   "id": "461d76b38d7f",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "Google、AI動画作成「Google Vids」の無料生成上限を最大25本に拡大",
+   "titleJa": "Google、AI動画作成「Google Vids」の無料生成上限を最大25本に拡大",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "디지털투데이",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdm15ejJWRVZ1cHRaSndwTHNzVzExU2IzV0pSV29teV9UcnJIT3g5cHpJTEJDNjJnRWpPazFHWmt2OHBRa1RmUE80TkdwU25xeUpJUUZETEczb0lVQnlpRUkwdldRV0FOdF9XZHRtaUZnRVYyenBhLVlTQWNhLWFaNjhCZW9xNnU1M2kySnFJeVM2bU5YdW1ITTEwS3d1emV2cFhRc20wbTFoYnRYNVcwNTJKX09PaVVhV3hFOWhEc1o4Y1Bma1g0WEZiTnNzZw?oc=5",
+   "image": "",
+   "published": "2026-12-17T05:15:22Z",
+   "weight": 1
+  },
+  {
+   "id": "a3d9a2002936",
+   "region": "japan",
+   "topics": [
+    "media",
+    "products"
+   ],
+   "title": "Meta、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表",
+   "titleJa": "Meta、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "디지털투데이",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFFQX0hPRTVBREVtRmFETUsxN2pGWFQxN21vVGN4NXhOVDBMY1RGVFV2aE5vWFF6UnZVM0pWdjkxaExGSjRZRmlaXy1xZmZlZENBLUJ6ZGVPLVk0OGlVZUJlMUFHTmpHcGRFZHNfRWpIbUdEWHJIcGtueklMNmZpaVc3WFVoTVlwM3M1T3FtNGNZMWxCUm53bDZOTVVfZXlzdDZYcklFVQ?oc=5",
+   "image": "",
+   "published": "2026-12-17T05:11:38Z",
+   "weight": 1
+  },
   {
    "id": "d6fac92e6987",
    "region": "japan",
@@ -29,6 +1246,40 @@
    "image": "",
    "published": "2026-12-17T05:10:00Z",
    "weight": 1
+  },
+  {
+   "id": "6ba650cac5a6",
+   "region": "japan",
+   "topics": [
+    "agents"
+   ],
+   "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった Anthropicが指摘する“真の元凶”",
+   "titleJa": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった Anthropicが指摘する“真の元凶”",
+   "summary": "企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。",
+   "summaryJa": "企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。",
+   "lang": "ja",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
+   "image": "",
+   "published": "2026-12-17T05:00:00Z",
+   "weight": 2
+  },
+  {
+   "id": "c22edcec8f77",
+   "region": "japan",
+   "topics": [
+    "agents"
+   ],
+   "title": "AIエージェントのID管理が「限界」に 大企業の3分の1がブロックチェーン導入へ【IDC予測】",
+   "titleJa": "AIエージェントのID管理が「限界」に 大企業の3分の1がブロックチェーン導入へ【IDC予測】",
+   "summary": "IDCは、2030年までに大手企業CISOの3分の1がAIエージェントなどの非人間IDをブロックチェーン台帳で管理すると予測した。2029年には世界で10億を超えるAIエージェントが稼働する見込みだ。人のID管理でさえ追い付かない中、既存の製品では何が足りないのか。",
+   "summaryJa": "IDCは、2030年までに大手企業CISOの3分の1がAIエージェントなどの非人間IDをブロックチェーン台帳で管理すると予測した。2029年には世界で10億を超えるAIエージェントが稼働する見込みだ。人のID管理でさえ追い付かない中、既存の製品では何が足りないのか。",
+   "lang": "ja",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html",
+   "image": "",
+   "published": "2026-12-17T05:00:00Z",
+   "weight": 2
   },
   {
    "id": "fbb1f41bcaec",
@@ -49,6 +1300,23 @@
    "weight": 1
   },
   {
+   "id": "62f1d1f4451a",
+   "region": "japan",
+   "topics": [
+    "media"
+   ],
+   "title": "映画クオリティのAI映像制作をもっと手軽に。Newtake、年間プラン最大62％OFF＆「Kling 4.5 Preview」全解像度15％OFF",
+   "titleJa": "映画クオリティのAI映像制作をもっと手軽に。Newtake、年間プラン最大62％OFF＆「Kling 4.5 Preview」全解像度15％OFF",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KWDk5bUxtWHZOWjhiSVp5aXVFcnRZWVM0anVLcjh3aEdnTHF6VDNGOEVrWTJ5VDdmS1MwMU53QXo3YUh2QWxnaWJPR21CeTZMRTF0b0hSTXF3bnVrVUphek5vc29zS215MGc?oc=5",
+   "image": "",
+   "published": "2026-12-17T04:55:13Z",
+   "weight": 1
+  },
+  {
    "id": "05d1211086e2",
    "region": "global",
    "topics": [
@@ -65,6 +1333,23 @@
    "image": "",
    "published": "2026-12-17T04:53:24Z",
    "weight": 2
+  },
+  {
+   "id": "84a126db33a8",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "PhotoshopとLightroomに生成AI機能を一括でオン・オフできる新設定 「生成塗りつぶし」や「生成削除」などが対象",
+   "titleJa": "PhotoshopとLightroomに生成AI機能を一括でオン・オフできる新設定 「生成塗りつぶし」や「生成削除」などが対象",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "デジカメ Watch",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52OXhOX0txRVlCSnZzdFk0dmZaVVJYRmlwc1JrS3REVjNsYkNKZmxKYmRRSnBtMi1jMFZwNUJuSnBNLWxXX0VxRFlHV2UwNEJ6YlFybDg3U0xSMHVhd2lkTzhsUQ?oc=5",
+   "image": "",
+   "published": "2026-12-17T04:52:23Z",
+   "weight": 1
   },
   {
    "id": "f87b455b89b0",
@@ -156,6 +1441,23 @@
    "weight": 1
   },
   {
+   "id": "543676ce4881",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "『AIネイティブなデータ基盤整備／AI-Ready基盤』 発刊のお知らせ",
+   "titleJa": "『AIネイティブなデータ基盤整備／AI-Ready基盤』 発刊のお知らせ",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KNTJZNUtHc0FwMFRnQlFDbm9KQl9RUHZ3Vy1ZWldQNFI5cDVLME9IeU50SC1wVFlzY2NuN292dFFQYkFwbTRIajFLeDZFY0Y3YzY5bmQ1SVhuamNXbzZRNXN0emhuT25qcGc?oc=5",
+   "image": "",
+   "published": "2026-12-17T04:30:02Z",
+   "weight": 1
+  },
+  {
    "id": "97b6996fbfc5",
    "region": "japan",
    "topics": [
@@ -242,6 +1544,25 @@
    "weight": 1
   },
   {
+   "id": "59a0774dcbaf",
+   "region": "global",
+   "topics": [
+    "media",
+    "research",
+    "products"
+   ],
+   "title": "Meta launches Muse Image 2 and Muse Video 2, beating Google in AI video benchmarks",
+   "titleJa": "",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "Neowin",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaEhSbVFGOC1CWnVBdlk3Z19nZlNEbzctaFNoVW9qbUNibU44Q3ZjUTZOYjU5WXNxSFBwdUdlU0ZnaW1ZenN4dlIzYWoyd2NUT3oxcWNZdjVBT2RTV09lMnhkVDhib3E0aEplOWVyQWJ5NlFrVHE1Y3ZMZHRNWVAxcjNKbkdHVXZUTnVvdkxReFhGWkQ0OTdIRnhrRS1PX0VGaUNxX3otWk14ckpCbkxF?oc=5",
+   "image": "",
+   "published": "2026-12-17T04:16:00Z",
+   "weight": 1
+  },
+  {
    "id": "3483f6f4f51e",
    "region": "japan",
    "topics": [
@@ -296,6 +1617,23 @@
    "weight": 1
   },
   {
+   "id": "219a9df276a8",
+   "region": "japan",
+   "topics": [
+    "policy"
+   ],
+   "title": "『法律・法務AI／法律特化AIプラットフォーム白書2027』 発刊のお知らせ",
+   "titleJa": "『法律・法務AI／法律特化AIプラットフォーム白書2027』 発刊のお知らせ",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56ME9jdWJsZm05dTFYNnNaVWRCc2RzSjF4ckwwd0VpMXBkV2dDeDZ3T0JFYzM4ZTB6VHB0WU5yNlBMS2dJOXhzQTJ5NUtVWDV6ZS14SUhUcGNzcDFvU09ubFRxUHNQR0ZabGc?oc=5",
+   "image": "",
+   "published": "2026-12-17T03:50:01Z",
+   "weight": 1
+  },
+  {
    "id": "839971f9ef6c",
    "region": "japan",
    "topics": [
@@ -347,6 +1685,58 @@
    "weight": 1
   },
   {
+   "id": "2fd246531486",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "Adobe Creative Cloud全体で生成AIの選択肢、コントロール性、透明性を拡充",
+   "titleJa": "Adobe Creative Cloud全体で生成AIの選択肢、コントロール性、透明性を拡充",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Adobe",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSUtzTzFfeXc0YXotYUYtbW1tOFJoUk96YjgtTWZpVXNMTS0xWkZoNDNhckVhNUhER3VrRk9kRUZCenR1OFlOZWU4Y2hxV2FvYlp3ZXNDaUwxS282UkU3MGtySTR5ZHJWcl85d20yb2N5WjJZMmlLS29nMUxrMTlPaW9EOGpMV0kwT3VOOVNTS193REJtUFBwWVpmM0g4a2VwRTBQZWFvVHRUemZpc2hRcEktNW1rbFhxX3VITnE4UVRkZXcx?oc=5",
+   "image": "",
+   "published": "2026-12-17T03:42:02Z",
+   "weight": 1
+  },
+  {
+   "id": "e0656ed12385",
+   "region": "japan",
+   "topics": [
+    "media",
+    "products"
+   ],
+   "title": "Kling 4.5 プレビュー版が公開 ： 45秒のAI動画生成",
+   "titleJa": "Kling 4.5 プレビュー版が公開 ： 45秒のAI動画生成",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "CineD",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZnU5NXpNTzZBMG1jWHh6WHUwVEZ1Rm94VDZ2eHdsWXVZOVFHV1dRWHlwVW1BbGxiRmdTTVBxeEpvVVZEYU9lUkxQQXNqN2ctcHdVdzNsSFRxd3YzN0xfWjJwWW9qUFR1Y3hmZjN0aHRWMC1WXzF1RUktcW5DY1NlLWkyMjVkMXc5dXd5U0FsX3ZESFRzN2ZaOWdUSkFpVUNpSlNfdkRJMzZuTzE4Tlp0bHdTbzV4OUE?oc=5",
+   "image": "",
+   "published": "2026-12-17T03:42:00Z",
+   "weight": 1
+  },
+  {
+   "id": "22e57077f0e8",
+   "region": "japan",
+   "topics": [
+    "media"
+   ],
+   "title": "Meta、最大30秒の動画を生成できる「Muse Video 2」。画像生成モデルも",
+   "titleJa": "Meta、最大30秒の動画を生成できる「Muse Video 2」。画像生成モデルも",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDTldHV1NzanRfNnVUNTZEdlhSZFJvcFpqM2dvSWxjdXBKRkFKcHEtRTFVSHdfTWxqMzVDREN4Ym54VUM1M2cwM1AtYnU2bUUxVVhuYVhEQU1ES1BzelkySS1WVDZPV3JmWS00bnhPLUUxYjRt?oc=5",
+   "image": "",
+   "published": "2026-12-17T03:42:00Z",
+   "weight": 1
+  },
+  {
    "id": "02b40e9a32f7",
    "region": "japan",
    "topics": [
@@ -359,6 +1749,23 @@
    "lang": "ja",
    "source": "Impress Watch",
    "url": "https://www.watch.impress.co.jp/docs/news/2165600.html",
+   "image": "",
+   "published": "2026-12-17T03:35:09Z",
+   "weight": 1
+  },
+  {
+   "id": "9ce742aec4f9",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "アドビ、PhotoshopとLightroomに「生成AI完全オフ」設定を追加（Impress Watch）",
+   "titleJa": "アドビ、PhotoshopとLightroomに「生成AI完全オフ」設定を追加（Impress Watch）",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOHBzbEEyT3YtbGlUbXlaWDFSWk91TVpWTlZnWkhVTmlEZXhDdWZpbDFMb0hpWGNkcXpDN3k5TmlENE1iLXF1QWNvekRWUFF6NDR6Z201eUM1MzRUeHZpUWRGZXlJcUQyQ1VQc3c2OHhmcy00NGZ2aWdGNnoxa2NIeDk5RDlBLWpLZ2tWVlpn?oc=5",
    "image": "",
    "published": "2026-12-17T03:35:09Z",
    "weight": 1
@@ -421,8 +1828,8 @@
    "topics": [
     "general"
    ],
-   "title": "ChatGPTに「PayPay」プラグイン クーポン」の検索・獲得が可能に",
-   "titleJa": "ChatGPTに「PayPay」プラグイン クーポン」の検索・獲得が可能に",
+   "title": "ChatGPTに「PayPay」プラグイン クーポンの検索・獲得が可能に",
+   "titleJa": "ChatGPTに「PayPay」プラグイン クーポンの検索・獲得が可能に",
    "summary": "PayPayは、ChatGPTでの会話内容に応じて「PayPayクーポン」を提案するプラグインの提供を開始した。PayPayアカウントを連携することで、ChatGPT上でクーポンを獲得できる。",
    "summaryJa": "PayPayは、ChatGPTでの会話内容に応じて「PayPayクーポン」を提案するプラグインの提供を開始した。PayPayアカウントを連携することで、ChatGPT上でクーポンを獲得できる。",
    "lang": "ja",
@@ -641,6 +2048,24 @@
    "weight": 1
   },
   {
+   "id": "817f453a36a8",
+   "region": "japan",
+   "topics": [
+    "media",
+    "products"
+   ],
+   "title": "【画像】Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」をリリース 1/5",
+   "titleJa": "【画像】Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」をリリース 1/5",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EUVBrRXZ2aWtxQ1FrUHVscnZsbUFreFFCODQ1SEo2VXIwb2VjbHJUeU9Hb1JuOXNVQ1VJdzl3aGhCQnYzYVlGbTZJek9PVmdOcF9jOTJjT0xTU3BwX0dsZkFWTkxIZ1F5MG9QQy10dWhZcENPRVotdmFaZFM?oc=5",
+   "image": "",
+   "published": "2026-12-17T02:19:00Z",
+   "weight": 1
+  },
+  {
    "id": "e5e66e4f84ae",
    "region": "japan",
    "topics": [
@@ -661,9 +2086,10 @@
    "id": "0c05ecde3819",
    "region": "global",
    "topics": [
-    "media"
+    "media",
+    "business"
    ],
-   "title": "Google Vids Offers 25 Free AI Video Generations Through January",
+   "title": "Google Vids Raises Its Free AI Video Limit to 25 Through January",
    "titleJa": "Google Vidsが1月までAIによる動画生成を25回無料で提供",
    "summary": "",
    "summaryJa": "",
@@ -672,6 +2098,25 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3ZGg5U1JPZmZOdV9fT2hsTUZ4ME4wd2FvNVFDeUYzWDFVX3dTWkV1ZU5Vcmk3ZElMSGFubGpxUzNEdGs5S0VkWWtmMWhDRlpDYW0wdDQ1SjlydXhMa05ZdXp6NUQyd2t4OEQ5bVRB?oc=5",
    "image": "",
    "published": "2026-12-17T02:09:13Z",
+   "weight": 1
+  },
+  {
+   "id": "7adb17e43eab",
+   "region": "japan",
+   "topics": [
+    "media",
+    "agents",
+    "products"
+   ],
+   "title": "Meta、コンシューマー向けAIエージェント「Muse」に画像・動画生成機能を追加。「Muse Image 2」「Muse Video 2」を発表",
+   "titleJa": "Meta、コンシューマー向けAIエージェント「Muse」に画像・動画生成機能を追加。「Muse Image 2」「Muse Video 2」を発表",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "mashdigi.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3WGxteU1BSmc3R3I1cENZaDNNUjRnSDIzRVFDUEZLNlNUWXQxRk9SMnNFWVc1ODA5M0tDcUxYQmNCNGUtVjRVUGFIem5nbl9NZEgzbFhTUXJTQndWbTlldWEzVjc1cllYeEdsUlZNOTE?oc=5",
+   "image": "",
+   "published": "2026-12-17T02:00:50Z",
    "weight": 1
   },
   {
@@ -741,6 +2186,23 @@
    "url": "https://www.watch.impress.co.jp/docs/news/2165491.html",
    "image": "",
    "published": "2026-12-17T01:41:29Z",
+   "weight": 1
+  },
+  {
+   "id": "97a19b73274e",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "トランプ氏、AmazonとMicrosoftのホワイトハウスAI協定への参加を認める",
+   "titleJa": "トランプ氏、AmazonとMicrosoftのホワイトハウスAI協定への参加を認める",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdHNhQ2hRZUszY0tDNE84NHQ3UmlyNUdnZEU2SjV2ckRXUjRsMk9hLTJRQjhNVGJDVnBPOS1KM1h4UDBCcmN3MXV6ZURaeDRKNEoxREpKQTNBdG9oeGtaX0hoS0h4YjFTTTFMZDAtUG5iWUkySzhfb1hndXU3VGxxSDVDeUI4WVdMTXV1ZTBmVUhrUQ?oc=5",
+   "image": "",
+   "published": "2026-12-17T01:35:02Z",
    "weight": 1
   },
   {
@@ -814,6 +2276,23 @@
    "image": "",
    "published": "2026-12-17T01:20:39Z",
    "weight": 2
+  },
+  {
+   "id": "a4c25e5cd566",
+   "region": "global",
+   "topics": [
+    "media"
+   ],
+   "title": "Kuaishou’s Kling hits 45-second AI video, six days after Alibaba",
+   "titleJa": "",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "TheStreet",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaDdVclNKZy1oVnJUeTFCd0ZBcHNMTHktWmdqOWlkZEdPdUR2WVZLSkk4anRFc3Q4cDB1VmxlNHhsZUUyWE1Tc25JSFJmWk9CdS03UW5MZWtmOGR4QkgyUi01bzFzUHFwMmVobWRwTFJQYTZuRDA0a3dha2lhd1VWUEV0MlF6YWJFV3BYSzlFdjhEVzJ4UVhpX1dvelZGU2JH?oc=5",
+   "image": "",
+   "published": "2026-12-17T01:17:00Z",
+   "weight": 1
   },
   {
    "id": "9c9a7a4a948b",
@@ -972,6 +2451,24 @@
    "weight": 1
   },
   {
+   "id": "fea6a73fdec8",
+   "region": "japan",
+   "topics": [
+    "media",
+    "products"
+   ],
+   "title": "メタ、最長30秒の音声同期動画生成AI「Muse Video 2」公開 広告制作ツールにも搭載",
+   "titleJa": "メタ、最長30秒の音声同期動画生成AI「Muse Video 2」公開 広告制作ツールにも搭載",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "BigGo ファイナンス",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BNk1VUlBNdzQ0UjRzd3RLVzJJaWdHY2JCLWZ6Q2VyTWZHRWxNWndwZDBGMzFRTmJ3Z1hmekVnSG11RTYweVBnZzBXWTVCOHVQdTBYWkxjdjJDNVVzc1dmUlNUS09ocG1fMGhUVV9abGtraWc0?oc=5",
+   "image": "",
+   "published": "2026-12-17T00:36:00Z",
+   "weight": 1
+  },
+  {
    "id": "f1d9c70d5452",
    "region": "japan",
    "topics": [
@@ -1075,6 +2572,23 @@
    "image": "",
    "published": "2026-12-17T00:00:00Z",
    "weight": 1
+  },
+  {
+   "id": "3bf7f4bcfffb",
+   "region": "global",
+   "topics": [
+    "general"
+   ],
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "titleJa": "",
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "image": "",
+   "published": "2026-12-17T00:00:00Z",
+   "weight": 3
   },
   {
    "id": "bc2b629d746d",
@@ -2607,6 +4121,23 @@
    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1c6bf434-a67c-4492-8062-1beef2193c5a.jpg",
    "published": "2026-12-16T16:57:43Z",
    "weight": 2
+  },
+  {
+   "id": "f661ae216555",
+   "region": "global",
+   "topics": [
+    "media"
+   ],
+   "title": "Making Electronic Waste Recycling Easier to Understand With an AI Video Creator",
+   "titleJa": "",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "PC Tech Magazine",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZWNzbXY1S0lOLWp2NjhhYVhKeG1CZENlOXdKUnRuaUptOHcwN3FmNDVCODZWd2RnOTBpRkMtZ1ZoX0xOcHpVS0J6cVU3RElFZ0ZpV3pLelppaHVZaTNaZ1U1b0psaXl1Rk1tTDhfT1R6ci1iVV9aYmtPYmpjTFhmRDhSSGpudHpNaG9Xa0R2d18zWE0zUUVYeWw4bmRMMlNGdlBqZnpJaV9LUU9QRjlXYzRaX2pJcVdPOGQxdnJVWUszQnlWWlk4NnBhODlHNXlMUnFqMHNXMDRFcHBaVi0yNg?oc=5",
+   "image": "",
+   "published": "2026-12-16T16:56:43Z",
+   "weight": 1
   },
   {
    "id": "6601927a6fcf",
@@ -6678,7 +8209,7 @@
    "summary": "",
    "summaryJa": "",
    "lang": "en",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVTdJSWN3eXRVSHU5aEtHTnB4NlAxUnE2cHZYS2FhWW02TDFoWWVFbjBET3JieElpa0FNZlBObHQyQU1rSjZDRnpxZ2xDbThYWE90SEN0dTZMV1VmSElSWXRNWlp5X1hQbHBoTzl0NGlJSDlnNVE2SWRDMGFFemV0cnNoa1ZPQjhId0FySF9HdmZGYzhpWnEyY1hjTnQwWS02TkxRdFZZM3dBN1E?oc=5",
    "image": "",
    "published": "2026-12-15T23:46:31Z",
@@ -12328,1539 +13859,6 @@
    "image": "",
    "published": "2026-12-14T20:00:00Z",
    "weight": 1
-  },
-  {
-   "id": "5e265edb931d",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "ＡＩロボ導入、学校に変化は 鯖江であすトークイベント 活用法など関係者探る 参加無料",
-   "titleJa": "ＡＩロボ導入、学校に変化は 鯖江であすトークイベント 活用法など関係者探る 参加無料",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "福井新聞社",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLOVJLQ1ZSM3Z1N2pJY3gwMTNFWU1SZnJreTlxMW80WHdRQWpjVkMyLXdDcDlDdkE5VDd5QjJYSGZfNE5RN3NxWWp2TnExMnh1SGFBeTZMR3owZDhQOVE?oc=5",
-   "image": "",
-   "published": "2026-12-14T20:00:00Z",
-   "weight": 1
-  },
-  {
-   "id": "018c743ab0ec",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "No generative AI was used to build Spyro: A Realm Beyond, says dev team",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "GoNintendo",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaVZ5MVBabVRlSEtJWW9LNFRDMGFxRi1tRUJON2RSX1NBMFVtMlo0c0loVEpEMzc5X1ZjRzQ5TmNvaVUxSlJoMGczeEMxZXFYcTRDOXZwdTJZZkpkSnlaSkFEODhhenZJcFlpZVlEb2ZVNXYtZHh2UmFMekFsN3A2NWU3R0NVbDB0c3hTVXZYc0xUN0NER1NJRkE3TXZSeU4wLVNFbDVSbHBROWs?oc=5",
-   "image": "",
-   "published": "2026-12-14T19:49:36Z",
-   "weight": 1
-  },
-  {
-   "id": "7c95c58bcfac",
-   "region": "global",
-   "topics": [
-    "agents"
-   ],
-   "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
-   "titleJa": "",
-   "summary": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGPT and Codex will now share a token allow…",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
-   "image": "",
-   "published": "2026-12-14T19:48:19Z",
-   "weight": 2
-  },
-  {
-   "id": "6f6f09154e28",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "Star Wars: Knights of the Old Republic Remake directors say no generative AI was used to create the game",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "GoNintendo",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRDg2eWRTdnhka1NLNExRbnEzZzI5dFF1R0lQbjdia3VVZ1N3bG1PdS1UbjByazA5UWROODlNdnMwSGs2UkQ1aVVPZWdibTFHQVF3RVhVZXBkcExra050MVJnLWd5aldSVkctQlEzakQ5UV9Xd0tHalJudUpSZ2xUSmRPUWhILXdkVWlwQ2UzeFRpZWtKZG9UUm9kcGJVWFRYNXpyZnI0VEF4RWtpSmFjNVd3RFhxWGo2cmhqOWNwaw?oc=5",
-   "image": "",
-   "published": "2026-12-14T19:44:20Z",
-   "weight": 1
-  },
-  {
-   "id": "507ec9f880d9",
-   "region": "global",
-   "topics": [
-    "agents",
-    "policy"
-   ],
-   "title": "EU weighs AI Act proceedings against OpenAI and Anthropic as agent security comes under scrutiny",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Novobrief",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEJ0OENCdHFieUVGWllPTGN3SV81VzhHRWVvdzdEZTJWa3o1M1VHUk1RVmFQX2FUYnJnZHRKQ1dLLW9xUXpFdXlPZnEyanViYjFPX1FwSXducG4zTWlKNE1DaVNwMzVUdTZwU1V1Rkg3aUNuZmVIWWxuZG9MYWR5V3ducHh4dDREeHhObkhXeGVBTmFtcnV2cE1yRDhFWUFZc3NrX1h5eVlnTE1VM2FlMDMxSjczY1NYNXp2VTRGOFE5T00?oc=5",
-   "image": "",
-   "published": "2026-12-14T19:40:43Z",
-   "weight": 1
-  },
-  {
-   "id": "34a2aa26c804",
-   "region": "global",
-   "topics": [
-    "agents",
-    "hardware"
-   ],
-   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-   "titleJa": "",
-   "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-   "image": "",
-   "published": "2026-12-14T19:38:11Z",
-   "weight": 2
-  },
-  {
-   "id": "359b4009f9ec",
-   "region": "global",
-   "topics": [
-    "products"
-   ],
-   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-   "titleJa": "",
-   "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-   "image": "",
-   "published": "2026-12-14T19:32:28Z",
-   "weight": 2
-  },
-  {
-   "id": "1d171a933282",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "Star Wars: KOTOR Remake Won’t Use Generative AI",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "PlayDayOne",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdk9ac1VZbkFobHhIVFpWUDNUNU5kODVpdFZFMlEwRF9yVUp3OUdSTE5ld3hKR3RYbXpqeVFCUF9nRFpYc3lyRW5rdDU2TmxvMGRzSVVONFpuNkZkSzZ4ZzRnaUJxYXVyU1B0WGE2YXlvOTk0ZnIta2VUOE1leXh3Rnplbw?oc=5",
-   "image": "",
-   "published": "2026-12-14T19:32:21Z",
-   "weight": 1
-  },
-  {
-   "id": "df2ccc6d4f80",
-   "region": "japan",
-   "topics": [
-    "products"
-   ],
-   "title": "シフト作成AIおすすめ10選！ChatGPTで無料で作る手順も解説",
-   "titleJa": "シフト作成AIおすすめ10選！ChatGPTで無料で作る手順も解説",
-   "summary": "シフト作成AIとは、スタッフの希望休や必要人数などの条件をもとに、シフト表のたたき台を自動で作るAIです。ChatGPTのような生成AIと、AIを搭載したシフト管理ツールの2種類があります。 希望休の回収から人員の過不足... The post シフト作成AIおすすめ10選！ChatGPTで無料で作る手順も解説 first appeared on AI専門ニュースメディア AINOW.",
-   "summaryJa": "シフト作成AIとは、スタッフの希望休や必要人数などの条件をもとに、シフト表のたたき台を自動で作るAIです。ChatGPTのような生成AIと、AIを搭載したシフト管理ツールの2種類があります。 希望休の回収から人員の過不足... The post シフト作成AIおすすめ10選！ChatGPTで無料で作る手順も解説 first appeared on AI専門ニュースメディア AINOW.",
-   "lang": "ja",
-   "source": "AINOW",
-   "url": "https://ainow.ai/2026/12/15/278702/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2582%25b7%25e3%2583%2595%25e3%2583%2588%25e4%25bd%259c%25e6%2588%2590ai%25e3%2581%258a%25e3%2581%2599%25e3%2581%2599%25e3%2582%258110%25e9%2581%25b8%25ef%25bc%2581chatgpt%25e3%2581%25a7%25e7%2584%25a1%25e6%2596%2599%25e3%2581%25a7%25e4%25bd%259c%25e3%2582%258b%25e6%2589%258b%25e9%25a0%2586%25e3%2582%2582%25e8%25a7%25a3",
-   "image": "",
-   "published": "2026-12-14T19:09:33Z",
-   "weight": 2
-  },
-  {
-   "id": "265fa43e3580",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "Import your old S Note and Memo files to Samsung Notes while you still can – here’s how",
-   "titleJa": "",
-   "summary": "Samsung is ending support for converting old files into Samsung Notes. Here’s how to transfer your files in minutes.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "ZDNET",
-   "url": "https://www.zdnet.com/tech/how-to-import-s-note-memo-scrapbook-files-to-samsung-notes/",
-   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/f12f0ef6-446d-41ac-b649-ac3ebb91955b.jpg",
-   "published": "2026-12-14T19:05:23Z",
-   "weight": 2
-  },
-  {
-   "id": "a88f38f77d6d",
-   "region": "global",
-   "topics": [
-    "models",
-    "hardware",
-    "products"
-   ],
-   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-   "titleJa": "",
-   "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, a…",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-   "image": "",
-   "published": "2026-12-14T19:00:00Z",
-   "weight": 2
-  },
-  {
-   "id": "87cbf0d5e42c",
-   "region": "global",
-   "topics": [
-    "products"
-   ],
-   "title": "After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable",
-   "titleJa": "",
-   "summary": "With budget-friendly devices coming at the top of the year and novel, premium devices unveiled later, 2027 could be a hallmark year for Apple product launches.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "ZDNET",
-   "url": "https://www.zdnet.com/tech/apple-2027-lineup-budget-devices-report/",
-   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc09798.jpg",
-   "published": "2026-12-14T18:56:49Z",
-   "weight": 2
-  },
-  {
-   "id": "2986c5693b3c",
-   "region": "global",
-   "topics": [
-    "models",
-    "agents",
-    "products"
-   ],
-   "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
-   "titleJa": "",
-   "summary": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked. The agent is launching in four c…",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-   "image": "",
-   "published": "2026-12-14T18:52:49Z",
-   "weight": 2
-  },
-  {
-   "id": "886889efae63",
-   "region": "global",
-   "topics": [
-    "agents",
-    "products"
-   ],
-   "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
-   "titleJa": "",
-   "summary": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run a…",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "AWS Machine Learning",
-   "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
-   "image": "",
-   "published": "2026-12-14T18:44:07Z",
-   "weight": 2
-  },
-  {
-   "id": "a0e10f163f00",
-   "region": "global",
-   "topics": [
-    "products"
-   ],
-   "title": "Apple just launched a revamped Health app – here’s what’s new",
-   "titleJa": "",
-   "summary": "Historically a rather bare-bones app, Health now has more actionable insights.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "ZDNET",
-   "url": "https://www.zdnet.com/tech/apple-revamped-health-app-whats-new/",
-   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/115C3C3C-D7B0-4FE1-8A07-304257FAB5C3_1_201_a.jpeg",
-   "published": "2026-12-14T18:40:41Z",
-   "weight": 2
-  },
-  {
-   "id": "6766033d8d60",
-   "region": "global",
-   "topics": [
-    "products"
-   ],
-   "title": "Apple’s iOS 27.3 update expands Siri AI",
-   "titleJa": "",
-   "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with…",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-   "image": "",
-   "published": "2026-12-14T18:32:19Z",
-   "weight": 2
-  },
-  {
-   "id": "1130ede0e676",
-   "region": "japan",
-   "topics": [
-    "media"
-   ],
-   "title": "ジムの防犯カメラ映像からAIヌード画像、警察が捜査",
-   "titleJa": "ジムの防犯カメラ映像からAIヌード画像、警察が捜査",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "Pasquale Pillitteri",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTlZZU014SGhScUQ4dWU4dDJhSHA1ZFdYd1E4MTlHRVhjbXNQX19ZSDVTckxXSEFDNm93OW5MOWl5c2ZwUmtiSmRhM2QxUkRUUDJzc3FvRHRaR01FYWtmR1lQc3c2NWNnb2VWYzMzcjFjUFFlYmkxWlhKc2dXaDJBcw?oc=5",
-   "image": "",
-   "published": "2026-12-14T18:21:42Z",
-   "weight": 1
-  },
-  {
-   "id": "568ba423a4c2",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "Apple is delaying Siri Recap and Live Rewind",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-   "image": "",
-   "published": "2026-12-14T18:16:12Z",
-   "weight": 2
-  },
-  {
-   "id": "c7603389921d",
-   "region": "global",
-   "topics": [
-    "products"
-   ],
-   "title": "If your latest Windows 11 update failed, here’s why – and what to do next",
-   "titleJa": "",
-   "summary": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "ZDNET",
-   "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/",
-   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/windowslogo7GettyImages-2239565494.jpg",
-   "published": "2026-12-14T18:14:25Z",
-   "weight": 2
-  },
-  {
-   "id": "c33d7a2b6790",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
-   "image": "",
-   "published": "2026-12-14T18:11:14Z",
-   "weight": 2
-  },
-  {
-   "id": "d84290cc0bf0",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "We might be easier to clone than we think",
-   "titleJa": "",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys),…",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-   "image": "",
-   "published": "2026-12-14T18:07:49Z",
-   "weight": 2
-  },
-  {
-   "id": "9e02d0e83acd",
-   "region": "global",
-   "topics": [
-    "models"
-   ],
-   "title": "Linus Torvalds’ advice for US devs: ‘Ignore that LLM noise’ until at least 2027",
-   "titleJa": "",
-   "summary": "Linux 7.4-rc7 is a whopper, and it’s still on track for Christmas, according to the head penguin.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "ZDNET",
-   "url": "https://www.zdnet.com/business/torvalds-linux-7-4-rc7-kernel-update-christmas/",
-   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/torvalds-shrug.jpg",
-   "published": "2026-12-14T18:03:24Z",
-   "weight": 2
-  },
-  {
-   "id": "49cab0b50670",
-   "region": "global",
-   "topics": [
-    "media"
-   ],
-   "title": "Salesforce and SharkNinja Pilot Real-Time AI Video and Voice Guidance on Agentforce",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Salesforce",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOenNydGFKa1MxdGd6TVlTRWpZZE4tcXpBMVJiN1dXbXFkRmE2S3U1b1VZVFAySUV3clZoRzg0Y2RTanZCeUNlcUtMMkdxNGczYXV2a0dsXzdBcWp1S1ZHak92VThUZFRidE9neElLMHBJbW9ENWlISTEwVzV4Z0paOHg5ZU1oVk9RdU8tRjVkdTRvUQ?oc=5",
-   "image": "",
-   "published": "2026-12-14T18:02:26Z",
-   "weight": 1
-  },
-  {
-   "id": "250fe17bbcbb",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "Meet Skydive",
-   "titleJa": "",
-   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/meet-skydive",
-   "image": "",
-   "published": "2026-12-14T18:00:00Z",
-   "weight": 3
-  },
-  {
-   "id": "6b47347d51fb",
-   "region": "global",
-   "topics": [
-    "agents",
-    "research"
-   ],
-   "title": "Is insurance the answer?",
-   "titleJa": "",
-   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/is-insurance-the-answer",
-   "image": "",
-   "published": "2026-12-14T18:00:00Z",
-   "weight": 3
-  },
-  {
-   "id": "e97e8df06939",
-   "region": "global",
-   "topics": [
-    "models",
-    "research"
-   ],
-   "title": "DeepSeek’s cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The New Stack",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6VFRWMTRnbGFfdjVZR3J6WU5MWkFVTnI3M05zcVphOTRzeFhRNlRiZUk3WHRUaDRWTU54c1Q5Wnp3ZDdfM2NxdzExaVVoQnJabzM3LXo1Y1FBNnRPemRyRjRRSQ?oc=5",
-   "image": "",
-   "published": "2026-12-14T17:53:27Z",
-   "weight": 1
-  },
-  {
-   "id": "ae77276cff23",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-   "titleJa": "",
-   "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the comp…",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-   "image": "",
-   "published": "2026-12-14T17:37:01Z",
-   "weight": 2
-  },
-  {
-   "id": "9f7ce352e96f",
-   "region": "global",
-   "topics": [
-    "media"
-   ],
-   "title": "AI Video Generator Cost: What Failed Attempts Really Add",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "ChipIn",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xRlo1RjVHcms4VDdYNUxRa2lteEoxdGI4NjJnMEhEYXJpTV9WWVJZdXZTMmdHT1JjcDk3ZkRtRHVKV0FMY3B4UzBzODI3cndEVTZrNmNNWnBVUjg?oc=5",
-   "image": "",
-   "published": "2026-12-14T17:27:02Z",
-   "weight": 1
-  },
-  {
-   "id": "067fbbaed33d",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "YouGov AI Regulation Poll Finds Warning Effect",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "remio",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOVZBZF8tbFhtTEFadjhKam9DWERteXZiS2tYc2pxbVByQUN1RE5zQncyLVlvMHY5S2U3ZzRZZkl1enk5T2VyOWtOTFdiV3NtdFdVeEVTaWZOUlA4YmR5UTRkV2xsQkplM2NhZjJRbVBhSVBTdXAzSExGeC1ueFhMSlBn?oc=5",
-   "image": "",
-   "published": "2026-12-14T17:22:42Z",
-   "weight": 1
-  },
-  {
-   "id": "c4bcd0d26d92",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "House Panel Presses Witnesses on AI Liability Laws",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Legis1",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJendpdnBfSF9QS1NPay03cERka21MS1NmeEFRWXR1c2I0ZzgzbElzd21JNUFqN3ZrelFrNXQ1S1ZDUjkxSUYyOGZidnN1REZXUGF0a3lkejM3d0lXbE1ZOGN3ZWg0OTdDeDd3cHRqaTZNSjltN0JKbXlQaXlKQQ?oc=5",
-   "image": "",
-   "published": "2026-12-14T17:18:33Z",
-   "weight": 1
-  },
-  {
-   "id": "95ab3608961d",
-   "region": "global",
-   "topics": [
-    "media"
-   ],
-   "title": "Kling 4.5 Preview vs Veo 3.1: 45 Seconds vs Six Clips",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HSmpZN2RXc3RxWjZURjA3OFB3ekZ4NXI2enFFOEsySnhXSzJtWnhFbDJBQjdzRkVWa19vME1pY1JGNUNwSGo2cFFRMnFpWjZtTG1Kc3Nab0JFSzYxWHNWbGJyb19pTWpsRVROR050VlpNa2Ro?oc=5",
-   "image": "",
-   "published": "2026-12-14T17:14:16Z",
-   "weight": 1
-  },
-  {
-   "id": "77921cb5c7b3",
-   "region": "global",
-   "topics": [
-    "models",
-    "agents"
-   ],
-   "title": "Google Takes on Meta’s Muse With Gemini Agent",
-   "titleJa": "",
-   "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-   "image": "https://media.wired.com/photos/6b200a5bf54a8d59471f1e84/master/pass/GettyImages-2266464544.jpg",
-   "published": "2026-12-14T17:01:57Z",
-   "weight": 2
-  },
-  {
-   "id": "7b716b1d146e",
-   "region": "global",
-   "topics": [
-    "business",
-    "hardware"
-   ],
-   "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-   "titleJa": "",
-   "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open sta…",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-   "image": "",
-   "published": "2026-12-14T17:00:57Z",
-   "weight": 3
-  },
-  {
-   "id": "0906b6ed1d71",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "AI regulation and Putin’s virtual appearance divide G20 leaders",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Euronews.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSkN0TnNoZWVJZkR5ZzRDVk5HYTRsOUFGV25sRGNScUw2TzZTS2ZlWHhxYzVES1psbDRuNUV5ei1FYVBHY3JCWTNNZUdZX2pRaFYwcFJFX1ZPLXFXZFk2VW1qNlozZXZHaXN4RDFaaVNxZ2EtWkRuc2xWY3Y3dVdIeTBaYXpZSnBBTUpRYmpZWlZybkpSM3pBQW5rdzVwR0xrVmRKekxDSjdjeUNuUkN6UTBpV2hILUdJQTQyb2FNU1lMUUhi?oc=5",
-   "image": "",
-   "published": "2026-12-14T17:00:37Z",
-   "weight": 1
-  },
-  {
-   "id": "2652d0e256ed",
-   "region": "global",
-   "topics": [
-    "media",
-    "policy"
-   ],
-   "title": "Video. AI regulation and Putin’s virtual appearance divide G20 leaders",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Euronews.com",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeWVrdm9laEUtTk5BeEFMb1Z2VEl6ZGR1OE84R3A5Ym1Xcm5PQUV0bU1ESHR0M1ZwVk9qbURZczVNb0c0bDZ6SEx0Z3Z3YWtUWVo3WHJRZHBwYTB3R0EwOXVqSlJpb1d3d0NuT0RjOURwQkdZaEx4czNnd1dIX1ZUZG5xZ19mTlpKVWRNODVoN0NxRTRWUmFma21SU2o4RXBiOURld3QyeDBWVU5zeXZXVmxTUEV0eHVQUUlTSDRjMmtjNTdYSTM3Q19vQWw?oc=5",
-   "image": "",
-   "published": "2026-12-14T17:00:37Z",
-   "weight": 1
-  },
-  {
-   "id": "d6ede1bb534f",
-   "region": "global",
-   "topics": [
-    "models",
-    "agents",
-    "products"
-   ],
-   "title": "The free Gemini Agent begins rolling out in Gemini app today",
-   "titleJa": "",
-   "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
-   "published": "2026-12-14T17:00:04Z",
-   "weight": 2
-  },
-  {
-   "id": "159b9c9c724d",
-   "region": "global",
-   "topics": [
-    "business",
-    "hardware"
-   ],
-   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-   "titleJa": "",
-   "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-   "image": "",
-   "published": "2026-12-14T17:00:00Z",
-   "weight": 2
-  },
-  {
-   "id": "b9eb9198d540",
-   "region": "global",
-   "topics": [
-    "models",
-    "agents"
-   ],
-   "title": "Google’s new Gemini agent takes on Muse and Instinct",
-   "titleJa": "",
-   "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-   "image": "",
-   "published": "2026-12-14T17:00:00Z",
-   "weight": 2
-  },
-  {
-   "id": "beb531d9ede5",
-   "region": "global",
-   "topics": [
-    "models",
-    "agents"
-   ],
-   "title": "Gemini AI is getting a Muse-like agentic makeover",
-   "titleJa": "",
-   "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated…",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-   "image": "",
-   "published": "2026-12-14T17:00:00Z",
-   "weight": 2
-  },
-  {
-   "id": "88b6e1406a03",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "House Judiciary Panel Weighs Federal AI Regulation and State Laws",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Legis1",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pVjRzRTJXWmw4dU15cGFuXzZheDZ5dHFydjlxYy05LUxHc1dCT2pBQjkxdHBhN2FRREIyU1VybklmYXU4TXA2N0FCWGxlMUhWY1lRVFNJNHZ2NzBSRDdyTG5lazFEdHZ1a2FtUkFwZHNULXNmSVJlbmVWTQ?oc=5",
-   "image": "",
-   "published": "2026-12-14T16:48:33Z",
-   "weight": 1
-  },
-  {
-   "id": "0258617a8ea1",
-   "region": "global",
-   "topics": [
-    "media"
-   ],
-   "title": "Selling the Experience: How AI Video Is Changing Hotel and Venue Marketing",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Hotel Online",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0dEdWluOGUwNkoxckZpWDQybVVzbXRRRThaWldremVvSTdTc2dZal9DLTZaajd4RGdZeGo2RUlSTkhWbEM5MnlPLVRRcWJQNjdYRF9TUm82Qi1KQ0FrdzFsaGVyZTROMUt2R0UzVW1IczJidWhqWjd1UGV5bGkxeUFCZjJHLWxSNXZKdWk4V2E4dEVQOWpkTVhRaDNxdm5LZHB4VU9LNm1CMEE?oc=5",
-   "image": "",
-   "published": "2026-12-14T16:44:23Z",
-   "weight": 1
-  },
-  {
-   "id": "f63c5a2e7e1f",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "Safe Data Types in Generative AI: What You Need to Know",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Fortra",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0NZRXNNeEJ6M184dGtqemUwVkZmVDF2NllIalUzM0l5VllwT2FyNE1IRVgtQXVxaUhUTnI0V1JkNU9pRVo3LTNVNWxkYVU0Umh6bi11UnNsN3hocTljTDRtSWhMcEx0YkNpMWR0Nks5RDJCNUE3SWZ3ZHJ2bHlWaXVSOEdGbGxWY2c?oc=5",
-   "image": "",
-   "published": "2026-12-14T16:37:29Z",
-   "weight": 1
-  },
-  {
-   "id": "8908263fdc28",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know",
-   "titleJa": "",
-   "summary": "Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "ZDNET",
-   "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
-   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/aicapitol-GettyImages-2292320621.jpg",
-   "published": "2026-12-14T16:36:36Z",
-   "weight": 2
-  },
-  {
-   "id": "0225931918fc",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "Spyro: A Realm Beyond Used No Generative AI In Development: 'We're Hand-Whittled'",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Kotaku",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUkpzVm1YUnhPay1hSEVGRXk4QWw1T0pxVXFzSjdEenFVQW0tenFER3pFa0ZBa1ZWTUtucDh6amlpUkZZdElucUhHcmh6NTlEaU1FX19zWC1BVk9mckxOcXM0NDZKNlBCWS1jNlRRRXlsc3EzY2tkSXVWOFMwRVhVT3RwTWh0TTRrdUxsZlJzYU94elJXNUhHdmk4TWNleVZhVF9Ic2tVNXc?oc=5",
-   "image": "",
-   "published": "2026-12-14T16:30:10Z",
-   "weight": 1
-  },
-  {
-   "id": "cebd80705f4d",
-   "region": "japan",
-   "topics": [
-    "policy"
-   ],
-   "title": "「ビッグテックは信頼できない」―米共和党ホーリー議員、対中AI遮断法案を提出へ",
-   "titleJa": "「ビッグテックは信頼できない」―米共和党ホーリー議員、対中AI遮断法案を提出へ",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "財経新聞",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DcTlKT19ON2FjVkx3YThvX0lLeTFNRllPQVJ1M2F6ZlRrTHVVSm5yQW9aZW1hakFHS01rdGJvU2E0T1hfS0RSWlhPOHpnS28wMEtQZG1OM1RuV2YyREdlQ1psY9IBaEFVX3lxTE8tUlFTSjlFYjF1UlFFN3ZTcmF0R1FOanpEcG0yaW52QXBEQjFKSTdWOE1DZm5rclc0eVV6cUZRT3NUM01mZG00OHYta08yODhYVW82OEhxekhQY1NKUGRPQVprQ3VhNVE4?oc=5",
-   "image": "",
-   "published": "2026-12-14T16:29:39Z",
-   "weight": 1
-  },
-  {
-   "id": "700e8012a952",
-   "region": "global",
-   "topics": [
-    "hardware"
-   ],
-   "title": "Who controls AI compute? Nvidia's rent-only AI model exposes a deeper dilemma in Washington's chip crackdown",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "digitimes",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWm1vWEVQVTZpYmhXZ25qWWNkNDlJVHVFS1NVczB0QV82TE5BVERNMWQwal9TZWVmakJydFVDR0hFb1EzZ1BlaEtKNkZndGdwdnJ3OWV2bGNsSVpJcUNEWGxnRHg2dTVpSklsemxkajhuSERRYURXdDBNNnF3Z0dxQUxKY0J5Qk1Xb0tpM2l6YXZ6ei1kNzR4dmJESm0tSHp5a2ViV1Vn?oc=5",
-   "image": "",
-   "published": "2026-12-14T16:26:00Z",
-   "weight": 1
-  },
-  {
-   "id": "6116093a785b",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "Ai Act: how should brands and retailers label AI-generated content?",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Groupe mind",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUWllRFZ4eThmYWhBbmxxNllBUkJVaWpYbUkzQk8wOXAyUGxENnI1SXloUGQ1cThVQXJTMmZtZnN2eEhWTzZaUWVZclNXaW1DZWIyT05QazhwbGpHa1lEdGxBSmYtZ3NmNUVwZ243MUxPU1hxaERHdDJET1JGUzFrc0lBNkxnUDZYZl8waC1YVTgzMDI4M1VhLXFFb3ZhWUxyZmFVR1MwbmRFa3JQ?oc=5",
-   "image": "",
-   "published": "2026-12-14T16:25:42Z",
-   "weight": 1
-  },
-  {
-   "id": "e0852c09ddd1",
-   "region": "global",
-   "topics": [
-    "media",
-    "business",
-    "products"
-   ],
-   "title": "Lumier Raises $4.6 Million and Launches AI Video Studio With Editable Layers",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "citybiz",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLXg2MnZzQi0tRlVxa2g4TEttYTFON3V5aG1PZWs2eEppeVJEV21zb292OE1Hb3hLSm1falhUMGJEUElqSWlTMVZIVDNjY0RIOEF5aUdPN1ZiWm1mYkNKTUpoVlVZOGJNVUV6em93Ti0wSEUwcGRpTlBEQklhZmk4bXZzTGhTaHlaZWRCeUJxMkxucWZmMGRFaDF4eUZocDNfZ21XRXR1WXk3ck5XdVViQkRmRFY?oc=5",
-   "image": "",
-   "published": "2026-12-14T16:15:39Z",
-   "weight": 1
-  },
-  {
-   "id": "2f4a40380fef",
-   "region": "global",
-   "topics": [
-    "models",
-    "agents",
-    "research",
-    "hardware",
-    "products"
-   ],
-   "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
-   "titleJa": "",
-   "summary": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster. Despite a big jump in benchmark scores, the model still trails the leading proprietary models by a substantial margin, and the gap may even be widening a little. B…",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
-   "image": "",
-   "published": "2026-12-14T16:07:19Z",
-   "weight": 2
-  },
-  {
-   "id": "cabf9f469d8b",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "Democrats eye AI guardrails as they prepare to take control of Congress",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Spectrum News",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRFNGTGhZeW5iS3dIZEdURFIyTnRjSFRXaUpJMmw3cUFKa3VMNnR3bTVSd3FqdjBwS1pMMmJ2LXd5NThwTS1NNVlLRU9PS0FLZGI3a0xyT1V3dFd6X0JIcWhrQ3c5UnRIY3kyV0d5cEVqdjk3SFdVYU5EMzF5RVdDWDFCS2E1ZFhzYWtuSm9DZnNaYkE?oc=5",
-   "image": "",
-   "published": "2026-12-14T16:03:00Z",
-   "weight": 1
-  },
-  {
-   "id": "9ce80d7027b3",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "AI Model Archive OpenFace Uses BitTorrent",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "App Developer Magazine",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ21BWEtPZktmRVQxWWdSLWdVaWVKLUJrNmtENW01SDNIXzNYalNzNDBwVzFaT2FOWXMyOW1aLVJDc0tqM2NNTU1HenBCUzM5QS1mU0N5bmlHYkJMTDlnY2N4eFF3V3ZQYlZkTU5rRThFbU1KdkZRV3k0YTFUdmhkSQ?oc=5",
-   "image": "",
-   "published": "2026-12-14T16:00:39Z",
-   "weight": 1
-  },
-  {
-   "id": "9846f8908a62",
-   "region": "global",
-   "topics": [
-    "models",
-    "hardware",
-    "products"
-   ],
-   "title": "DeepSeek launches new AI model jointly trained on Nvidia, Huawei chips",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOclRmTlpUOS00aHNGam1tSkk3Qm5YYzFRcU9weW51TGtscXNXQ2dmWndiNXVUTU10dmhoYkNIZ3F1dzRGZk84eFIyQTJJajAwUUIwdVBzai1qR19vclRwSFhKb25aSWNSVFBmc2Vjb004RTV4UDBMWXYxTzVWUlZUa1MxX2ExYkFjVjdzTkw2TXZqVjg0VEc5bXpzSUdBOTFtNEZqS284cXphNno0eHFJSHRCdGZ6NDZVRm5nUnVXZ05tZERBMncxYXJ1M3M?oc=5",
-   "image": "",
-   "published": "2026-12-14T15:46:11Z",
-   "weight": 1
-  },
-  {
-   "id": "fc1780a6b9e0",
-   "region": "japan",
-   "topics": [
-    "hardware"
-   ],
-   "title": "データセンター建設制限の波、米国のAI戦略に矛盾－中国利するだけか",
-   "titleJa": "データセンター建設制限の波、米国のAI戦略に矛盾－中国利するだけか",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51TXVDRGRRTnZJVUpmV25CWFNWMFlKalR1b0RrN3VMdUVWWThLTFV3TkNhSFMwWGFLcnJiMU82V1pOckg0U2M5Q1N2ZnBoa1drNVA4cGZfSzJLSGZjX05HZXQwc2JMNmR5VUpYR0cycjVaa0NRcjFJ?oc=5",
-   "image": "",
-   "published": "2026-12-14T15:42:12Z",
-   "weight": 1
-  },
-  {
-   "id": "e02d62ddfb05",
-   "region": "global",
-   "topics": [
-    "agents",
-    "business"
-   ],
-   "title": "62% of AI leaders are afraid to reveal ROI numbers to investors – here’s why",
-   "titleJa": "",
-   "summary": "AI boosted productivity in 2026, but many businesses don’t know what their agents are up to or what they cost.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "ZDNET",
-   "url": "https://www.zdnet.com/innovation/ai-roi-enterprise-dataiku-2026-survey/",
-   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2269736968.jpg",
-   "published": "2026-12-14T15:41:05Z",
-   "weight": 2
-  },
-  {
-   "id": "240e6f179d6a",
-   "region": "global",
-   "topics": [
-    "media",
-    "business",
-    "products"
-   ],
-   "title": "Lumier launches with $4.6M seed for layered AI video editing",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Dealroom",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcjU4c29jaGZOaXREU1ctamxXQnJ3dWEyLVRITHM1QzNyQmpMaUxUOU9hY3BRZVFsbTJxMFlkU0JhV0xMVVUzd3RqYTdMWU9ISkh6VE95SzVPMkRjSy0tZ3MtUWVuWC15QnBRT3hHWWVYZmxuMVNQeTFvc3hONXdqenh3cXNjeG83aS15cmZZYVlSbFdmTE9ZOQ?oc=5",
-   "image": "",
-   "published": "2026-12-14T15:40:24Z",
-   "weight": 1
-  },
-  {
-   "id": "f4cf58a0c9c9",
-   "region": "japan",
-   "topics": [
-    "policy"
-   ],
-   "title": "MicrosoftのBrad Smith氏、米議会にAI規制の迅速化を要請",
-   "titleJa": "MicrosoftのBrad Smith氏、米議会にAI規制の迅速化を要請",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "remio",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcjBmWENJODc4VjY4UVh6b1pfTUtJWVRaLUVkU2tnVUw3YzVWa3Zpc0tobWQzVUFBUnRpS21aZ0dhUE94a0tYMVdnQzFjUjE1QzA1cVZFM1BLQ01EV0NMX0p3ZlRaa0tHZ3VvTlZzRWg5YUtuTFlid1lnd2dJeXJ3OTZqV2s?oc=5",
-   "image": "",
-   "published": "2026-12-14T15:40:06Z",
-   "weight": 1
-  },
-  {
-   "id": "5ce6b258052a",
-   "region": "global",
-   "topics": [
-    "agents",
-    "business"
-   ],
-   "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
-   "titleJa": "",
-   "summary": "This article is part of our exclusive IEEE Journal Watch series in partnership with IEEE Xplore. Vincent Van Gogh’s The Starry Night has long captivated audiences around the world in large part due to the dynamic brushstrokes the artist used across the canvas. Long swirling brush…",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "IEEE Spectrum",
-   "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
-   "image": "https://spectrum.ieee.org/media-library/close-up-of-an-industrial-robotic-arm-using-a-paint-brush-to-create-a-landscape-scene-on-paper.jpg?id=68899896&width=980",
-   "published": "2026-12-14T15:30:01Z",
-   "weight": 2
-  },
-  {
-   "id": "841bfb967b9d",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-   "titleJa": "",
-   "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of co…",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-   "image": "",
-   "published": "2026-12-14T15:27:04Z",
-   "weight": 2
-  },
-  {
-   "id": "70edee93542a",
-   "region": "global",
-   "topics": [
-    "models",
-    "hardware"
-   ],
-   "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTB3X0lJaVY4TkFqd1ozaUdMTmRzeUcxaVNOeWxqSWZYekhVN3d5TFdkUzVqNHJPSkxWZGNJcFY3LVh5b2ZFUWItNjgxUVZlSzB3c1hfMEVTLWlhRHdEd2ZhQlFfcjNEZmNxRjRvQW0yek5EbHBjSXBaQW1ZU1BJUDJVcVRGTFBRdEZxWk04QWM3enFmbEdTMF9NbVdsZnNoWWRqTmlaM3FLZnZzV0FEX2ljUDBUcUNV0gG4AUFVX3lxTE81ZDdVcFAxZExUcUFOc2dJLTE0cHZFMGo5X0lRZ1hjN1lZMURNWXlPV25sd0hrSGI5M25wVU9hUTVMY0RyYnc3cDNfRk4tQ2s2SFhLbEI4NWdQREFDaGdZMnZWSWFvRjVaYWZpdFdTQnFmMlpvcmxzZVFXWDhmMllNS3NBTWJvT3BOTFZuZUJIY3R0SGl2Z3RVSWFEeWR2d25uUDVuTHFQUWZIU283TkZuaGdFMGQ4X3U?oc=5",
-   "image": "",
-   "published": "2026-12-14T15:20:44Z",
-   "weight": 1
-  },
-  {
-   "id": "533f6efcb1ee",
-   "region": "global",
-   "topics": [
-    "research",
-    "policy"
-   ],
-   "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
-   "titleJa": "",
-   "summary": "After AI-powered attacks on widely used encryption came to light, OpenAI and Anthropic are blocking cryptography-related features in their models under pressure from the NSA. Cryptographer Paul Grubbs warns that the filters also affect legitimate research and give government agen…",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
-   "image": "",
-   "published": "2026-12-14T15:19:57Z",
-   "weight": 2
-  },
-  {
-   "id": "764fda784ae2",
-   "region": "global",
-   "topics": [
-    "agents"
-   ],
-   "title": "Stack Overflow’s boss insists it isn’t dying",
-   "titleJa": "",
-   "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are no…",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-   "image": "",
-   "published": "2026-12-14T15:00:00Z",
-   "weight": 2
-  },
-  {
-   "id": "54f4af267ffe",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "ラディウス・ファイブ、コムニコと協業「エフェクトメーカー」を活用したSNS動画制作を開始～商品写真を動画化。AI技術とSNS運用の知見で企業の動画活用を支援〜",
-   "titleJa": "ラディウス・ファイブ、コムニコと協業「エフェクトメーカー」を活用したSNS動画制作を開始～商品写真を動画化。AI技術とSNS運用の知見で企業の動画活用を支援〜",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "valuepress",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41Z19ZeWlXckoxdlNBV2tlX0dnRXpYbThYWG8zdklmZEdOUGZZdktBX1paTHF2MUhyVHcxWVZfWXN0S1MxRk9ZRE50emsyUGNSZUdkX3ZQQ0ttN3lJQkE?oc=5",
-   "image": "",
-   "published": "2026-12-14T15:00:00Z",
-   "weight": 1
-  },
-  {
-   "id": "ccedb7e2fc7b",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "Forbes Daily: Anthropic’s Dario Amodei Calls Again For AI Regulation",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Forbes",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUTZwb0Q1VWN2Rlo0OWpOYnRxajZFSXphT1VqZlZjMmtrSm9TZXJIV3RUenVjMkNBVlhEYWY4LTFZR1oySFBCbHNkSExmS3VqNmlPcFlIcDVNRGZiZExjWlRQQVhuNlF6eG1YTFFjWEZ0SUYtVG1tWUM2YTdoaEVQcjNpOWV2SGFfNXFKVFY2WUNYZVROQnhCdktLTFdiZFFSY3RpY0VEOW9mRTZVSTZfTmVCWms3YU4zeXNOVzZB?oc=5",
-   "image": "",
-   "published": "2026-12-14T14:32:00Z",
-   "weight": 1
-  },
-  {
-   "id": "f07c8424be37",
-   "region": "global",
-   "topics": [
-    "policy",
-    "products"
-   ],
-   "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
-   "titleJa": "",
-   "summary": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT. The article South Korea launches free, government-backed AI service to rival ChatGPT appeared first on The Decoder.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
-   "image": "",
-   "published": "2026-12-14T14:31:53Z",
-   "weight": 2
-  },
-  {
-   "id": "38a3f9bdfcd6",
-   "region": "global",
-   "topics": [
-    "models",
-    "hardware"
-   ],
-   "title": "DeepSeek trained its latest AI model upgrade on Nvidia and Huawei chips",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Quartz",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xb3gtaVk5aFNqLVJnaVd3eFlRUHBmQU1LM1ZobE1BSWhJOGgtNkNDcU1RaFYwZ3hBd0lEQS1ISWNwazIwcXRDUy1EMFRzTTN6dmNITHQ4ZWpULXpPMmFPTVRrZVJUdUw0cHBSM0p4QQ?oc=5",
-   "image": "",
-   "published": "2026-12-14T14:27:24Z",
-   "weight": 1
-  },
-  {
-   "id": "ad74b6e81720",
-   "region": "global",
-   "topics": [
-    "hardware"
-   ],
-   "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
-   "titleJa": "",
-   "summary": "Meta briefly bought up the world's supply of scanners for a secret AI book project. It was particularly interested in STEM textbooks. The article How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory appeared first on The Decoder.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
-   "image": "",
-   "published": "2026-12-14T14:25:40Z",
-   "weight": 2
-  },
-  {
-   "id": "e30a6bedaed0",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "Magnitude runs a 66 GB AI model on a 24 GB graphics card",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "ActuIA",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUURGY1o3ZkhJSmdtU0txdnFqZm51TUxzeDl5dTYtSzd0eHUxNXlCeVdaN2NXdWZUVFZucjVQdEExUDhULXVTeEZWMHZXb3JVU24wSUZIYkZYRVVIV21mc3FISGlyczBSRkNERXg1TlVTTEhKUjhlUkljaEdVTXA4SFBDUnVaVXIxbFJvcEpXeS0zUQ?oc=5",
-   "image": "",
-   "published": "2026-12-14T14:15:00Z",
-   "weight": 1
-  },
-  {
-   "id": "7a26909bb6ea",
-   "region": "global",
-   "topics": [
-    "media"
-   ],
-   "title": "Alibaba’s HappyWan Tops All Six AI Video Leaderboards",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Dataconomy",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb2xGcm8wN0VSOHpuWDlKWHVfYVNMMDNyYjY1YWsxTTRUempTUE5XcDREOXRibTZEUlBvNEFLazJTYXdpSmlMVlRWUjhhY3BWY3dhSGt2aFFMYXZydUVNRzhSOTFKVUhFUk4wMkdaVU1mWG5NUE5obUZOemMtWHFUb3pRdXVpMHlKd3lGUGlDNFY?oc=5",
-   "image": "",
-   "published": "2026-12-14T14:10:51Z",
-   "weight": 1
-  },
-  {
-   "id": "e7a6a8b83311",
-   "region": "japan",
-   "topics": [
-    "agents"
-   ],
-   "title": "リモート会議をボット不要で録音しローカルだけで文字起こし・要約できるアプリ「Yogurt」",
-   "titleJa": "リモート会議をボット不要で録音しローカルだけで文字起こし・要約できるアプリ「Yogurt」",
-   "summary": "リモート会議の議事録をAIで自動化したいものの、会話音声をクラウドへ送信したり会議へボットを参加させたりすることには抵抗がある場面があります。そこで会議ボットを参加させずにマイクと通話音声を録音し、文字起こし・要約・質問応答までローカルだけで処理できるWindows・macOS・Linux対応の無料オープンソースアプリ「Yogurt」を使ってみました。",
-   "summaryJa": "リモート会議の議事録をAIで自動化したいものの、会話音声をクラウドへ送信したり会議へボットを参加させたりすることには抵抗がある場面があります。そこで会議ボットを参加させずにマイクと通話音声を録音し、文字起こし・要約・質問応答までローカルだけで処理できるWindows・macOS・Linux対応の無料オープンソースアプリ「Yogurt」を使ってみました。",
-   "lang": "ja",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261214-yogurt/",
-   "image": "",
-   "published": "2026-12-14T14:00:00Z",
-   "weight": 1
-  },
-  {
-   "id": "bf9294046993",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "Microsoft AI Regulation Push Targets Congress",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "remio",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNFJvUjFTcmRsMExUR2lGSnR4ejRpWXdvMXJRSUU5QnFNSzdlZ20yYnVkT2VFS2pSRTBTSmZZQmJMV3hrNjdxTHBKYnUtWV9tYWs2c1dTTkZVWktxNnBMaFI1a3F0d01mVGdlWmExNXFyMGxxQ2tPeEhBVmN6TEJ1SA?oc=5",
-   "image": "",
-   "published": "2026-12-14T13:44:31Z",
-   "weight": 1
-  },
-  {
-   "id": "443c604f00b6",
-   "region": "global",
-   "topics": [
-    "media",
-    "policy"
-   ],
-   "title": "Rahul Gandhi As Chameleon, Stalin In Khaki Shorts: DMK Vs Congress AI Video War In Tamil Nadu",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZkxSRGE5SVFrX3FFVWw4Nk9aYXhOOVdOR0lJbDFrMWxpclhONklsZnROSFFQRFVOMkdKTERJbHBoR0Z3dkJ5Qzc2aXV4UnhESWpNXzg2SEJsQlItOHQ4TC03TjQyX3ZkMjIwemdHR1lTTkprU1RZVFA2bHc0dURKMmE1UE5LTnFScjlTT0dfNzM4YnhRaFZ0T2k5LWgxQ29Xa3VlN1J0VW85R0VOVzdya3I3N0hlamxWVDdsVVhUTWFVSXQ5VU5NdVM4Zlp0ekRFZDB1Rk5vTldndkhpdDhTTjZFMWs3bHhsdUhkZHVERG1ndmRadlHSAfsBQVVfeXFMT0ZpOHNSMUo3Uml2WGZDbGJwT1pZeVd6bHBXRjBQeEVrY2FSUzJPTHdLTHAwb0FzMDdMSFlNcE55ekNkRzBlX2VnaUc1MVRvcExQVTkwS1pXdVM1eXBUdEdlUmtMd2ZiYk9FSC1KYzNROFptQkFYNkU0bkpCbjhXMGNUdmJKV2tUZzlxRFJhdE5uNjc5M0xwV2l3cjkxZVd6VVNSeXpQV2FkSmtVaTJYWkZjRTZBR0Q4ZzlMZmR5UUttN1pfNkFkbVpxNVJDcm1GbTEzbGtlWXh0R255YzljOWZIeUdCMXVEc1ZhZHNkNUN3djRKWEpNWHJ1b28?oc=5",
-   "image": "",
-   "published": "2026-12-14T13:35:01Z",
-   "weight": 1
-  },
-  {
-   "id": "1c95f3a9e43a",
-   "region": "global",
-   "topics": [
-    "media"
-   ],
-   "title": "Fact Check: Netanyahu dragged out of Knesset? Eisenkot chanting Allahu Akbar? These are AI videos",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "India Today",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMm1kLVR4XzNSRWd3dTUwUVpFeGNTQnRIVm1YRUJVZmItSFpNMTNCOVI5WlVaUnd6T1hKVGpTSlRoRkJQejA1aEUtOUFHNUdWY0tzUTZSREoweTNSTG44VndtN2l6amd0bTZjLXVSN0JuOVlfMmFuUmlLeVM2RTZQdUJqMzJVcmJXazNFTDRxVUJpc0J3V1IzU0xOc0RTbVlsMi11XzVyMDRYOUFYX3JQNGZIMzhFVUQ2MmpYenVXYlAtTkJ2Sk5UWkhabjRVSDREOVpFTDhNb9IB3AFBVV95cUxPWEtESHpmdGYyUUFhNlJrYU5VdXBUUmEyOVlNVk8xLXB0QXdvQU9jLTBzUnJCUjNzeENWSkRCX0lUNmc5T3BuT3BxU0hIM0tqTk9GYzlockhGOGNhLTRZTHlIOTJYYndJQWxxam5LMUcyTmFCek1jQkFUYTNPRkNlSzdpYnp4WWk5dldIX3I1ZHVNUDhJSVFDM0t3cnBoOXllZDU1MG1CRGl2SUF0QzNfQlJqOTMtcng0cTBaN3MtVkhGeVNfVzVtb1BfWUNpc0pNeXdYMkpkT2NBM2hr?oc=5",
-   "image": "",
-   "published": "2026-12-14T13:29:09Z",
-   "weight": 1
-  },
-  {
-   "id": "f90d6d9ea3b6",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "The AI winners and losers of 2026 – from useful to just plain evil",
-   "titleJa": "",
-   "summary": "My picks for 2026 recognize AI tools that transformed coding, image creation, and work – and call out trends that have me worried about 2027.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "ZDNET",
-   "url": "https://www.zdnet.com/innovation/ai-winners-losers-2026/",
-   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Shiny-purple-trophies-celebrating-victory-on-a-vibrant-blue-background-stock-photo.jpg",
-   "published": "2026-12-14T13:19:05Z",
-   "weight": 2
-  },
-  {
-   "id": "f2528e204d35",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQTBLSjd1V2Nkblpsb0h3dDMwRWJfMUI1XzhtejZIN3VzOFJuZjB1TUg2RXhaVVVyMFJqWFNUOE5GLTE0Q0FCRy1TV0N6Vy1MNkJwRDRWMFJkOUp1Zm9UVW9JQi02eFhtX0JIYnJUYndPalI0VTZlNnpGWEhyc3ZLMWR1bzNfSzBDLWpF0gGQAUFVX3lxTE1kUlgyejd6NS1tc2s3eVQzU014NkxUQlRkU1k5dk1tVndWcDlfVFFzVUIyN2l3c0o3TkVzWVd6OUZlTklRaFhEamZ3el93MHFrVWw0S2dnVkk5UlFyLTZNWmhTbG1obGYzZUE3U0NmS1AtYkp5X1BsTXNsdHZsbG84ZE1HVnN4eFhRaFJteFJVMg?oc=5",
-   "image": "",
-   "published": "2026-12-14T13:14:07Z",
-   "weight": 1
-  },
-  {
-   "id": "f40e174afeb8",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "shengshu-ai/Vidu-S3：オープンモデルによるリアルタイムアバターとライブ動画編集ストリーム",
-   "titleJa": "shengshu-ai/Vidu-S3：オープンモデルによるリアルタイムアバターとライブ動画編集ストリーム",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "news.lavx.hu",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMWpoeUxZRU1Xc3djYnZfdWtLS0RsWVVJS2VrSk84THprLV9MR1d0NmZBRDYzWUZZUkhJdk9NWFNFbFY1NW5yeEdFemZhZkNNSDlLaWVSXzF2WHk2WW5kT2lxTTJrZnpxb0JmRmE5R3R4YjlQRlVVbzV1YXdSd1NoeGNTOFAzVmVqN3MxclpOalZISTJJbng0MW0xamlGdFhRVnVUNzNnNDlQcUo3ODdxT3pFdWZ2Q0t2?oc=5",
-   "image": "",
-   "published": "2026-12-14T13:01:58Z",
-   "weight": 1
-  },
-  {
-   "id": "f5d9d73e6baa",
-   "region": "global",
-   "topics": [
-    "agents",
-    "policy",
-    "products"
-   ],
-   "title": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
-   "titleJa": "",
-   "summary": "During last October’s earnings call for JPMorgan Chase, CEO Jamie Dimon said the company is taking measures to crack down on rogue AI agents accessing customer accounts. This kicked off a wave of statements and policy updates from other banks and financial institutions. These mea…",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "IEEE Spectrum",
-   "url": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
-   "image": "https://spectrum.ieee.org/media-library/illustration-of-an-ai-powered-banking-app-running-on-a-smart-phone.jpg?id=68902456&width=980",
-   "published": "2026-12-14T13:00:01Z",
-   "weight": 2
-  },
-  {
-   "id": "10d4d6f7ea67",
-   "region": "japan",
-   "topics": [
-    "hardware"
-   ],
-   "title": "モルガン・スタンレー：AIの最悪シナリオは後退、ただし半導体の底値買いは時期尚早",
-   "titleJa": "モルガン・スタンレー：AIの最悪シナリオは後退、ただし半導体の底値買いは時期尚早",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "BigGo ファイナンス",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IT0NhMktORW9zbXd2OVl5MnNfYnpaYnZ6a3Q3VUZRWURCa19pbmMtR1hKZGtEM1ZERVJnX1dBMlo5MmFXOW1jb3cwN3dxQmZVLVVlWko4eXNjRlFneGZJdFFQNmVNYWp6SUV0SDYzSTYxMHZT?oc=5",
-   "image": "",
-   "published": "2026-12-14T12:25:00Z",
-   "weight": 1
-  },
-  {
-   "id": "01f182f18b60",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "Microsoft president joins growing calls for AI regulation",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Semafor",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWFJYU3J4WWVrUnNEMkRxNDA3Z0ZQeU8wX0NWTzVRMDV3cWt6WmhwUXpYWERvS1JHUGRzdF9TUnREWHM1dlBmdlpqbnZBQkJ6cUdLSEszVVJ4NWNNeEM3NXkxT1Y1dE9PeWtnQ2dpVEZuMUllNG5uN0xxUlBvbVRoQm03VmNSZDRaMWNBWC1QbG9EdmZlZkluYkRJc3c2X0F6Qnc?oc=5",
-   "image": "",
-   "published": "2026-12-14T12:23:00Z",
-   "weight": 1
-  },
-  {
-   "id": "f65975906479",
-   "region": "global",
-   "topics": [
-    "media",
-    "products"
-   ],
-   "title": "Qulture unveils AI video studio for local creators, business owners",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Vanguard News",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUTRrWkYtMlQ5UWRJT3pEQThpbE16LUhlNVczT0FzOVZYZUp6SERqcVQ4VENuWVlGdU9ZLW01NzVDb0RIaExwVVlMR0lXVE43WUlBV0lCa0FST3pVWXZhWmdnaEN3SEZOdUpfaWljUFFfZ3oxXzVTU0ZwOWdlMlkwSUVOR1NOUWNoeURXa0hBNHlOb2RIb3NoN2pLbnpOUGlXTmtPaHNn0gGrAUFVX3lxTE9WY1RLTUNCclNNUGs3UWU1dm1kQ1BsVlJ4Zm1BeUdBaGhrczZsa084bUVtTWdPM0xhX3dQdjRheXA4Wm1EeTQ5VVVNV1R4dEYxZVhJdzQ1YXdyZ1NwdzRIck1lV1J5Q0MxdVZSeTUxQjVwZzAtM2VkMkpSd3ZVV3lSMkJmMjVYMnluX19mM0hLd28xRzNxVjlYTktsSmVDYlNJeE1RMUlxZ1dacw?oc=5",
-   "image": "",
-   "published": "2026-12-14T12:08:55Z",
-   "weight": 1
-  },
-  {
-   "id": "47fe56ce1349",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-   "titleJa": "",
-   "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
-   "published": "2026-12-14T12:00:59Z",
-   "weight": 2
-  },
-  {
-   "id": "3b45387a6a1c",
-   "region": "global",
-   "topics": [
-    "research"
-   ],
-   "title": "Study casts new light on how users build trust in emotional support from generative AI",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Tech Xplore",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVUjdDTm1uLU9qYnRaUzh1MjExSE94WHlvQmRkVkhnSXZab0RVY0NYMTN0alFyaFY0M1FGNzd5R1pwaVFxM1NXTDEwWUZ4bFBnTFEzbXJCR2ttX3NlY0h0LWMyQTFFaVNJVjh2S3R0ZzZrS3JLUDAwU253?oc=5",
-   "image": "",
-   "published": "2026-12-14T12:00:01Z",
-   "weight": 1
-  },
-  {
-   "id": "763f7b94f118",
-   "region": "global",
-   "topics": [
-    "research"
-   ],
-   "title": "Preserving human understanding in the age of superintelligence",
-   "titleJa": "",
-   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/preserving-human-understanding",
-   "image": "",
-   "published": "2026-12-14T12:00:00Z",
-   "weight": 3
-  },
-  {
-   "id": "ecfcd031478b",
-   "region": "global",
-   "topics": [
-    "media"
-   ],
-   "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-   "titleJa": "",
-   "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-   "image": "https://media.wired.com/photos/6af635e6b8aa964918e79895/master/pass/111226-magatard-forbidden-studios-memes.jpg",
-   "published": "2026-12-14T12:00:00Z",
-   "weight": 2
-  },
-  {
-   "id": "5c061858c880",
-   "region": "japan",
-   "topics": [
-    "products"
-   ],
-   "title": "無料公開されているAIモデルが消えないようにBitTorrentネットワークにアーカイブするプロジェクト「OpenFace」",
-   "titleJa": "無料公開されているAIモデルが消えないようにBitTorrentネットワークにアーカイブするプロジェクト「OpenFace」",
-   "summary": "GoogleやAlibabaなど多くのAI開発企業が自社製モデルをオープンウェイトモデルとして無償公開していますが、いずれ削除されてしまう可能性もあります。そんなオープンウェイトモデルをBitTorrentネットワークにアーカイブするプロジェクトが「OpenFace」です。",
-   "summaryJa": "GoogleやAlibabaなど多くのAI開発企業が自社製モデルをオープンウェイトモデルとして無償公開していますが、いずれ削除されてしまう可能性もあります。そんなオープンウェイトモデルをBitTorrentネットワークにアーカイブするプロジェクトが「OpenFace」です。",
-   "lang": "ja",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261214-openface-archive-ai/",
-   "image": "",
-   "published": "2026-12-14T12:00:00Z",
-   "weight": 1
-  },
-  {
-   "id": "e369f5681518",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "Morning Business Report: Microsoft president calls for stronger AI regulation as new vehicle prices hit record high",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "41NBC News",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRlZZMEctakwxcjN5cGJsc01jVk1SX2wyUUdxWWZOeDhHZlNiYVR1ZjdHaHpPWFpRTTd5Z2s3aDBzYWgtNXcwVElPQVpySUtDRTdZdUNKVzZVNjVNY0hIQzZwS050djhBNWRHd0FGRzRyX19RRjFtdFhrVDFDejQtSWtIYw?oc=5",
-   "image": "",
-   "published": "2026-12-14T11:53:12Z",
-   "weight": 1
-  },
-  {
-   "id": "6ac873424fd7",
-   "region": "japan",
-   "topics": [
-    "policy"
-   ],
-   "title": "GitHubやHugging Faceに利用者登録を義務付ける米法案 敵対国発の高度なAIなどが対象",
-   "titleJa": "GitHubやHugging Faceに利用者登録を義務付ける米法案 敵対国発の高度なAIなどが対象",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsM3RTdmxoTGlvQTVkWVpvcjFCN3JNQkRLb2U1MFF1TW50T3lVQnBmT3VrRHBtWTVTQ0drMVBaSHVXZE5TTU9saG9VRzVUMUJKTm11TkFZTTdiMmRRS0hjOU1RcnpCOW5USDUzcEhZOA?oc=5",
-   "image": "",
-   "published": "2026-12-14T11:48:00Z",
-   "weight": 1
-  },
-  {
-   "id": "5ec7867e0f57",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "Anthropic CEO does not currently consider any AI model too dangerous",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Techzine Global",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzFHdHF1TzlBVzF2YXRUMlhiOGhLbDJtazNXdnN2bTRWZGpJMDdtdE5LUlQ3ZlNWcmMtemtGQTVaTzVOa2tJSlVkV2NnOFRPMVRYd1htOWV1Yi1zQXR6eGtfUUJCbUZ3VUoySVV6RGFjczZxMHhHcFlnSXlpLWIxWWtmMHk1ckV0cTU0SFFWNzBKaU0xVl83S19fTEc1dmJWMGJPSUh1dWI2LUZ2ZmpXRjVTR2hfdnQyOUE?oc=5",
-   "image": "",
-   "published": "2026-12-14T11:46:19Z",
-   "weight": 1
-  },
-  {
-   "id": "180aeb9cd449",
-   "region": "global",
-   "topics": [
-    "agents"
-   ],
-   "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-   "titleJa": "",
-   "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-   "image": "https://media.wired.com/photos/6b1c9a723b120d6c3db81a91/master/pass/Tell-You-AI-Worker-I-Love-You-Business.jpg",
-   "published": "2026-12-14T11:30:00Z",
-   "weight": 2
   }
  ]
 }
