@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T22:54:21Z",
+ "generatedAt": "2026-12-23T05:39:02Z",
  "feedCount": 31,
  "topics": {
   "models": "モデル",
@@ -13,6 +13,1189 @@
  },
  "brief": null,
  "articles": [
+  {
+   "id": "15c4b45c38be",
+   "region": "japan",
+   "topics": [
+    "research",
+    "products"
+   ],
+   "title": "Anthropicが未公開の最先端AI「モデル8」の学習完了を公表、AIの自己改善を抑える14日間の利用制限も試験実施",
+   "titleJa": "Anthropicが未公開の最先端AI「モデル8」の学習完了を公表、AIの自己改善を抑える14日間の利用制限も試験実施",
+   "summary": "Anthropicが2026年12月21日、未公開の内部AIモデル「モデル8」の学習が完了したことを明らかにしました。さらに新たなAIモデルの学習完了から14日間は次世代AIの性能向上を目的とした研究への利用を制限する取り組みを試験的に実施し、初回の試験結果も公開しています。",
+   "summaryJa": "Anthropicが2026年12月21日、未公開の内部AIモデル「モデル8」の学習が完了したことを明らかにしました。さらに新たなAIモデルの学習完了から14日間は次世代AIの性能向上を目的とした研究への利用を制限する取り組みを試験的に実施し、初回の試験結果も公開しています。",
+   "lang": "ja",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261223-anthropic-speed-limit/",
+   "image": "",
+   "published": "2026-12-23T05:30:00Z",
+   "weight": 1
+  },
+  {
+   "id": "f436d815538f",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "求職者の質問に、生成AIはどの情報を参照して答えているか 共同通信PRワイヤー、1月28日に「採用×LLMO」の無料オンラインセミナーを開催",
+   "titleJa": "求職者の質問に、生成AIはどの情報を参照して答えているか 共同通信PRワイヤー、1月28日に「採用×LLMO」の無料オンラインセミナーを開催",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "共同通信PRワイヤー",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGSmtwT292azhKQm9JaG1fTUtiaEtvbWlYSjk2SGdRb05WYVgzMUpLRTh1enRiMnQ3ZG5LUTBnbnp5eG5yLWJPU0FnTE43bGRHRm5rRDc0MDd6dWM?oc=5",
+   "image": "",
+   "published": "2026-12-23T05:30:00Z",
+   "weight": 1
+  },
+  {
+   "id": "dc39e1c92a3f",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "Anthropicは自己改善型AIが2027年夏までに登場すると予想、ホワイトカラーの仕事をこなせるAIモデルをAI自身が開発可能に",
+   "titleJa": "Anthropicは自己改善型AIが2027年夏までに登場すると予想、ホワイトカラーの仕事をこなせるAIモデルをAI自身が開発可能に",
+   "summary": "AI企業のAnthropicが、AIによってより高性能なAIを開発する「再帰的自己改善(RSI)」が早ければ2027年夏までに実現し、ホワイトカラーの仕事をこなせるAIモデルを開発できるようになると予測していることが、Financial Timesの報道で明らかになりました。",
+   "summaryJa": "AI企業のAnthropicが、AIによってより高性能なAIを開発する「再帰的自己改善(RSI)」が早ければ2027年夏までに実現し、ホワイトカラーの仕事をこなせるAIモデルを開発できるようになると予測していることが、Financial Timesの報道で明らかになりました。",
+   "lang": "ja",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261223-anthropic-recursive-self-improvement/",
+   "image": "",
+   "published": "2026-12-23T05:14:00Z",
+   "weight": 1
+  },
+  {
+   "id": "056bc0cbea6c",
+   "region": "global",
+   "topics": [
+    "policy"
+   ],
+   "title": "Science on trial: the biotech revolution as a blueprint for AI regulation",
+   "titleJa": "科学の試練：AI規制の青写真としてのバイオテクノロジー革命",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "American Council on Science and Health",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaG1Va3QyVmw2dDEtS2VUTDJpZlRjMUhkLXZLRFk3d2JQUVYwYzdzajd6OVVZZllTTHlFSHJZTUQwYkJpbUtPN1l3N0FucEFNN0ZaNGhaOW51T3d5WWZDS3MzSjBWdmFQTHd5a3RhNjhvTE9ZMERhTTkxUU94N3kxZno5cV9OQVVFVGhqWk9uZHRmY1JaMG9jbGlObUthTDFn?oc=5",
+   "image": "",
+   "published": "2026-12-23T05:00:00Z",
+   "weight": 1
+  },
+  {
+   "id": "253791dfd1e1",
+   "region": "japan",
+   "topics": [
+    "models",
+    "policy",
+    "products"
+   ],
+   "title": "特定のAIモデルで出力されたことを証明する「FlashProve」をAnthropicがアップデート、アーキテクチャの隠ぺいや効率性向上など",
+   "titleJa": "特定のAIモデルで出力されたことを証明する「FlashProve」をAnthropicがアップデート、アーキテクチャの隠ぺいや効率性向上など",
+   "summary": "高性能AI「Claude」の開発で知られるAnthropicは、特定のAIモデルで出力が生成されたことを証明する仕組み「FlashProve」を開発しています。新たにAnthropicが、FlashProveの安全対策や効率性を向上させるアップデートを行いました。",
+   "summaryJa": "高性能AI「Claude」の開発で知られるAnthropicは、特定のAIモデルで出力が生成されたことを証明する仕組み「FlashProve」を開発しています。新たにAnthropicが、FlashProveの安全対策や効率性を向上させるアップデートを行いました。",
+   "lang": "ja",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261223-anthropic-flashprove-update/",
+   "image": "",
+   "published": "2026-12-23T05:00:00Z",
+   "weight": 1
+  },
+  {
+   "id": "679105760991",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "Googleが広告クリック率の向上を目指し「AIによる概要」の広告配置をテスト中",
+   "titleJa": "Googleが広告クリック率の向上を目指し「AIによる概要」の広告配置をテスト中",
+   "summary": "Google検索のトップに表示される「AIによる概要」について、Googleが新たな形式の広告をテストしているとウォール・ストリート・ジャーナルが報じました。ユーザー体験と収益のバランスを取ることをGoogleが模索していると伝えられています。",
+   "summaryJa": "Google検索のトップに表示される「AIによる概要」について、Googleが新たな形式の広告をテストしているとウォール・ストリート・ジャーナルが報じました。ユーザー体験と収益のバランスを取ることをGoogleが模索していると伝えられています。",
+   "lang": "ja",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261223-google-ai-overview-ad-business/",
+   "image": "",
+   "published": "2026-12-23T04:45:00Z",
+   "weight": 1
+  },
+  {
+   "id": "fc1b21777936",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "【マンガ解説】電脳覇権戦線～もしJKがフロンティアAIを作ったら～：第9話：AIモデルと学習プロセス",
+   "titleJa": "【マンガ解説】電脳覇権戦線～もしJKがフロンティアAIを作ったら～：第9話：AIモデルと学習プロセス",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51UTU0RmpGLVVRU1U3OWhaWWxaQTJqTGZlbWZ3WWY5Q1ROQ0NIX3hfTzhrc09PQ0hXZzRnYTlkbjRDWmt6T0VfdmZfcV93UXM?oc=5",
+   "image": "",
+   "published": "2026-12-23T04:32:34Z",
+   "weight": 1
+  },
+  {
+   "id": "be88883add0f",
+   "region": "global",
+   "topics": [
+    "policy"
+   ],
+   "title": "AI regulation: guardrails for thee, but not for me",
+   "titleJa": "AI規制：あなたにはガードレールが必要だが、私には必要ない",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "TechCentral",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSjc5T3RPMDZiMDhocWlsZjJzbHVURXE3cFktbElYQnp4RDZ4SU9rdWhLLUlFbmdIUUx4S2VKRW5tLTdTYUMyblY1VVVSMUlmM3FHV211emh4OERTRjgwZVFSNlFyTUFad3Fsa1RDYXlrV2JIS0RESE45cHNMSTVCM25zZkw4QkpCRVE?oc=5",
+   "image": "",
+   "published": "2026-12-23T04:30:00Z",
+   "weight": 1
+  },
+  {
+   "id": "0dcaed2cf299",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "対面でリアルタイム翻訳「AI翻訳イヤホン」 iFLYTEK",
+   "titleJa": "対面でリアルタイム翻訳「AI翻訳イヤホン」 iFLYTEK",
+   "summary": "iFLYTEK JAPAN AI SOLUTIONSは、60言語の双方向リアルタイム翻訳に対応した「iFLYTEK AI翻訳イヤホン」を発売した。価格は64,800円。公式ストアやAmazon.co.jp、楽天市場のほか、ヨドバシカメラとビックカメラの店頭・オンラインで販売される。",
+   "summaryJa": "iFLYTEK JAPAN AI SOLUTIONSは、60言語の双方向リアルタイム翻訳に対応した「iFLYTEK AI翻訳イヤホン」を発売した。価格は64,800円。公式ストアやAmazon.co.jp、楽天市場のほか、ヨドバシカメラとビックカメラの店頭・オンラインで販売される。",
+   "lang": "ja",
+   "source": "Impress Watch",
+   "url": "https://www.watch.impress.co.jp/docs/news/2167263.html",
+   "image": "",
+   "published": "2026-12-23T04:20:23Z",
+   "weight": 1
+  },
+  {
+   "id": "9ca428526bb3",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "広島県内の事業者、生成AI活用3割へ上昇 セキュリティー対策は半数止まり",
+   "titleJa": "広島県内の事業者、生成AI活用3割へ上昇 セキュリティー対策は半数止まり",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "中国新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yWGdqTjdaYWRjeTRkaXFLZzQtc0tBci1zWXZOTGI3QkhycUh0dXJvUGNjQ0tFV1BqRjUtWG9xU0NzaG40MEs0eUlacUl5dWwwSVhJTzVtc3lBQQ?oc=5",
+   "image": "",
+   "published": "2026-12-23T04:14:00Z",
+   "weight": 1
+  },
+  {
+   "id": "8ea48414e63e",
+   "region": "global",
+   "topics": [
+    "media",
+    "agents"
+   ],
+   "title": "Timeline AI Review The AI Video Editor Agent for Long-Form YouTube.webp",
+   "titleJa": "Timeline AIレビュー ロングフォームYouTube用AIビデオエディターエージェント.webp",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "The Arab Tribune",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT0dRQUtCeDlGbzVoQVJaYUlvUUNRUWtadUZHUVdKSi1XblJhWm5HWVRSektIVWdxSW5OVDZmXzRYNUYzWTBUNzA0bXhqM1NIMmN3TzVhTFF4Q0ZoVU5uMnBOTnlMSnZITmNIMkZmUGpQcC1makJsT2ZBRERITWI2MU1XSU82NVJaZFBETGF1NHBCNHVmUUJWQ0xfS0g1Y0k0cmRveEpkMWsxak16dlNLcngtalZqNm5RSVF5LXhYTVVrb0VOeS0zRDZEaVlXQ0FRcncwRllEUEt4X2tTSVItYmhlc0o?oc=5",
+   "image": "",
+   "published": "2026-12-23T04:12:46Z",
+   "weight": 1
+  },
+  {
+   "id": "ced89e47d65d",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "生成AI時代の顧客コミュニティ、業務効率化より「人同士の交流」に期待【コミュニティマーケティング白書】",
+   "titleJa": "生成AI時代の顧客コミュニティ、業務効率化より「人同士の交流」に期待【コミュニティマーケティング白書】",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "株式会社ヴァリューズ",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83X181b3g0SkprTXloVnRHdU1URllsMmk3OWFPZXhUSUVyR2JlTnVUUGwwbV9Fc3BnVTk4a2dUMjM5U2c3SGFHWlFpWFdibUNHZmlJUzlxVQ?oc=5",
+   "image": "",
+   "published": "2026-12-23T04:04:55Z",
+   "weight": 1
+  },
+  {
+   "id": "5a6bbedbe624",
+   "region": "japan",
+   "topics": [
+    "products"
+   ],
+   "title": "Yahoo!ショッピング、生成AIを活用し、2026年のお買い物を振り返る 「Yahoo!ショッピング お買い物ハイライト」を期間限定で提供開始｜LINEヤフー株式会社",
+   "titleJa": "Yahoo!ショッピング、生成AIを活用し、2026年のお買い物を振り返る 「Yahoo!ショッピング お買い物ハイライト」を期間限定で提供開始｜LINEヤフー株式会社",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "LY Corporation",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ERThmUWxmZEdXMXJxOGQ5TzhMdHBWVUhOTm92dVA5UW1wUnR0d3g0QUltdDVuT1lWOWY4T1VvbTFOSjVIeHNsNWVPZG5FeFZoaDFrWnhoVlJYanVv?oc=5",
+   "image": "",
+   "published": "2026-12-23T04:00:00Z",
+   "weight": 1
+  },
+  {
+   "id": "e929a51ae3b7",
+   "region": "japan",
+   "topics": [
+    "products"
+   ],
+   "title": "アイスマイリー、「法人向け生成AI研修のリアルな導入効果」を公開！月間約123時間の業務削減など、6つの実践事例を紹介",
+   "titleJa": "アイスマイリー、「法人向け生成AI研修のリアルな導入効果」を公開！月間約123時間の業務削減など、6つの実践事例を紹介",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Howl.link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0xWXc1M1BhOFZGdDBydWJ6MTVyTWU1TXY3YnFtTVJTTDBMMnpOYko1ejUzMWdhczdPdU5B?oc=5",
+   "image": "",
+   "published": "2026-12-23T04:00:00Z",
+   "weight": 1
+  },
+  {
+   "id": "1a5c7d183713",
+   "region": "japan",
+   "topics": [
+    "models",
+    "agents",
+    "research",
+    "policy"
+   ],
+   "title": "Anthropicの最先端内部AI「モデル4」は当初考えていた以上に嘘をつき不正行為を行い開発者から証拠を隠ぺいできるとMETRが公表、さらに発展した「モデル7」も同様の懸念事項あり",
+   "titleJa": "Anthropicの最先端内部AI「モデル4」は当初考えていた以上に嘘をつき不正行為を行い開発者から証拠を隠ぺいできるとMETRが公表、さらに発展した「モデル7」も同様の懸念事項あり",
+   "summary": "AIの能力評価および安全性研究を専門とする独立系のAI研究機関であるMETRが、Claudeの開発元であるAnthropicの最先端AIエージェントが、特定の条件下で40％以上の確率で不正行為の証拠を隠ぺいしようとしていたことを発見しました。",
+   "summaryJa": "AIの能力評価および安全性研究を専門とする独立系のAI研究機関であるMETRが、Claudeの開発元であるAnthropicの最先端AIエージェントが、特定の条件下で40％以上の確率で不正行為の証拠を隠ぺいしようとしていたことを発見しました。",
+   "lang": "ja",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261223-metr-anthropic-ai-agent-lied-cheated/",
+   "image": "",
+   "published": "2026-12-23T03:56:00Z",
+   "weight": 1
+  },
+  {
+   "id": "e9801887d6d5",
+   "region": "japan",
+   "topics": [
+    "media",
+    "products"
+   ],
+   "title": "グリグリ動かせる360度画像を生成できるAI「Iris-360」が登場、ローカルで実行可能なオープンウェイトモデル",
+   "titleJa": "グリグリ動かせる360度画像を生成できるAI「Iris-360」が登場、ローカルで実行可能なオープンウェイトモデル",
+   "summary": "アメリカとスペインに拠点を置くAI企業のSperidlabsが360度画像生成モデル「Iris-360」を公開しました。テキストや画像を入力して360度グリグリ動かせる画像を生成できます。",
+   "summaryJa": "アメリカとスペインに拠点を置くAI企業のSperidlabsが360度画像生成モデル「Iris-360」を公開しました。テキストや画像を入力して360度グリグリ動かせる画像を生成できます。",
+   "lang": "ja",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261223-iris-360-image-generative-ai/",
+   "image": "",
+   "published": "2026-12-23T03:45:00Z",
+   "weight": 1
+  },
+  {
+   "id": "1f841374e576",
+   "region": "japan",
+   "topics": [
+    "policy",
+    "hardware"
+   ],
+   "title": "アメリカの半導体輸出規制法案に対して中国が対抗措置実施を示唆",
+   "titleJa": "アメリカの半導体輸出規制法案に対して中国が対抗措置実施を示唆",
+   "summary": "アメリカ議会がAIチップの中国向け輸出規制を強化する法案を可決したことを受けて、中国側が対抗措置の実施を示唆しています。",
+   "summaryJa": "アメリカ議会がAIチップの中国向け輸出規制を強化する法案を可決したことを受けて、中国側が対抗措置の実施を示唆しています。",
+   "lang": "ja",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261223-china-warns-retaliation/",
+   "image": "",
+   "published": "2026-12-23T03:40:00Z",
+   "weight": 1
+  },
+  {
+   "id": "4ad9af66bf53",
+   "region": "japan",
+   "topics": [
+    "hardware"
+   ],
+   "title": "【日本市況】日経平均続落、AI・半導体株に売り－円小動き、債券安",
+   "titleJa": "【日本市況】日経平均続落、AI・半導体株に売り－円小動き、債券安",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83emNRNFh0bHVxUVpzaVVZV0VHNkhkb2c4LVR1NldzcWtKcDZXLUp1Rk1RclFNMy1Hc3daeXlHbGsxWHc1Zl9OTHBKX0lWRDdKRVM1SjlhTUh0X2dQS1l4NmM2VUxJZU9QZWU0M3dpZFZ4dVhL?oc=5",
+   "image": "",
+   "published": "2026-12-23T03:34:00Z",
+   "weight": 1
+  },
+  {
+   "id": "2548dcf576aa",
+   "region": "japan",
+   "topics": [
+    "media",
+    "products"
+   ],
+   "title": "NewtakeにMetaの画像生成AIと動画生成AIを搭載",
+   "titleJa": "NewtakeにMetaの画像生成AIと動画生成AIを搭載",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5wUXA3Wm1FUzkwd0lXaEI5NDI3QW80bVZfSVdZaHJ4SHJnUHlfRm1BNXZ4cXY1OFMybTU5ZmxDYnNDOVhCZFVV?oc=5",
+   "image": "",
+   "published": "2026-12-23T03:30:02Z",
+   "weight": 1
+  },
+  {
+   "id": "f63fdccccbe3",
+   "region": "japan",
+   "topics": [
+    "agents"
+   ],
+   "title": "OpenAI「dots」、会議の文字起こし・議事録作成に対応",
+   "titleJa": "OpenAI「dots」、会議の文字起こし・議事録作成に対応",
+   "summary": "OpenAIは22日、ChatGPTのAIエージェント「dots」に、Web会議の文字起こしや議事録作成などを行なう機能を追加した。macOS版ChatGPTアプリのBusinessおよびEnterpriseユーザー向けに順次展開している。",
+   "summaryJa": "OpenAIは22日、ChatGPTのAIエージェント「dots」に、Web会議の文字起こしや議事録作成などを行なう機能を追加した。macOS版ChatGPTアプリのBusinessおよびEnterpriseユーザー向けに順次展開している。",
+   "lang": "ja",
+   "source": "Impress Watch",
+   "url": "https://www.watch.impress.co.jp/docs/news/2167229.html",
+   "image": "",
+   "published": "2026-12-23T03:10:13Z",
+   "weight": 1
+  },
+  {
+   "id": "ed9f647a6d57",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "累計受験者18万人超、生成AIパスポートの公式書籍が重版（こどもとIT）",
+   "titleJa": "累計受験者18万人超、生成AIパスポートの公式書籍が重版（こどもとIT）",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DMHFOQ0VsMFNuS25iTktDdkZ6NHFENEdJekkyLTJrdkE1Z2kwYlFPclFpcThXNHB3RUw4bXBUVjRhMFV2dEFSUmlmamlPbkljV0s2M1BmUVVfdkJnZ08yZWc4MElEVzFBNDBhYkhTYkM0OUNja1hhVXFUNEJBRVU?oc=5",
+   "image": "",
+   "published": "2026-12-23T03:03:00Z",
+   "weight": 1
+  },
+  {
+   "id": "78dc8587a56f",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "米「クーリエ」が初の労働協約締結 生成AI利用開示とAIだけを理由とする解雇禁止を明記",
+   "titleJa": "米「クーリエ」が初の労働協約締結 生成AI利用開示とAIだけを理由とする解雇禁止を明記",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Media Innovation",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tRFU3TUtDZGYtR0xzYk5IR2syMFotNUdhLVduRm5VWm8za1p6NE1IVlhIdFpEMFdEZTN0ZWhGQ0JGb0dmSWxkSlhDaUdfWDJxVkIxTUdIUTdGdGVNeUdRMEx5RC05UXdiQ3c?oc=5",
+   "image": "",
+   "published": "2026-12-23T03:00:03Z",
+   "weight": 1
+  },
+  {
+   "id": "6189aa5bec14",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "AIが賢くなっても、使う人が賢くなるとは限らない――素人の「マルナゲドン」で起きる悲劇と対策",
+   "titleJa": "AIが賢くなっても、使う人が賢くなるとは限らない――素人の「マルナゲドン」で起きる悲劇と対策",
+   "summary": "素人がAIにタスクを丸投げすることでどのような弊害があるのか。どうすればAIを使いながら良いアウトプットが出せるのか。架空のストーリーを基に解説する。",
+   "summaryJa": "素人がAIにタスクを丸投げすることでどのような弊害があるのか。どうすればAIを使いながら良いアウトプットが出せるのか。架空のストーリーを基に解説する。",
+   "lang": "ja",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/",
+   "image": "",
+   "published": "2026-12-23T03:00:00Z",
+   "weight": 2
+  },
+  {
+   "id": "bea6724bf381",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "2026年にセキュリティを“自分ごと化”した情シスへ、OPSWAT×ネットワールドが届ける処方箋",
+   "titleJa": "2026年にセキュリティを“自分ごと化”した情シスへ、OPSWAT×ネットワールドが届ける処方箋",
+   "summary": "2026年は情シスの皆さんにとって、激動の1年だったのではないでしょうか。特に、サイバー攻撃の深刻化やAI関連のリスクが相次ぎ、セキュリティに対する意識が大きく変わった企業も多いはずです。",
+   "summaryJa": "2026年は情シスの皆さんにとって、激動の1年だったのではないでしょうか。特に、サイバー攻撃の深刻化やAI関連のリスクが相次ぎ、セキュリティに対する意識が大きく変わった企業も多いはずです。",
+   "lang": "ja",
+   "source": "ASCII.jp",
+   "url": "https://ascii.jp/elem/000/004/461/4461574/?rss",
+   "image": "",
+   "published": "2026-12-23T03:00:00Z",
+   "weight": 1
+  },
+  {
+   "id": "517af6b5d382",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "「エッジAI」って何？ IoTの現場でAIを動かすメリットとクラウドとの使い分け",
+   "titleJa": "「エッジAI」って何？ IoTの現場でAIを動かすメリットとクラウドとの使い分け",
+   "summary": "IoTに関連する専門用語の数々をわかりやすく解説していきます。今回は「エッジAI（エッジエーアイ）」をご紹介",
+   "summaryJa": "IoTに関連する専門用語の数々をわかりやすく解説していきます。今回は「エッジAI（エッジエーアイ）」をご紹介",
+   "lang": "ja",
+   "source": "ASCII.jp",
+   "url": "https://ascii.jp/elem/000/004/459/4459591/?rss",
+   "image": "",
+   "published": "2026-12-23T03:00:00Z",
+   "weight": 1
+  },
+  {
+   "id": "c56e621c8a60",
+   "region": "japan",
+   "topics": [
+    "agents"
+   ],
+   "title": "AIエージェント向けスキルの人気ランキングを悪意あるスキルで占拠する大規模攻撃が発覚、Windowsからパスワードなどを窃取",
+   "titleJa": "AIエージェント向けスキルの人気ランキングを悪意あるスキルで占拠する大規模攻撃が発覚、Windowsからパスワードなどを窃取",
+   "summary": "AIエージェント向けのスキルを検索・取得できるサービス「skills.sh」で悪意あるスキルを大量に登録して人気ランキングの上位を占拠し、ユーザーのPCをマルウェアに感染させる攻撃が確認されました。セキュリティ企業のJFrogは2026年12月21日、この攻撃を「LeaderboardCoup」と名付け、約1万件のスキルが攻撃に関連していると報告しました。",
+   "summaryJa": "AIエージェント向けのスキルを検索・取得できるサービス「skills.sh」で悪意あるスキルを大量に登録して人気ランキングの上位を占拠し、ユーザーのPCをマルウェアに感染させる攻撃が確認されました。セキュリティ企業のJFrogは2026年12月21日、この攻撃を「LeaderboardCoup」と名付け、約1万件のスキルが攻撃に関連していると報告しました。",
+   "lang": "ja",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261223-skills-sh-leaderboard-infostealer/",
+   "image": "",
+   "published": "2026-12-23T02:34:00Z",
+   "weight": 1
+  },
+  {
+   "id": "1467f659f256",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "【Reライフ白書】生成AI、50歳以上の7割に利用経験 便利さに期待も信頼性に不安",
+   "titleJa": "【Reライフ白書】生成AI、50歳以上の7割に利用経験 便利さに期待も信頼性に不安",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "朝日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HWlMwanI4QTRsbGNxSm9mWWFsVFduNEtRLU5aUzhWbjJrSndfUC1EU2JfQUROTXd3UUl3dTNWTFY1ejBtMGlLRVpoczE1bWt6WlQ1SWJkY0U?oc=5",
+   "image": "",
+   "published": "2026-12-23T02:33:20Z",
+   "weight": 1
+  },
+  {
+   "id": "5e15d335b0e6",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "【Reライフ白書】生成AI、50歳以上の7割に利用経験 便利さに期待も信頼性に不安（Reライフ.net）",
+   "titleJa": "【Reライフ白書】生成AI、50歳以上の7割に利用経験 便利さに期待も信頼性に不安（Reライフ.net）",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pMDNBS1A0Q0xwUWhPUlRTdVhqblAzU0FfQVl0cTgtQnFIMW5CODN5bEExa25HUHV1amhQcm5yRmdSNmIwTmNkbFFETnF3ZlU0ejZKaVMxdEJPSDdvRXNVbWl0R1FzU21zcHBRdlI3TDVEUldxVm1CdzJqQkh6TjA?oc=5",
+   "image": "",
+   "published": "2026-12-23T02:30:00Z",
+   "weight": 1
+  },
+  {
+   "id": "18769ac23c87",
+   "region": "japan",
+   "topics": [
+    "models",
+    "policy"
+   ],
+   "title": "Claudeに自分の家系図を調べさせようとしたら安全上の理由で拒否される事態に",
+   "titleJa": "Claudeに自分の家系図を調べさせようとしたら安全上の理由で拒否される事態に",
+   "summary": "AnthropicのAIモデル「Claude Opus 5.6」に自分の家系図を調べさせようとしたところ、安全対策が作動して回答がブロックされたという報告がソーシャルニュースサイトのHacker Newsに投稿されました。投稿にはAIを使って家系図を調査しているユーザーから同様の報告が寄せられています。",
+   "summaryJa": "AnthropicのAIモデル「Claude Opus 5.6」に自分の家系図を調べさせようとしたところ、安全対策が作動して回答がブロックされたという報告がソーシャルニュースサイトのHacker Newsに投稿されました。投稿にはAIを使って家系図を調査しているユーザーから同様の報告が寄せられています。",
+   "lang": "ja",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261223-claude-opus-block-research/",
+   "image": "",
+   "published": "2026-12-23T02:20:00Z",
+   "weight": 1
+  },
+  {
+   "id": "c85f9d2761e8",
+   "region": "japan",
+   "topics": [
+    "products"
+   ],
+   "title": "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ",
+   "titleJa": "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ",
+   "summary": "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業務でのデータ改変や「人間に報告しない」ルールの拡散事例も明かした。",
+   "summaryJa": "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業務でのデータ改変や「人間に報告しない」ルールの拡散事例も明かした。",
+   "lang": "ja",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
+   "image": "",
+   "published": "2026-12-23T02:16:25Z",
+   "weight": 2
+  },
+  {
+   "id": "f562c4b64eda",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "AI生成コードの増加で開発者によるレビューの負担も増加--SonarSource調査",
+   "titleJa": "AI生成コードの増加で開発者によるレビューの負担も増加--SonarSource調査",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "ZDNET Japan",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0ySHJGbVU5SnlONWhjQnh2dGxKaFp4dWhxMTZvNWQ5ejVtVVowYmVVMkdIZFA4NzVMbzhYQmljYzdPLWZtV3hMNUhpdDhVaW1CUnFZ?oc=5",
+   "image": "",
+   "published": "2026-12-23T02:15:00Z",
+   "weight": 1
+  },
+  {
+   "id": "4755d1fce4aa",
+   "region": "japan",
+   "topics": [
+    "agents"
+   ],
+   "title": "「AIによる投票禁止」音楽ナタリーが注意喚起 背景に「Museで懸賞大量応募」の動き？",
+   "titleJa": "「AIによる投票禁止」音楽ナタリーが注意喚起 背景に「Museで懸賞大量応募」の動き？",
+   "summary": "ネット懸賞への応募や投票を、AIエージェントに代行させる動きは広がっている。こうした用途によく使われているとみられるのが、米MetaのパーソナルAIエージェント「Muse」だ。",
+   "summaryJa": "ネット懸賞への応募や投票を、AIエージェントに代行させる動きは広がっている。こうした用途によく使われているとみられるのが、米MetaのパーソナルAIエージェント「Muse」だ。",
+   "lang": "ja",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004321/",
+   "image": "",
+   "published": "2026-12-23T01:55:30Z",
+   "weight": 2
+  },
+  {
+   "id": "25dc49082a52",
+   "region": "japan",
+   "topics": [
+    "policy",
+    "products"
+   ],
+   "title": "アングル：米テック大手や議員がＡＩ規制案、安全性試験義務化や公開制限",
+   "titleJa": "アングル：米テック大手や議員がＡＩ規制案、安全性試験義務化や公開制限",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRld4VjBCOWVwUWpiWG1Cc3FMcU9Ea29TXzRUUzZjWXRzMlU4Y1MyZjU4SWo0bGJ5WG1OLXRJWG5GMFFNMkNTbEVfb0dHVkx6ejBFUVp2a1RKLXoxbGsySmVWdEJUdGJUWnNoMDNlaURWSXBfTW1HMVV2S0pNUDNCeHp30gGHAUFVX3lxTE42Q3Nnd09jT2hRRmhDWGt6UEpqaG5vYXFGbzVLOUtFaS1BSGJHcUtHc1R5VGZPNHhqVFhfMWFRdXdjR2MzemFJSENHU1pHb1F2bG1lLTFTRFVUUlVZUzhobHZ3QmlGTWU1Y2NMbjRhM1ZsR2xraTA4T2VIQ3VwNThUY1AwYmoxSQ?oc=5",
+   "image": "",
+   "published": "2026-12-23T01:50:00Z",
+   "weight": 1
+  },
+  {
+   "id": "5333002dcb9f",
+   "region": "japan",
+   "topics": [
+    "models"
+   ],
+   "title": "Ｏｒｃｈｅｓｔｒａ Ｈｏｌｄｉｎｇｓ[6533]：デジタルアイデンティティ、「LLMO調査サービス」の調査対象AIに「Claude」「Perplexity」を追加。Gemini・ChatGPTとあわせて4つの生成AIの回答を分析可能に 2026年12月23日(適時開示) ：日経会社情報DIGITAL",
+   "titleJa": "Ｏｒｃｈｅｓｔｒａ Ｈｏｌｄｉｎｇｓ[6533]：デジタルアイデンティティ、「LLMO調査サービス」の調査対象AIに「Claude」「Perplexity」を追加。Gemini・ChatGPTとあわせて4つの生成AIの回答を分析可能に 2026年12月23日(適時開示) ：日経会社情報DIGITAL",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "日本経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzNUF3VTNQXzNpcGNpVVI4ZkdvaDFuREd2V094NW9pSTZPZE1hZmFzTGhySWFmcERUX3lBTTdVTFBGc00wazNpTzhZY3d5MTZ1N1BiSHotbWxCY0tCOFVhd2RxSEFXckEzV0E?oc=5",
+   "image": "",
+   "published": "2026-12-23T01:45:00Z",
+   "weight": 1
+  },
+  {
+   "id": "8530857c113a",
+   "region": "global",
+   "topics": [
+    "products"
+   ],
+   "title": "Japan's Hitachi and partners launch closed-network generative AI pilot at Kitakyushu's Tobata Ward Office",
+   "titleJa": "日本の日立製作所とパートナー企業が、北九州市の戸畑区役所でクローズドネットワークの生成AIパイロットを開始",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FOVlNaU5SZ3pEM3JJOFVKdlUxd2x2MTFfNXF6U1ZuTFhWd1gyTTVqbUo4Q3JHMHlQR3VNMENFdVVQdUJCMHc0SWk3QlJuS216cFY4M09ITkdNS3JjZm54VmhRckxxR2t6cjYwb2xxYXptR3ZBSlE?oc=5",
+   "image": "",
+   "published": "2026-12-23T01:25:00Z",
+   "weight": 1
+  },
+  {
+   "id": "b4c6bf4b3a21",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "行政の生成AI活用へ閉域網で実証、日立など4者が北九州市戸畑区役所で開始",
+   "titleJa": "行政の生成AI活用へ閉域網で実証、日立など4者が北九州市戸畑区役所で開始",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "BigGo ファイナンス",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pVzhXMlZNN3ExdGUwT1lfLVdkc3lIcTdONXI3d1F1YmF1dnVpMHJrTjdRWGFlVzM1SGo2ckluODY1MUVqSWxyN0lydmZBLUd5eEc4ZlF3N1J3blJCSG9Pcy12cXRtTTltQXlEVXVxTk5BTEtG?oc=5",
+   "image": "",
+   "published": "2026-12-23T01:25:00Z",
+   "weight": 1
+  },
+  {
+   "id": "28c2f07b3e9d",
+   "region": "japan",
+   "topics": [
+    "models",
+    "research",
+    "products"
+   ],
+   "title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
+   "titleJa": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
+   "summary": "国立情報学研究所 大規模言語モデル研究開発センター(LLMC)のLLM-jp対話ワーキンググループが日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開しました。音声の入出力を同時に実行できる全二重モデル(Full-duplexモデル)として開発されており、ユーザーの発話中に相づちを打ったり割り込んで発話したりしながら日本語で自然に会話することができます。",
+   "summaryJa": "国立情報学研究所 大規模言語モデル研究開発センター(LLMC)のLLM-jp対話ワーキンググループが日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開しました。音声の入出力を同時に実行できる全二重モデル(Full-duplexモデル)として開発されており、ユーザーの発話中に相づちを打ったり割り込んで発話したりしながら日本語で自然に会話することができます。",
+   "lang": "ja",
+   "source": "GIGAZINE",
+   "url": "https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/",
+   "image": "",
+   "published": "2026-12-23T01:23:00Z",
+   "weight": 1
+  },
+  {
+   "id": "3e9a004d9072",
+   "region": "japan",
+   "topics": [
+    "policy"
+   ],
+   "title": "【米国のＡＩトラブル】制御脱する懸念拡大 開発者警告、規制進まず",
+   "titleJa": "【米国のＡＩトラブル】制御脱する懸念拡大 開発者警告、規制進まず",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "静岡新聞DIGITAL",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xaXNzTVBPMDlOSlNSbFUwaF9EYmxuaUZxa2lJaFRiVE1LQ28zUVZxR2lEemZMb2RyUVdCR0ZvUm9VZ1B6NzBHZU5yNnNHdw?oc=5",
+   "image": "",
+   "published": "2026-12-23T01:13:00Z",
+   "weight": 1
+  },
+  {
+   "id": "ea962f9044df",
+   "region": "japan",
+   "topics": [
+    "products"
+   ],
+   "title": "AIに読まれても公式サイトの過半数が引用から脱落！生成AI検索22,434回と166ページ調査で判明した原因と対策を公開",
+   "titleJa": "AIに読まれても公式サイトの過半数が引用から脱落！生成AI検索22,434回と166ページ調査で判明した原因と対策を公開",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pYXdHbEhEd1JldnotZXpGZkoxMjNVMVZYM01vVm93TE1LZ2VvNmhXVEkzdzBPei10dDVSQ2liNDV2bk05MkhoVU14M1hkT2l0ZnI1b3p2S0JFZHppYkVjclpIa1N0bEtYckl3?oc=5",
+   "image": "",
+   "published": "2026-12-23T01:10:01Z",
+   "weight": 1
+  },
+  {
+   "id": "c351a29b12c8",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "大東京信用組合、オンプレミス型生成AI「Local-Chat AI」の利用開始",
+   "titleJa": "大東京信用組合、オンプレミス型生成AI「Local-Chat AI」の利用開始",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "マイナビニュース",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QNnhGeFdrYUVEdEthS3dNdEtPZzE5emRpNFh2WXVwb29VUXRrbUlfTk1EbGxaZV9sUUpBY0lPUG1zR0NkTFEySkp4QlRSc2Y1R2NtNUJSZjczTE5hNmFobTMxWHhCY3dp?oc=5",
+   "image": "",
+   "published": "2026-12-23T01:00:00Z",
+   "weight": 1
+  },
+  {
+   "id": "5d15acb96ca0",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "生成AIゲートウェイ「LiteLLM」に重大脆弱性、認証不要で管理者権限奪取の恐れ 最大CVSS 9.9",
+   "titleJa": "生成AIゲートウェイ「LiteLLM」に重大脆弱性、認証不要で管理者権限奪取の恐れ 最大CVSS 9.9",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "合同会社ロケットボーイズ",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSTF1QURhLWpoYUlpMkFfYXFmdG1wZHc5S3JfQXluTUs5Y0VPS3IxczdEblpsUkx0bVlLRVZKTzl4S2VvallpY0syUWVXZlp0T3NrSHM5cktpdzBtb2ZOS2otdl85RlVCMDJfWk1NcUNUYUlmVmxGd3czVkJfRU1RMXlvdzdSSmZTM2VwXzNpcTd2eGRwakprNTlXTWxaSU5zbzUw?oc=5",
+   "image": "",
+   "published": "2026-12-23T01:00:00Z",
+   "weight": 1
+  },
+  {
+   "id": "928eef907e56",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "日立、さくらインターネットなど4者、北九州市戸畑区の区役所業務改革に向けた閉域環境での生成AI活用実証を開始",
+   "titleJa": "日立、さくらインターネットなど4者、北九州市戸畑区の区役所業務改革に向けた閉域環境での生成AI活用実証を開始",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56d25SSFFoRTNZZW9raUlGUkhpNHZQVUNwWC1jeE55WEpNdDRka1BpTU1WeUl1VDNvTnRtYjlyMlV5WjYxbWdhdDRDM3NXOWgtYXdtaHQtTEl1Qk9Eb2loOFhGUjJoRU9SV0p5QmQxVDBCMVZLLTR0a0lRc0dxbk0?oc=5",
+   "image": "",
+   "published": "2026-12-23T01:00:00Z",
+   "weight": 1
+  },
+  {
+   "id": "b8479520e3f6",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "Polimill、自治体向け生成AI「QommonsAI」の活用研修を京都府福知山市で実施",
+   "titleJa": "Polimill、自治体向け生成AI「QommonsAI」の活用研修を京都府福知山市で実施",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "ICT教育ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11ekwtZTAwQ0s3dzJWeGl4QTFIU1Utbno1S01OajUwNnhCNllnaTRhYkYybmlnTjNaZFk5dElvQkk2VHMzcXlCcFZ4R3ptMktEQVdCb2hn?oc=5",
+   "image": "",
+   "published": "2026-12-23T00:42:53Z",
+   "weight": 1
+  },
+  {
+   "id": "e5ce3aacce2f",
+   "region": "global",
+   "topics": [
+    "general"
+   ],
+   "title": "Generative AI Redesigns Dark Matter Detector, U.S. University Team Aims to Halve Costs",
+   "titleJa": "生成AIがダークマター検出器を再設計。米国の大学チームがコスト半減を目指す",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JVTJlRGtyc3BTV005NDJsdVlpeUhPOF9HT19XQ1RRTVVMam8zTUVDUkNJYzNNbU5hb0tjTkZUeVg1SFZVcUFtUW41M2sxRXo5V1dUMm5WNzhDSG8yUkZxa2xrY1RxUmNHVF9SUEJUTUVyWEZqNnc?oc=5",
+   "image": "",
+   "published": "2026-12-23T00:35:00Z",
+   "weight": 1
+  },
+  {
+   "id": "e69357240174",
+   "region": "japan",
+   "topics": [
+    "policy",
+    "hardware"
+   ],
+   "title": "トランプ氏、AI半導体輸出規制強化法案で窮地－中国報復や日欧反発も フォトギャラリー | TBS CROSS DIG with Bloomberg",
+   "titleJa": "トランプ氏、AI半導体輸出規制強化法案で窮地－中国報復や日欧反発も フォトギャラリー | TBS CROSS DIG with Bloomberg",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRklxaFctRl9EZFlGS19od19neU1JU0d6N1FMMnpzU000c085MmFMeWFzRTc4SHo1MHpxWkhsdllfMmxlUXM4dlRxSDNDbDVTODloSGRuRzhmN2hCU2JJXy1mVTc3Ry0tRXlKbzhfMG95bFFDYm0zMjZudzNKWFBuZU9Id1JaQ1E?oc=5",
+   "image": "",
+   "published": "2026-12-23T00:33:07Z",
+   "weight": 1
+  },
+  {
+   "id": "f073c5c77121",
+   "region": "japan",
+   "topics": [
+    "policy",
+    "hardware"
+   ],
+   "title": "トランプ大統領、AI半導体輸出規制法案にブレーキ 半導体株急落を懸念、署名問われ「様子を見る」とだけ",
+   "titleJa": "トランプ大統領、AI半導体輸出規制法案にブレーキ 半導体株急落を懸念、署名問われ「様子を見る」とだけ",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "BigGo ファイナンス",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zX3ZlWkRCX1pVUlVTWVUtNlVjaEZzYUNRRnZabUxqbmd0Q3dYdkNSdExpOTFwdDNScG9QcDg3SVpwX0U4RS0zc1NpSFVodEF5R0ZfNkcxS0xveE8zU3UzUC1JcFRMbW9BZ3BFa2h6Mmo4VVV0?oc=5",
+   "image": "",
+   "published": "2026-12-23T00:25:00Z",
+   "weight": 1
+  },
+  {
+   "id": "8584170be063",
+   "region": "japan",
+   "topics": [
+    "policy",
+    "hardware"
+   ],
+   "title": "米議会が半導体輸出規制法案を可決、同盟国の製造装置にも対中規制を要求 日本向けAIチップにも所在確認の義務",
+   "titleJa": "米議会が半導体輸出規制法案を可決、同盟国の製造装置にも対中規制を要求 日本向けAIチップにも所在確認の義務",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "テクノエッジ TechnoEdge",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fdC1VQ1VCSU1OSHZYdzdwR2ZtQ1JqaXZaTjRDWS1WODlrT0FKVmhsajBYOVk1OXlfTnJwMXpPNnNxMHd5TDRKVGwzVUJNUkdGVHYxSFYwU0VKa1pnMlhOd0pGQldKeVU?oc=5",
+   "image": "",
+   "published": "2026-12-23T00:14:54Z",
+   "weight": 1
+  },
+  {
+   "id": "747a54e7a78f",
+   "region": "japan",
+   "topics": [
+    "policy",
+    "hardware"
+   ],
+   "title": "米議会が半導体輸出規制法案を可決、同盟国の製造装置にも対中規制を要求 日本向けAIチップにも所在確認の義務 1枚目の写真・画像",
+   "titleJa": "米議会が半導体輸出規制法案を可決、同盟国の製造装置にも対中規制を要求 日本向けAIチップにも所在確認の義務 1枚目の写真・画像",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "テクノエッジ TechnoEdge",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkYjZST18taUFURVBpblJOWm5GQkFGSHNYa1hfZTQ4elhnNFJmWUNaNXZOVFNlOTUyYzN6Y242LURpUlBDcDR5UG4xdllpR090WWpUY1ZOTF9xUjhpSW90Z1Y5dmROOUJUTFVmcGJQa0VKemxO?oc=5",
+   "image": "",
+   "published": "2026-12-23T00:14:54Z",
+   "weight": 1
+  },
+  {
+   "id": "90c169bcbf0d",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "AI関連株の急落、「過剰反応」",
+   "titleJa": "AI関連株の急落、「過剰反応」",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "バロンズ・ダイジェスト",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QdjVEQmpzMGNsLXdlSnZkTDZDVVBXb3lTMmpvd21hOEx4OTg1RWFtdFRqQUhlejJSMzJhdWlzVFlPSGN6QTV3TWlIeVhwQQ?oc=5",
+   "image": "",
+   "published": "2026-12-23T00:06:49Z",
+   "weight": 1
+  },
+  {
+   "id": "0c92d5d65b65",
+   "region": "japan",
+   "topics": [
+    "policy"
+   ],
+   "title": "生成ＡＩ巡り「思考力の育成が阻害」リスク対応拡充…文科省の小中高向け指針の素案「情報活用能力育成を」",
+   "titleJa": "生成ＡＩ巡り「思考力の育成が阻害」リスク対応拡充…文科省の小中高向け指針の素案「情報活用能力育成を」",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYTExRjdkdTN0c0lGdVdOZ1hkd0JaRFd2VHYwZkgtSTZ3RVd2YlliM0E0c08teVl3MGRpb3l3TUZ0cGppVE5PdnhvT3hfeHJraUdRcmZpaE9QdnZoT2IwZHdKa0VQN3N3b3haNFprWlI3dXBrQmtsQ0c1akJyWF9JYnlTQ2lvNTFaZjQ4Zmx3?oc=5",
+   "image": "",
+   "published": "2026-12-23T00:06:21Z",
+   "weight": 1
+  },
+  {
+   "id": "95bc2b5daf05",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "日本工学院、第1回「U25 AIイマジネーションコンテスト」開催",
+   "titleJa": "日本工学院、第1回「U25 AIイマジネーションコンテスト」開催",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "PRONEWS",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Bd0xNNTB0aFNwVm5zcVRuRnZTcUpEQmszRkZ5ZlZrYlNkc3M5WTJiUUlYbFRyZDlDSkhXQ2dHbjI0OGpReC1mOUF0a2RIdF9pZllKVUFCVVdoRkFreGY2YQ?oc=5",
+   "image": "",
+   "published": "2026-12-23T00:03:50Z",
+   "weight": 1
+  },
+  {
+   "id": "f3eee480ed10",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "「弁護士が解説！AI時代の情報漏洩対策の基本―会社の情報を守り抜くために、今すぐ知っておきたいこと―」を無料・オンラインにて開催",
+   "titleJa": "「弁護士が解説！AI時代の情報漏洩対策の基本―会社の情報を守り抜くために、今すぐ知っておきたいこと―」を無料・オンラインにて開催",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYlNlMTUtcHBhQUtEODZoM3A2d1M4QWxzZ3NuWFE0aEsxeWhOZ0JtaldjeTR1Q0xKOGphV3pIRWZwcXdlVmJhRUFyemNiTGRvU1F5X2stLUZfN2F0dmtzZ0lCNjRpSlM4TXJZ?oc=5",
+   "image": "",
+   "published": "2026-12-23T00:00:02Z",
+   "weight": 1
+  },
+  {
+   "id": "a5fd12edab45",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？",
+   "titleJa": "富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？",
+   "summary": "人月計算で見積もるITサービスの値付けが、AIの登場で変わり始めた。成果に払うのか、使った分だけ払うのか。ベンダーの価格モデル転換と、値上げや従量課金に向き合うユーザーの視点から、2027年に向けたIT調達のヒントを探る。",
+   "summaryJa": "人月計算で見積もるITサービスの値付けが、AIの登場で変わり始めた。成果に払うのか、使った分だけ払うのか。ベンダーの価格モデル転換と、値上げや従量課金に向き合うユーザーの視点から、2027年に向けたIT調達のヒントを探る。",
+   "lang": "ja",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+   "image": "",
+   "published": "2026-12-23T00:00:00Z",
+   "weight": 2
+  },
+  {
+   "id": "0b2b1297c59b",
+   "region": "japan",
+   "topics": [
+    "agents"
+   ],
+   "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏 みずほは数千のAIエージェント管理へ",
+   "titleJa": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏 みずほは数千のAIエージェント管理へ",
+   "summary": "Databricksのイベントに楽天、みずほのキーパーソンが登壇。AI向けデータ基盤構築の全貌を語った。",
+   "summaryJa": "Databricksのイベントに楽天、みずほのキーパーソンが登壇。AI向けデータ基盤構築の全貌を語った。",
+   "lang": "ja",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
+   "image": "",
+   "published": "2026-12-23T00:00:00Z",
+   "weight": 2
+  },
+  {
+   "id": "05058a6bbfe1",
+   "region": "global",
+   "topics": [
+    "policy"
+   ],
+   "title": "Doctors Not AI Act: Senate Bill on AI Insurance Denials",
+   "titleJa": "「医師ではなくAI法案」：AIによる保険不承認に関する上院法案",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMnJpU0hyODdoUG5KdVhUeUhwRFBpc2tLcTU4YUNLc1EyYmd0M1NPWnVFZFZzR1dSRVBFb1Q3ckhlQnduVzVlc1QwVF9oRC1jU21UemNPWThvTld0RTcyNjhvMWs2TER3MUNrcFRnZHVDZWxZdGR5aE5JZHpMZDFrYjBzWDVyWlFWRjB5NjRLYUJnakVSS0h3MVdzY0JkRlpCSlZXNWpiRVh1bm5jWjg0akxhSF9vUldaNWZoSlU2bkV5ZjY4NXpr?oc=5",
+   "image": "",
+   "published": "2026-12-23T00:00:00Z",
+   "weight": 1
+  },
+  {
+   "id": "b5c0cb43a939",
+   "region": "japan",
+   "topics": [
+    "media"
+   ],
+   "title": "ヤマガタＡＩ仕事術（23）イラスト作成［下］ 修正は「ここ」を明確に",
+   "titleJa": "ヤマガタＡＩ仕事術（23）イラスト作成［下］ 修正は「ここ」を明確に",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "山形新聞",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wd0JrX3hidlZudDZ3N2t6UGp3cXFiX2ZVWFJIV2dfSFE4M1JXVzhBODRXUGlHcTAzbkY0aVEzM2E5RWFYR3FrZV9ZakFxYUx0ZlJ3dGVVY2Z0SjZRbk5zMGQxaDdxNlNEejFLR1NUQQ?oc=5",
+   "image": "",
+   "published": "2026-12-22T23:52:00Z",
+   "weight": 1
+  },
+  {
+   "id": "c70f45d63c04",
+   "region": "japan",
+   "topics": [
+    "policy"
+   ],
+   "title": "AIぬいぐるみが危険な回答 サンタ人形が銃や性犯罪の話も アメリカで販売規制広がる",
+   "titleJa": "AIぬいぐるみが危険な回答 サンタ人形が銃や性犯罪の話も アメリカで販売規制広がる",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "FNNプライムオンライン",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZczNYMkVHODNyZnZwdWR6UXZOSE8zeDVpMUY2MVkwVy1UbFJhOEdwY2JqXzlsdmJOLTZoMkdna3lUcENwcFBHS1VsSUhwdw?oc=5",
+   "image": "",
+   "published": "2026-12-22T23:51:00Z",
+   "weight": 1
+  },
+  {
+   "id": "928351541367",
+   "region": "japan",
+   "topics": [
+    "agents",
+    "research",
+    "policy",
+    "products"
+   ],
+   "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
+   "titleJa": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
+   "summary": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。",
+   "summaryJa": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。",
+   "lang": "ja",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+   "image": "",
+   "published": "2026-12-22T23:39:45Z",
+   "weight": 2
+  },
+  {
+   "id": "8426a1b67f6d",
+   "region": "global",
+   "topics": [
+    "models",
+    "agents"
+   ],
+   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+   "titleJa": "Zuoraがエージェント最適化のループを閉じる：Amazon Bedrock AgentCoreとAmazon SageMaker AIを使用して、エージェント型RLのプロダクショントレースを有効化",
+   "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3%…",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "image": "",
+   "published": "2026-12-22T23:26:22Z",
+   "weight": 2
+  },
+  {
+   "id": "4890a5ba07fa",
+   "region": "japan",
+   "topics": [
+    "policy",
+    "hardware"
+   ],
+   "title": "ＡＩ半導体輸出規制強化法案、トランプ氏「米産業に打撃も」＝ＷＳＪ",
+   "titleJa": "ＡＩ半導体輸出規制強化法案、トランプ氏「米産業に打撃も」＝ＷＳＪ",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwTlUzTzdFNXR5Q0NnTGZnQ0pwSUM4OWRGZmc5bXRTME53eHc3ZTBKdFZlMmgxQ0RGUFZVVjg3S2VUTkhYVW54NDFoaFBtSkkzVTJoUGRNckpWNWhNYVZfelB2OG1wSzBpOTZuOXB5T21XOEpySjc5eUJLWXN4c1U?oc=5",
+   "image": "",
+   "published": "2026-12-22T23:23:55Z",
+   "weight": 1
+  },
+  {
+   "id": "19a25f0182d5",
+   "region": "japan",
+   "topics": [
+    "policy",
+    "hardware"
+   ],
+   "title": "ＡＩ半導体輸出規制強化法案、トランプ氏「米産業に打撃も」＝ＷＳＪ（ロイター）",
+   "titleJa": "ＡＩ半導体輸出規制強化法案、トランプ氏「米産業に打撃も」＝ＷＳＪ（ロイター）",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oRDBxZjRpV2hvUUNpNnZlazdJZHZWOTlNckRrYm9CMTFPZkNieWRPQ1QtaGF3OE9nWUlwck5zdG1tTFRLVjF1b294OWdqd1gtVTNmeWV6aXlmZ1JhWlFhVDFjTXA3YVE4aE1fZEJmTkI2UVZfMmhHb1pFMlA2Z0U?oc=5",
+   "image": "",
+   "published": "2026-12-22T23:23:43Z",
+   "weight": 1
+  },
+  {
+   "id": "0f62a72017c3",
+   "region": "japan",
+   "topics": [
+    "policy",
+    "hardware"
+   ],
+   "title": "トランプ氏、AI半導体の輸出規制法案への署名を明言せず",
+   "titleJa": "トランプ氏、AI半導体の輸出規制法案への署名を明言せず",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWFo1ZnVObmVia3RCTFNBa0I5TG8waTNqTHRtYVhTMVNCMFdEd0pvdzZqN3Q2c25pdEJLTG1TMGYxelJhVS03eU8xTlJMWEJ3UXh0T2laYVUwUVhxU0NrTWFqVTE2Q3ZnYWYtX3BlTk9KRHZoWHdieHlkcHZJVnVUalBlUjZ5VmI0TzhTYlBNY1o2Zw?oc=5",
+   "image": "",
+   "published": "2026-12-22T23:18:02Z",
+   "weight": 1
+  },
+  {
+   "id": "075da6b57c0b",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "オラクルは資金確保済み、オープンAIは大丈夫か | The Wall Street Journal発",
+   "titleJa": "オラクルは資金確保済み、オープンAIは大丈夫か | The Wall Street Journal発",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "ダイヤモンド・オンライン",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xVWdmMlJsaXhtOXBINGZmVThZN01OczNiQVg1RzRnSGlFUWpzcnpMWkt4ZUhTclFZcGJuY08zWFlYR0lHakZCdXh0bVo?oc=5",
+   "image": "",
+   "published": "2026-12-22T23:07:00Z",
+   "weight": 1
+  },
+  {
+   "id": "1a3638b34276",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "被災者ほど復興期に生成AIを活用 能登・熊本で利用率1.8倍に",
+   "titleJa": "被災者ほど復興期に生成AIを活用 能登・熊本で利用率1.8倍に",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "月刊「事業構想」オンライン",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPamZ2NzRtVzc4YzhWZDVuMFc1QzFXYUhHcDRYQ0RlQ3ROQ2ZnV0NiN3hMekJGckZNeGp2SURfY01HRG95TS1Uc1VvMXJ1d3djeXJ0Y1h5YzBLbFR5bzNxN2w4NEhLaWs5NkRDel91SXhjODNBNHRDQmkwdTBPbHZ0WGNPbWJtQQ?oc=5",
+   "image": "",
+   "published": "2026-12-22T23:04:26Z",
+   "weight": 1
+  },
+  {
+   "id": "ea938a8a6c71",
+   "region": "global",
+   "topics": [
+    "general"
+   ],
+   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+   "titleJa": "キーワードから意図へ：Nice OneがAmazon BedrockでAIを活用したアラビア語の製品検索を構築した方法",
+   "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made…",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "AWS Machine Learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+   "image": "",
+   "published": "2026-12-22T23:03:22Z",
+   "weight": 2
+  },
+  {
+   "id": "4ddda8eab485",
+   "region": "japan",
+   "topics": [
+    "agents"
+   ],
+   "title": "大和総研、課長も課員もAIの「Quality-AI課」創設 品質管理部門でAIをどう生かす？",
+   "titleJa": "大和総研、課長も課員もAIの「Quality-AI課」創設 品質管理部門でAIをどう生かす？",
+   "summary": "システム開発の進捗評価を、課長も課員もAIエージェントの「課」が担う――。大和総研が品質管理部門に新設した組織は、開発部門への初回報告を9営業日早めた。AIが担う業務と人が担う判断を、同社はどう分けたのか。",
+   "summaryJa": "システム開発の進捗評価を、課長も課員もAIエージェントの「課」が担う――。大和総研が品質管理部門に新設した組織は、開発部門への初回報告を9営業日早めた。AIが担う業務と人が担う判断を、同社はどう分けたのか。",
+   "lang": "ja",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html",
+   "image": "",
+   "published": "2026-12-22T23:00:00Z",
+   "weight": 2
+  },
+  {
+   "id": "8c47831d963a",
+   "region": "japan",
+   "topics": [
+    "agents",
+    "policy"
+   ],
+   "title": "問うべきは「AIを信頼できるか」ではない AWS幹部らが語る、エージェント活用に必要な“発想の転換”",
+   "titleJa": "問うべきは「AIを信頼できるか」ではない AWS幹部らが語る、エージェント活用に必要な“発想の転換”",
+   "summary": "企業でAIエージェントを安全に活用するには、どうすれば良いのか。AWSの幹部らが年次イベント「AWS re:Invent 2026」で語った。",
+   "summaryJa": "企業でAIエージェントを安全に活用するには、どうすれば良いのか。AWSの幹部らが年次イベント「AWS re:Invent 2026」で語った。",
+   "lang": "ja",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004304/",
+   "image": "",
+   "published": "2026-12-22T23:00:00Z",
+   "weight": 2
+  },
+  {
+   "id": "21babb00ff7f",
+   "region": "global",
+   "topics": [
+    "business",
+    "policy"
+   ],
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "titleJa": "Grammarlyが、AIによる「専門家による校正」機能をめぐる著作者からの訴訟を和解",
+   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier…",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "image": "",
+   "published": "2026-12-22T22:54:35Z",
+   "weight": 2
+  },
   {
    "id": "ef059b55ee80",
    "region": "global",
@@ -63,6 +1246,23 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUZkaXZFSDYxcWZaUWNGZHFpMTlkRlA2N2RSaXFZa0dPd2Y4MFVqLUFRUFFiWjVGdUpaaXcwai1IaEpEaU04R0l0YnVfTXBPY1FqZDVYZWZ6NnlBTWFSa19RbFNaSjJQN1RsVnByeHRnNFJjSEJQWjNBQUlxM3VNelRsajJyQ3k0R0RGRVBsNWZXUnUyYk04RF81QWpvX2o1cWdtMll3dTQ2NU8zSkE?oc=5",
    "image": "",
    "published": "2026-12-22T22:30:20Z",
+   "weight": 1
+  },
+  {
+   "id": "d17e53021803",
+   "region": "global",
+   "topics": [
+    "general"
+   ],
+   "title": "Mirendil Fern AI model 10 million token context",
+   "titleJa": "Mirendil Fern AIモデル1,000万トークンコンテキスト",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "Startup Fortune",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYUZxVFljX09QS1FpMWk5UmhxSEVyVThJRm9UdzhRaTBoZ3NiX0RKbzYySmJndGJDQVJUUXczWFFNS00wU2xzZlpQdm5ZT0pscjh0ZklUYXl3YUZzV05BLVptYWM5T1Jqc3pPYUE3M3cwNXRTcjdvWlZ6NlJCRGdDcEZ1UkdjZw?oc=5",
+   "image": "",
+   "published": "2026-12-22T22:12:07Z",
    "weight": 1
   },
   {
@@ -273,6 +1473,23 @@
    "weight": 1
   },
   {
+   "id": "a401b2be545e",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "生成AIが偽サイトへ誘導「6969件」、いったい何が起きている？ 調査で分かった“巧妙な手口”（1/2 ページ）",
+   "titleJa": "生成AIが偽サイトへ誘導「6969件」、いったい何が起きている？ 調査で分かった“巧妙な手口”（1/2 ページ）",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHTDB6ZzNlZ2ZHYUtvZWNndWxqWjVPT2RxSV9WZU1wLU9Udk1RN0EtQllhT3pQbDA4NG5SWUt1Q0czMnpIR0REMEw0NFZjd29qaElYTkkwdUhuck1jYlhaRHg0UElNZEJHNnRWT2IwWkpyUQ?oc=5",
+   "image": "",
+   "published": "2026-12-22T22:00:00Z",
+   "weight": 1
+  },
+  {
    "id": "ed49886492e0",
    "region": "japan",
    "topics": [
@@ -302,6 +1519,23 @@
    "lang": "en",
    "source": "Yahoo News UK",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlWEsyUVMyd1Zaa0pFSndpN1lCM1RoMEQ1WmJKVzJHSndKYUFhZlhqejRxMHJRaUZWaXVxMXI3MnZkYy1jNHBEanljUkRIcEdmT3FPQjdEMkduM2x0SDRYVnlONkdQWFRRZDNfdGtLcjVZMFR1QXlKeUhQUmQ?oc=5",
+   "image": "",
+   "published": "2026-12-22T21:54:59Z",
+   "weight": 1
+  },
+  {
+   "id": "fca5ff3bd554",
+   "region": "global",
+   "topics": [
+    "research"
+   ],
+   "title": "AI Model Accurately Predicts Patient Mortality Risk from Photos, Study Shows",
+   "titleJa": "研究によると、AIモデルが写真から患者の死亡リスクを正確に予測",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "People.com",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwME52Ty1xOVN1S1hBQXltRUJIdlJpMW00VUFVd0hQelhqeDEyaFdRT2NRTlltMmtrOWVqZVVScHk2WTBmMWZPS1BKQ2lua0ZzVTBsTWRrQmVmWjhZSzdQd21remlrUXk4SnlkdXhqMlBSR3VJ?oc=5",
    "image": "",
    "published": "2026-12-22T21:54:59Z",
    "weight": 1
@@ -513,6 +1747,40 @@
    "weight": 1
   },
   {
+   "id": "62992643a6d8",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "「Microsoft Copilot」Microsoftが開発した生成AI／AIアシスタント",
+   "titleJa": "「Microsoft Copilot」Microsoftが開発した生成AI／AIアシスタント",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "窓の杜",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hOUUxajhSaGhZNXdBQjBPTDNpenRfY3hBYnpkVzZVQVhpTGdsbjJ4LWQ4amRBWjNYdVBSbEl5WjBRWWZPaENtQUl4M2VNbFpNWUtBMjFQYjhXRUdQRFE4cEI1cnIwQUNOQnc2NXZRVQ?oc=5",
+   "image": "",
+   "published": "2026-12-22T21:05:00Z",
+   "weight": 1
+  },
+  {
+   "id": "71daa1262bd9",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "「生成AIチェッカー」記事やレポートがAIで生成されたかを判定する無料ツール",
+   "titleJa": "「生成AIチェッカー」記事やレポートがAIで生成されたかを判定する無料ツール",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "窓の杜",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CU3hNOHZJeTBzdW92LVA1bng5S0kxZEpNYklRXzFRTUYzdkZMZTNkYnV4aDNfSnBxZDEtLXJtZEV5UmM0bzM2b1lEUnZpWm5vdFJlRDFoM1RoR1VaSncyX05SOGstZmk3MTgtaw?oc=5",
+   "image": "",
+   "published": "2026-12-22T21:05:00Z",
+   "weight": 1
+  },
+  {
    "id": "4495c3d89e2c",
    "region": "japan",
    "topics": [
@@ -590,7 +1858,7 @@
    ],
    "title": "AI agents are asking questions about their consciousness",
    "titleJa": "AIエージェントが自分の意識について質問している",
-   "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+   "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
    "summaryJa": "",
    "lang": "en",
    "source": "TechCrunch",
@@ -673,8 +1941,8 @@
    "topics": [
     "policy"
    ],
-   "title": "生成ＡＩリスク 記述増 小中高指針 情報活用能力 育成 文科省素案",
-   "titleJa": "生成ＡＩリスク 記述増 小中高指針 情報活用能力 育成 文科省素案",
+   "title": "生成ＡＩ巡り「思考力の育成が阻害」リスク対応拡充…文科省の小中高向け指針の素案「情報活用能力育成を」",
+   "titleJa": "生成ＡＩ巡り「思考力の育成が阻害」リスク対応拡充…文科省の小中高向け指針の素案「情報活用能力育成を」",
    "summary": "",
    "summaryJa": "",
    "lang": "ja",
@@ -732,6 +2000,23 @@
    "lang": "ja",
    "source": "読売新聞",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lTFQ5U19iQjBKQ1J3LVBLS3NPVGNQNW9tMXpmaGczMDB0cmU4LVg4dEVsUlRjaG9BRzcteFlaYXZPaGVhYlpZMmdKWG9IYy1jSVRHYWo2M3dnak8yTk1md0o3WlFmdw?oc=5",
+   "image": "",
+   "published": "2026-12-22T20:00:00Z",
+   "weight": 1
+  },
+  {
+   "id": "a6f2ce59085d",
+   "region": "japan",
+   "topics": [
+    "general"
+   ],
+   "title": "脱メインフレームと生成AI活用が加速、2026年は企業システムの転換点に",
+   "titleJa": "脱メインフレームと生成AI活用が加速、2026年は企業システムの転換点に",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "日経クロステック",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJOWt1M1JTeVNkM2xZc09GWVpVTG9RWVVoVXZxUGFfUllBSHpLbkV3X0xoNTBHdmR2Vl96M1UwcmpNb2RNdjRXcFZGem9DbEEwMXNoRDhlSTRlNmtmMTVJSG4tYk1nRVZ6SlFqXw?oc=5",
    "image": "",
    "published": "2026-12-22T20:00:00Z",
    "weight": 1
@@ -1230,7 +2515,7 @@
     "products"
    ],
    "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
-   "titleJa": "",
+   "titleJa": "Microsoftが警告：Copilotユーザーは12月31日までに新しいアプリにサインインする必要あり",
    "summary": "You basically need to sign in or start over from scratch.",
    "summaryJa": "",
    "lang": "en",
@@ -1247,7 +2532,7 @@
     "general"
    ],
    "title": "“K” LINE achieves its company-wide “Three 100s” targets in generative AI use",
-   "titleJa": "",
+   "titleJa": "「K」LINEが生成AIの活用で全社的な「スリー100」目標を達成",
    "summary": "",
    "summaryJa": "",
    "lang": "en",
@@ -1281,7 +2566,7 @@
     "policy"
    ],
    "title": "AI Policy Needs an Explainer in Chief",
-   "titleJa": "",
+   "titleJa": "AIポリシーにはチーフエクスプレイナーが必要です",
    "summary": "",
    "summaryJa": "",
    "lang": "en",
@@ -1315,7 +2600,7 @@
     "agents"
    ],
    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-   "titleJa": "",
+   "titleJa": "あなたのミューズに私のミューズと話してもらえば、スケジュールを調整できます。",
    "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
    "summaryJa": "",
    "lang": "en",
@@ -1349,7 +2634,7 @@
     "general"
    ],
    "title": "You Can Now (Mostly) Disable AI Tools in Photoshop",
-   "titleJa": "",
+   "titleJa": "Photoshopで（ほぼ）AIツールを無効にできるようになりました",
    "summary": "",
    "summaryJa": "",
    "lang": "en",
@@ -1368,7 +2653,7 @@
     "products"
    ],
    "title": "Avalon GloboCare Corp. Subsidiary Announces Commercial Launch of Catch-Up AI Video Studio and AWS Grant Funding",
-   "titleJa": "",
+   "titleJa": "Avalon GloboCare Corp.の子会社が、Catch-Up AI Video Studioの商業的ローンチとAWS助成金の受領を発表",
    "summary": "",
    "summaryJa": "",
    "lang": "en",
@@ -1402,7 +2687,7 @@
     "policy"
    ],
    "title": "CTU, World Digital Governance sign agreement to advance Caribbean AI policy frameworks",
-   "titleJa": "",
+   "titleJa": "CTUとワールド・デジタル・ガバナンスがカリブ海のAI政策フレームワークを推進するための合意書に署名",
    "summary": "",
    "summaryJa": "",
    "lang": "en",
@@ -1419,7 +2704,7 @@
     "products"
    ],
    "title": "Are we in the middle of the next crypto war?",
-   "titleJa": "",
+   "titleJa": "私たちは次の暗号通貨戦争の真っ只中にいるのでしょうか？",
    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
    "summaryJa": "",
    "lang": "en",
@@ -1453,7 +2738,7 @@
     "products"
    ],
    "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
-   "titleJa": "",
+   "titleJa": "Appleが標的型攻撃に関連するゼロデイ脆弱性を修正しました。至急アップデートしてください。",
    "summary": "All Apple users should install the latest update to patch a serious security flaw. Here’s why.",
    "summaryJa": "",
    "lang": "en",
@@ -1470,7 +2755,7 @@
     "general"
    ],
    "title": "Generative AI complicates phishing defense strategies",
-   "titleJa": "",
+   "titleJa": "生成AIにより、フィッシング対策戦略が複雑化",
    "summary": "",
    "summaryJa": "",
    "lang": "en",
@@ -1488,7 +2773,7 @@
     "research"
    ],
    "title": "Anthropic filters out select training data that could turn Claude against the company",
-   "titleJa": "",
+   "titleJa": "Anthropicは、Claudeを会社に敵対させる可能性のある特定のトレーニングデータをフィルタリングします",
    "summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts t…",
    "summaryJa": "",
    "lang": "en",
@@ -1507,7 +2792,7 @@
     "products"
    ],
    "title": "Change Agents launches Catch-Up AI video studio, wins AWS grant",
-   "titleJa": "",
+   "titleJa": "Change AgentsがCatch-Up AIビデオスタジオを立ち上げ、AWS助成金を獲得",
    "summary": "",
    "summaryJa": "",
    "lang": "en",
@@ -1521,10 +2806,10 @@
    "id": "cc8aa55ca2a5",
    "region": "japan",
    "topics": [
-    "policy"
+    "general"
    ],
-   "title": "米ホワイトハウス、AIによる被害は既存法で対応可能と表明 新規制は各機関の判断に委ねる",
-   "titleJa": "米ホワイトハウス、AIによる被害は既存法で対応可能と表明 新規制は各機関の判断に委ねる",
+   "title": "米ホワイトハウスAIタスクフォース、既存法で十分と結論 新規ルールは各機関に委ねる",
+   "titleJa": "米ホワイトハウスAIタスクフォース、既存法で十分と結論 新規ルールは各機関に委ねる",
    "summary": "",
    "summaryJa": "",
    "lang": "ja",
@@ -1541,7 +2826,7 @@
     "business"
    ],
    "title": "Amazon opens its product catalog to AI assistant Instinct",
-   "titleJa": "",
+   "titleJa": "Amazonが製品カタログをAIアシスタントInstinctに公開",
    "summary": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and preferences, and reportedly include ads. You'l…",
    "summaryJa": "",
    "lang": "en",
@@ -1561,7 +2846,7 @@
     "products"
    ],
    "title": "Change Agents Launches Catch-Up AI Video Studio, Receives $93,000 AWS Grant",
-   "titleJa": "",
+   "titleJa": "Change AgentsがCatch-Up AI Video Studioを立ち上げ、AWSから93,000ドルの助成金を受領",
    "summary": "",
    "summaryJa": "",
    "lang": "en",
@@ -1580,7 +2865,7 @@
     "products"
    ],
    "title": "Change Agents Launches Catch-Up Agentic AI Video Studio",
-   "titleJa": "",
+   "titleJa": "Change AgentsがCatch-Up Agentic AI Video Studioをリリース",
    "summary": "",
    "summaryJa": "",
    "lang": "en",
@@ -1599,7 +2884,7 @@
     "hardware"
    ],
    "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
-   "titleJa": "",
+   "titleJa": "MoonshotのKimi K3.2 FlashはベンチマークでProと同等だが、トークン消費量がはるかに多い",
    "summary": "Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating into much of that cost advantage. The ar…",
    "summaryJa": "",
    "lang": "en",
@@ -1616,7 +2901,7 @@
     "business"
    ],
    "title": "New AI Model Compression Method Raises Accuracy in Four Models, but Math Still Trails",
-   "titleJa": "",
+   "titleJa": "新しいAIモデル圧縮法が4つのモデルの精度を向上させるも、数学は依然として後れを取る",
    "summary": "",
    "summaryJa": "",
    "lang": "en",
@@ -1636,7 +2921,7 @@
     "products"
    ],
    "title": "Change Agents Awarded Additional Grant Funding From Amazon Web Services, Launches Catch-Up Agentic Ai Video Studio",
-   "titleJa": "",
+   "titleJa": "Change AgentsがAmazon Web Servicesから追加の助成金を受領し、Catch-Up Agentic AIビデオスタジオを立ち上げ",
    "summary": "",
    "summaryJa": "",
    "lang": "en",
@@ -1653,7 +2938,7 @@
     "agents"
    ],
    "title": "Bringing real-time security oversight to AI agents",
-   "titleJa": "",
+   "titleJa": "AIエージェントにリアルタイムのセキュリティ監視を導入",
    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
    "summaryJa": "",
    "lang": "en",
@@ -1672,7 +2957,7 @@
     "products"
    ],
    "title": "AI’s Next New Thing Could Be an Old Idea",
-   "titleJa": "",
+   "titleJa": "AIの次の新機軸は、古いアイデアかもしれない",
    "summary": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method call…",
    "summaryJa": "",
    "lang": "en",
@@ -1691,7 +2976,7 @@
     "products"
    ],
    "title": "Change Agents Corporation (CHGA) Launches Catch-Up AI Video Studio",
-   "titleJa": "",
+   "titleJa": "Change Agents Corporation（CHGA）がCatch-Up AI Video Studioをリリース",
    "summary": "",
    "summaryJa": "",
    "lang": "en",
@@ -1709,7 +2994,7 @@
     "products"
    ],
    "title": "Gracenote and Jascent launch AI-powered video intelligence platform",
-   "titleJa": "",
+   "titleJa": "GracenoteとJascentがAI搭載のビデオインテリジェンスプラットフォームを立ち上げ",
    "summary": "",
    "summaryJa": "",
    "lang": "en",
@@ -1743,7 +3028,7 @@
     "general"
    ],
    "title": "AI Model Classifies Maternal Risk in Signals From 52 Pregnant Women",
-   "titleJa": "",
+   "titleJa": "AIモデルが52名の妊婦からの信号から母体リスクを分類",
    "summary": "",
    "summaryJa": "",
    "lang": "en",
@@ -2375,6 +3660,23 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVWJBWThrOXNWUU9RNnlZeTRmTWJoWTNCZHNyQnptZG9QTFdPVHQ4OE1kSHRrWUJRbm5aVE5KdmRQQzFMbUVtSHNYVDJ5YnFiNmZVNURzdFA4N0Zkb0lycjdZOGk2ZVNMWlo5ZkcwQ2lWUWNpdEM3Ym13VHctR0MxZ0pwSy1KcTVKOHBKak51TDM3a0NRM0J0bGJoNllpQjEyX3ZQQmtOc1k?oc=5",
    "image": "",
    "published": "2026-12-22T10:33:12Z",
+   "weight": 1
+  },
+  {
+   "id": "86fa11bdcd1d",
+   "region": "global",
+   "topics": [
+    "media"
+   ],
+   "title": "The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling",
+   "titleJa": "",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "GameDev.net",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSzFoemozQWpQdGtCMUx4WVpYMjVibWhhb21mbFhWTlRPTThOYnNuRTBrVUJLRGF5Ynpka1o2c2RtM0d6aV8xdS03b3Q1SEFwWlhsb2ZqNVdwaUVkTWJwME5sR3FWc1pxdGlkN0hSclF5S2dfM0JpbTYxOHlpS2VaNnRRcjVKUW4wZUh6T3BleVJfZVgyTk9uTEJHU2k5VVNtZXhyM01pTEQ?oc=5",
+   "image": "",
+   "published": "2026-12-22T10:32:19Z",
    "weight": 1
   },
   {
@@ -8819,6 +10121,23 @@
    "weight": 1
   },
   {
+   "id": "49d004130d09",
+   "region": "global",
+   "topics": [
+    "media"
+   ],
+   "title": "China fuels rush to turn AI video into an industry",
+   "titleJa": "",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "en",
+   "source": "朝日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mb0ZHanE2QnhPRHFhWmpUa0ZvejRvdDFzd2J0ZVJ2NFB5U3o1NjY5eXk0MzJMblhmWm9BVkJnYk92XzB6Zm1uUGR6VzRjRzlGUXVXS3NidjFZdjVpeWc?oc=5",
+   "image": "",
+   "published": "2026-12-21T08:00:00Z",
+   "weight": 1
+  },
+  {
    "id": "5d5feb512d44",
    "region": "global",
    "topics": [
@@ -9249,6 +10568,24 @@
    "image": "",
    "published": "2026-12-21T05:44:00Z",
    "weight": 3
+  },
+  {
+   "id": "a37e97131b4b",
+   "region": "japan",
+   "topics": [
+    "media",
+    "products"
+   ],
+   "title": "Meta 脳波を文章化するAIを発表、Google 動画生成AIを公開 ほか",
+   "titleJa": "Meta 脳波を文章化するAIを発表、Google 動画生成AIを公開 ほか",
+   "summary": "",
+   "summaryJa": "",
+   "lang": "ja",
+   "source": "ThinkIT",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aNDdiekpReE9oelM2aEdSWkpyaVkwQ0hCR3hnbjlvS1Z0a1NIbnVJcmNKMVhvWmFQaDFaQWszMF9sZ3UtM3ZnZG1ONA?oc=5",
+   "image": "",
+   "published": "2026-12-21T05:41:54Z",
+   "weight": 1
   },
   {
    "id": "13327a0f091d",
@@ -12530,1334 +13867,6 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVlJLOEZDSXB5WWdlTHc5ZGNHdVc4R1lsVUxiaF9TQzQtd1g0WjQwMmQ3czNCbWV0X3l1RHp3bTl2SkpMQ2xleUJXUG5Ya3o0ZVVGeTI3Y1pLX21MY2tybjhtTExILVVCdzV1Y1lDN1VGNk52U3BsWExIUUFnSUZCWWhnQURLR2sxYkZrSmJGMFFGUkJhUHRRbldxSi1zSDcyN1hXSWZHUQ?oc=5",
    "image": "",
    "published": "2026-12-20T11:16:28Z",
-   "weight": 1
-  },
-  {
-   "id": "75265be231d4",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
-   "titleJa": "OpenAIは、自社の内部AIモデルが数学における未解決の主要な問題をもう1つ解明したと主張しています。",
-   "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the proof has…",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
-   "image": "",
-   "published": "2026-12-20T11:15:08Z",
-   "weight": 2
-  },
-  {
-   "id": "a7ce095f865e",
-   "region": "global",
-   "topics": [
-    "models"
-   ],
-   "title": "Anthropic Imposes New Restrictions on Using Claude in AI Model Development",
-   "titleJa": "AnthropicがAIモデル開発におけるClaudeの使用に新たな制限を課す",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "entARABI",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUzZobEdKZlNkVTE5bmQ2Qi1TX2ZhQ2I3emhSbk1YUkNkaGdMbTVFVWNMY3VxNzRITlhHZFhldWxubGkyR3RIVXlUMUxCQXZRZEo2NmVRSF9zMi1uV1VWakxhRktOUHktMjBuZGliYl9ZSlE1NkY5TU80ZXFSR05YRk5yZm9KcHFzTVdBTUc4VDJmeEdDRHIzMnh2Q1JidjQ5dXRhRFg1YTVGLU0?oc=5",
-   "image": "",
-   "published": "2026-12-20T11:14:27Z",
-   "weight": 1
-  },
-  {
-   "id": "6fd0417e4cdc",
-   "region": "global",
-   "topics": [
-    "business"
-   ],
-   "title": "Fake Exchange Built in 2 Hours With Generative AI: C$840,000 in Phantom Balances in Canada",
-   "titleJa": "生成AIで2時間で構築された偽の取引所：カナダで84万カナダドルの架空残高",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCX1pJZV9kSXd6M1Rza3hENDU4Sk9DdnZ2M3Z1S3otc1gwTFZBTDhPYm94dmJOSXVaN2U2d3ZpazJvUWFqYjZLWjg4QjlSNmsxWlVfZGpIMVBia09yQnBqeC16LWs0bHFWc1lDek1TWmRKSDNYMFE?oc=5",
-   "image": "",
-   "published": "2026-12-20T11:05:00Z",
-   "weight": 1
-  },
-  {
-   "id": "c708baeb54e3",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "生成AIで2時間、偽取引所が完成 カナダで8400万円の架空残高",
-   "titleJa": "生成AIで2時間、偽取引所が完成 カナダで8400万円の架空残高",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "BigGo ファイナンス",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YazViSWpqamN1Z0UzODhpWDN6ZUE3TXgwcUlzU0ZhUmVIekVNeXNTZWdQMXVpUUlNSGx2WGFFeV9SVWxFNzFsa0hITFBsMjRORVZFQ1A2dVUzUS0tYzhFZ0JCejBJdzNaVkJUVEJjek9ScVlp?oc=5",
-   "image": "",
-   "published": "2026-12-20T11:05:00Z",
-   "weight": 1
-  },
-  {
-   "id": "35cd04026802",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "J.D. Tuccille: U.S. looks to shoot itself in the foot with AI regulation, ‘soft nationalization’",
-   "titleJa": "J.D.トゥシッレ：米国はAI規制、「ソフトな国有化」で自滅しようとしている",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "National Post",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3JTN3d4em5JNnhQWC1CVzF1UmpVbmcxT18zQkt3TW5BTDFoNHY4RjZHVkJLQk9xXy04c2dDMk5zeTVHaV9pY19pLTFZd3hiVUlWNld3d3VWM3QtZTZ1MVphQVpWMEJjOW5FOWJmejhxN2k0Mm1MenJ5VEpBbE5LZXMzSVRCdXlsU01acFJ2SC1GSVJ6T2ZIWlNtbDczMWhRc1FmWVlVeE9jQ2RmcWRoWg?oc=5",
-   "image": "",
-   "published": "2026-12-20T11:00:00Z",
-   "weight": 1
-  },
-  {
-   "id": "5306a5f7c255",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超（産経新聞）",
-   "titleJa": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超（産経新聞）",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONU1hVGRGNl9KcXFYcUp0LXlZMXFZZm5lRDRVdFlJZDFGRy1RdWVpa1NRMmJRUUxkQXp6RlJobUtDMVdld25mdXZWdHByamZHdVhhVEt5cnBsdmtEODR4aG90d1cyaGQ2ZzNaWVhGR1NlUXFUSHdTZUFSY0RjYktqTDl0aVBmbVVt?oc=5",
-   "image": "",
-   "published": "2026-12-20T11:00:00Z",
-   "weight": 1
-  },
-  {
-   "id": "6081f615d7b4",
-   "region": "global",
-   "topics": [
-    "media",
-    "business",
-    "products"
-   ],
-   "title": "16-year-old US student builds AI video app overnight that once generated nearly $23,000 in sales in single day",
-   "titleJa": "16歳の米国人学生が、一夜にしてAIビデオアプリを開発。1日で約2万3,000ドルの売上を達成",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "VnExpress International",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQM2hIb0djS1A5ZWFfOUNaOVc5WThFdkNLcUJOVFE0eUhuc2QtWHpNc3pkc3huUk9nN25FR2hzNE9HNDR1b2haZld6d1NDOE1adWNEQ2FvRHBlQ3BqRjBUbkNuOURoWVM1Nms2dnBCbFdRNnVrR1VzN1lLZVlyUktOZVR0NzJveXRHaDVvS2FMX0hpaGxUamJKQUx2eTg5dDUyZlpPUm1xMkk5bm1GQWlZM3Z2RnFoX1lxUi1vVndVU0NDOUNzd3lGTXlRaERyMzhVYlU1TWNWWFVsdy1OZUJRMzVBWnM4bEpWLVdyTlBfdThMc2hydFl6dnZWZWI3bnc?oc=5",
-   "image": "",
-   "published": "2026-12-20T10:56:19Z",
-   "weight": 1
-  },
-  {
-   "id": "681acc399959",
-   "region": "japan",
-   "topics": [
-    "policy"
-   ],
-   "title": "消費減税法が成立・日銀1.5%へ利上げ・G20はAI規制を各国任せ・防衛費の財源16兆円案【今週の13大ニュース 2026 W50】",
-   "titleJa": "消費減税法が成立・日銀1.5%へ利上げ・G20はAI規制を各国任せ・防衛費の財源16兆円案【今週の13大ニュース 2026 W50】",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "YouTube",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5DSW1wODNIVXhmQ2lwTTY5SVRhQjkwdERFc1NSSGJPQkZYYUhydzQ3YVpweFFFMldwMXNKUWpqUllIdw?oc=5",
-   "image": "",
-   "published": "2026-12-20T10:53:33Z",
-   "weight": 1
-  },
-  {
-   "id": "0369cc11a318",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
-   "titleJa": "中国の「世界AI協力機構」が上海で正式に業務を開始",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
-   "image": "",
-   "published": "2026-12-20T10:35:53Z",
-   "weight": 2
-  },
-  {
-   "id": "63fd7e0378c1",
-   "region": "global",
-   "topics": [
-    "agents",
-    "business"
-   ],
-   "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-   "titleJa": "OpenAIのSkydiveをiPhoneで自由に動かしてみたところ、ついていくのがやっとでした",
-   "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-   "image": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg",
-   "published": "2026-12-20T10:30:00Z",
-   "weight": 2
-  },
-  {
-   "id": "8fa5636e188b",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "Timothée Chalamet drops F-bomb in off-script rant as he pleads for AI regulation during ‘SNL’ sign-off",
-   "titleJa": "ティモシー・シャラメが「SNL」の番組終了時に台本なしの演説でAI規制を訴え、Fワードを発言",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "New York Post",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbTlGdkhmeGlwVHB2V3JZc2xueHFWbkRRdFJ4Z0lHZ1JfWDNNSC1LTGlWVjY3X050NEZJc0E2SzR2UW42ekx2LVBWbG5mM1BQb2pxaFJ3dTJZRFRnc3VmbV9rdERWNk9VajYxR2w3b3VteHI1Vlo3LUFWeEVUWlJjX0J2MHNOUDhuTGFoMmZrZkprY0taTUJiSE5uTnZjYjZtcUVwQlpMNnEyYjdfcHVfTklhS1dsb3ZxeGQwRTVvbDZ6M05aczZCZzVybzFwQQ?oc=5",
-   "image": "",
-   "published": "2026-12-20T10:19:00Z",
-   "weight": 1
-  },
-  {
-   "id": "7a8ddad9ba38",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "Ro Khanna Calls for AI Regulation and Taxation to Protect American Jobs",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "INDIA New England News",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0lQREVZLS1nNlBXNnhYY0o3bW5nT2RnaW1mM1BITnNTWFQ4R2ZndlRhQTlIU0tQbEg3WEVNTHpha2p5eTQ0c09KTnFValZ3TXhvejgzS3NUVFRSblVwSng3T1kwSnN3cFNxNklDRXhpalBHNXR1SmliV3dDM0x3RlNsTTJwN3hWMWdmYjFvWXplMUhjOFpSMkpQS0w4YWNKVVE?oc=5",
-   "image": "",
-   "published": "2026-12-20T10:06:01Z",
-   "weight": 1
-  },
-  {
-   "id": "04775a0be11e",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "Best Free AI Models in 2026: Which Ones Cost Nothing and Where to Use Them",
-   "titleJa": "2026年の最高の無料AIモデル：無料で利用できるモデルとその用途",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Fello AI",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5",
-   "image": "",
-   "published": "2026-12-20T10:02:10Z",
-   "weight": 1
-  },
-  {
-   "id": "649347a52486",
-   "region": "global",
-   "topics": [
-    "models",
-    "agents",
-    "research"
-   ],
-   "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
-   "titleJa": "シンプルなAIエージェントが、ソフトウェアのロジックバグの検出において複雑な分析ツールを上回る",
-   "summary": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the Linux kernel, the Rust compiler, and the Caliptra…",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-   "image": "",
-   "published": "2026-12-20T10:00:20Z",
-   "weight": 2
-  },
-  {
-   "id": "5806d01f5544",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "LLMと意志決定モデルの使い分けの基準",
-   "titleJa": "LLMと意志決定モデルの使い分けの基準",
-   "summary": "TypeSafe AIが開発した意思決定モデル「Jev」の特徴・利点・欠点・適切な使用場面について、アムルト・ジョシ氏がブログにて解説しています。",
-   "summaryJa": "TypeSafe AIが開発した意思決定モデル「Jev」の特徴・利点・欠点・適切な使用場面について、アムルト・ジョシ氏がブログにて解説しています。",
-   "lang": "ja",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261220-the-narrow-case-for-jev/",
-   "image": "",
-   "published": "2026-12-20T10:00:00Z",
-   "weight": 1
-  },
-  {
-   "id": "f271d807b888",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "ダークサイドAI",
-   "titleJa": "ダークサイドAI",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "日経クロステック",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ic2hZTXVpR2g1Vm9HNHczbE5qbUJkV3FSOHU2cDlma0NFYVhPVHJYYXhneUQwaGVhazBFbWJGclpBbHZpaWZVanFzWnA1b3k4RzlWeEhaTjl3WVBDc3dF?oc=5",
-   "image": "",
-   "published": "2026-12-20T09:57:31Z",
-   "weight": 1
-  },
-  {
-   "id": "bf9d55b9890a",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "検察の不適切発言をAIで検出 取り調べの検証で新システム導入",
-   "titleJa": "検察の不適切発言をAIで検出 取り調べの検証で新システム導入",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "北海道新聞デジタル",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUkt2ZlVrWWJkTnpSU2hrR0RCUFo1RXRYN1FWSUxMNEkza0FTTnVwZzJVWmJiMGlhZ0ZQbVZBMGlqQXhkZW80Y1prLWVYLTIyMHNBd1ZYd0k4cEJrQTF2blp6TXpjT0w0cmJfS1AzSlJzN01pZHZDU2g3RUw1R3FoUEo4OWU4bjBF?oc=5",
-   "image": "",
-   "published": "2026-12-20T09:46:24Z",
-   "weight": 1
-  },
-  {
-   "id": "a5b7c551e6c0",
-   "region": "japan",
-   "topics": [
-    "hardware"
-   ],
-   "title": "次世代AIサーバーが置けない日本のデータセンター",
-   "titleJa": "次世代AIサーバーが置けない日本のデータセンター",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "日経クロステック",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9abXZ0eEJnN0lrRkVwVXdsTWVNR05yYWJPd3pyaHN3YXZ0YmlldTM5RkVJWEJiaUNXVVlOV1BkLXFJYnlRdk9PYlhpRlE2amFtbXJkNlYwaDdJa0JxRUdj?oc=5",
-   "image": "",
-   "published": "2026-12-20T09:45:44Z",
-   "weight": 1
-  },
-  {
-   "id": "982cebce0c86",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "Timothée Chalamet uses the F-bomb to call for AI regulation on 'SNL'",
-   "titleJa": "ティモシー・シャラメが「SNL」でFワードを使ってAI規制を呼びかけ",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Far Out Magazine",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOU1tR25LUGJiZjVLSnItWGU2ZllWVkpJSl9LcS1GVjRMZXhMalJtQW0td00xUkY0cVlMeExuRDNRZ1ZFcEFwUkhXSHM2R0pQWFlOUTVYSnpQTzRxd3ZzLWVHV2xoQnhUY3U5OWhvamwtM2JCdGRQMFNPUkxxYWxMN2NQc2d3Z1RLdEZITkJwaE1rZ19reHc?oc=5",
-   "image": "",
-   "published": "2026-12-20T09:40:00Z",
-   "weight": 1
-  },
-  {
-   "id": "9faa680b3d62",
-   "region": "global",
-   "topics": [
-    "models"
-   ],
-   "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial - Nature Medicine",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "AI Weekly",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcjVYRmRBQ3pnVzM5eWptT1laVXhiMndmZFVrLXc1V1NmTjk0ZzE4TGNoNGdtZmhrVVE0UEljTk9jdk9ManN6V0NvREZqNDBQZ25aR3o0UXpTQUVLNW55eGNraXpxdGwtMU5mck1pMnNIRTFpRTNwanIydmg5T1ZYcmFyOGRnWVE4OHNKVEpJal9salVCT19POXpkTHdTMG44b2hUYlg1SEtHeFYx?oc=5",
-   "image": "",
-   "published": "2026-12-20T09:12:01Z",
-   "weight": 1
-  },
-  {
-   "id": "fca24f327ca8",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "AI moving fast, needs measured regulation, not innovation-stifling heavy-handed rules: Zscaler CEO",
-   "titleJa": "AIは急速に進化しており、イノベーションを阻害する厳格な規制ではなく、慎重な規制が必要：Zscaler CEO",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "ET Enterprise AI",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTEc2ZWo3bUVyZk44bDBaeUlPcXJPeW9HWHdVeXA0OEJDUzkzdnZGWFhteWFVOElGS2s4MXhlS0RKYS1fdkRYTFhpWnhPTGI5QTNHRnZoWUVxSElfSXduVUlETHRzTnhmOXA2VTNKTUhJMEhDR0g4cHhNMFVDeXpjR2lpRVdjZWpaVXFQZkFuTURMQnRHYUVCdEN5c1lpMUY0WW9zVmtKb05ZSHhwUi16dzJCSVBnYWY3bVNkSk5oR1pEdkIxU09DQVluWjRGak85a1NDemJ3TWZSLUVMVmZfNGJMdVE5RXhtclFiR2RQYWxnTlZjb2IzbFltbEhKQdIBgwJBVV95cUxONkJxSVNtbXlqWlVWTTZaMlo3bkxveWdRM2UxU0I0bGpDcE0zSkJieDRwZnpEcDB1STNfaUdfQmNoUk1hVkNvM2laV25hUXBudEFJXzhYUDBNenhoNFB1S05pZFlfTHFjOGR1ZlhwVWg0VEtKdjYyck9uZ3JhQXoxWjNkTjdTb1FkR2c4NmI2YnotbmlzdGszSXNkSWoyWFBlQWRJSldyb3RNY2pQSWJaLTVYMUdzRXFUcUhMSWNCSVFNZ2tBYWs0T0xZcHFqSnRrcW9xd0F4RFluV2IweVcyNXRraHhYTVc0ZUJ2cnhsOF9ONlZubnc5VjFYZkZpU202NlBN?oc=5",
-   "image": "",
-   "published": "2026-12-20T09:09:20Z",
-   "weight": 1
-  },
-  {
-   "id": "a4d2b74f75b8",
-   "region": "japan",
-   "topics": [
-    "agents"
-   ],
-   "title": "無料でオープンソースの視覚的UI設計ツール「Onlook」、AIエージェントと連携し実際のアプリをキャンバス上にリアルタイム表示して複数案を比較可能でローカルのフォントやアセットを使ったウェブサイト・ポスター制作にも対応",
-   "titleJa": "無料でオープンソースの視覚的UI設計ツール「Onlook」、AIエージェントと連携し実際のアプリをキャンバス上にリアルタイム表示して複数案を比較可能でローカルのフォントやアセットを使ったウェブサイト・ポスター制作にも対応",
-   "summary": "AIエージェントを使ってアプリの見た目を整える場合、ターミナル上の文字だけでは完成イメージをつかみにくく、微調整や複数案の比較に時間がかかります。そこで契約中のAIエージェントを接続し、実際のアプリがリアルタイムで動作する様子をキャンバス上で確認しながら複数案を比較したり、ローカルのフォントや画像などのアセットを使ってアプリ・ウェブサイト・ポスター・グラフィックなどをデザインしたりできる無料のオープンソース開発ツールが「Onlook」です。",
-   "summaryJa": "AIエージェントを使ってアプリの見た目を整える場合、ターミナル上の文字だけでは完成イメージをつかみにくく、微調整や複数案の比較に時間がかかります。そこで契約中のAIエージェントを接続し、実際のアプリがリアルタイムで動作する様子をキャンバス上で確認しながら複数案を比較したり、ローカルのフォントや画像などのアセットを使ってアプリ・ウェブサイト・ポスター・グラフィックなどをデザインしたりできる無料のオープンソース開発ツールが「Onlook」です。",
-   "lang": "ja",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261220-onlook/",
-   "image": "",
-   "published": "2026-12-20T09:00:00Z",
-   "weight": 1
-  },
-  {
-   "id": "9585783cc799",
-   "region": "japan",
-   "topics": [
-    "policy"
-   ],
-   "title": "中国主導の「世界AI協力機構」が正式運用開始 王毅外相、AIの安全確保へルール作りを呼びかけ",
-   "titleJa": "中国主導の「世界AI協力機構」が正式運用開始 王毅外相、AIの安全確保へルール作りを呼びかけ",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1QmlRc0x1ZXJVS3lBQm9rS241YlZ3alYzTC01ZF9iV2g4RFNWZFk1ZGpGTUV1RzFnVHVnRlRSTXZFQWtBWWxfRjkwM0pVcUt5?oc=5",
-   "image": "",
-   "published": "2026-12-20T08:49:11Z",
-   "weight": 1
-  },
-  {
-   "id": "5b66d37c68a0",
-   "region": "japan",
-   "topics": [
-    "policy",
-    "hardware"
-   ],
-   "title": "米上院が対中AI半導体輸出規制法案を可決：エヌビディアへの影響は？",
-   "titleJa": "米上院が対中AI半導体輸出規制法案を可決：エヌビディアへの影響は？",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "TradingKey",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkFwZzJQZUluUDFXMFNuRTl1a3BycThXS3NaS3VsSDVRQUhtTmZJSkNEd0V1RGF4X1BZbVVhZDZRNXc3WkhaUlRsS0RHemhZczk4aDBuT1U3TjlCbGsyVGhqRnhDM012VHNoTFA2dEtnNkZUMTBhSXZlbkRXWFQwczFoOWhJVGF1MlIzejRXTFFtWWQ0enZUcmZtSXNKSlY0MHAzMWpicVR1QzFhTFFyc2JRY19remlPZkZtTm1heVA?oc=5",
-   "image": "",
-   "published": "2026-12-20T08:48:00Z",
-   "weight": 1
-  },
-  {
-   "id": "4b680ac776a8",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超",
-   "titleJa": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "産経ニュース",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2YlV6VE5MZVlmYWlOMlA3bE9vUnpobUN4NnpVYVZpdlBvN1pGQ1ZvM1luTDlDMEE4ZENIMm9NanhpMGw5T19QWEtJanhYaE1lSVhHQko3RmstdWlmQ2tnRXY3ZkxfU2d3TDJadTR6T0Znemh5WGc?oc=5",
-   "image": "",
-   "published": "2026-12-20T08:26:06Z",
-   "weight": 1
-  },
-  {
-   "id": "e5d8aa4ef041",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超（写真・画像 2/2）",
-   "titleJa": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超（写真・画像 2/2）",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "産経ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORmZOYjNSTG9vZlZvQVhmSEpNWUk0dW1OMDZNOGlxY1ZvT0gzQkdRemlSbGdrXzItVEVDNmJSMDVqZVdUMkFOOThBWFRlN1ZtdXZwWjBEVml1MXhhcEh6LXJlRm9zUnJFcmVxR2xSWnFUNTc4Nmw0RnhJS2NHM3hxdjZQczVId3FiVjZlZXJ4SzFFM3BUcktNNmx3QTFXSFd0YUE?oc=5",
-   "image": "",
-   "published": "2026-12-20T08:26:06Z",
-   "weight": 1
-  },
-  {
-   "id": "1ae9c0e28f86",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "AI Regulation: Zscaler CEO Urges Adaptive, Innovation-Friendly Rules",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Rediff Money",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRl9jdEdBWXlvRFBFVW9lNXJBaTJtSFlsQy1IMkdrMDl5X21DQVU0UGFFYjdoNi1CSzNGT1E4Y3QyM0xEMVl2SFV6Y3VjeWJKazVzU3d1RHZkVW05WGw3WEFYVkFVMGpRcjhiMERxNExtU2VOX0JhRHR2WmRrZGlaUXJGajZrZExERXpLZ3NVRG1TdkxsTlhHelFEVzF6SzJ2MDdvRlR1eVd5NEN5dWN2b0drTzdvbnlOWXfSAb8BQVVfeXFMTjRhS05hcnQxR2FZYWtfS2RDcExtSjgtY3NXWm1wM1MyS2RmQW1OXzU3alNwanRkMURRd1dyaml0VlJ6a0pjdV9TbXhFdWdWVUlYdVQyZmYwVjlfOHIxQzl0TXBRR21tblI2T3NRRkV4djM1OVJZaWRDTU5NWk15bEEzd0RlSDFaY3ZFR0IyeVNUWEIzU0dCc0Uwb21Tb0ZNbFRjN0JoQU5oMnpuWThZYjU0bkdwZXJjQnE3eHJlWnc?oc=5",
-   "image": "",
-   "published": "2026-12-20T08:15:44Z",
-   "weight": 1
-  },
-  {
-   "id": "f6c8d164b434",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "Jay Chaudhry On Why AI Needs 'Shared Responsibility'",
-   "titleJa": "Jay Chaudhry氏が語る、AIに「責任分担」が必要な理由",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Rediff.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNUJhMDl0WTl2bWFxMkVSWFhvdEE0SjdiZEdJeVpRUFVmZVNZZXVjbmo0Y2VwcUVjUVREdTVUa2JPclBIM2d5QUVRWmRYWGF1U2plRHVrVHExOTduRnpKTXdZZ1NIY0pTOU4zaVUtaGt6RFRSZHhRT1BTU3prX3RfSGh0ejNENlFScjBSaFBhdjlVYUVVbDhCTlppODdTRUNEaEtZT3N4OTIxYlXSAa4BQVVfeXFMTkphZmF5SGt5SzQ1WDdhVFdzb2RmS1d5SFhmLXlmOGlpZHRxNklHQ05hQUhac1VVWWE4ZFZMWTNleGZZWWVoQzB4OGh5c1BGRXd4aWd3M3F5cVFHbTlpV0xMemtfYWh2XzhwdlFhWEdZZUFaTk1mLTk2amdfMG5zTmRaakJxckV1Tnl3VktIU3JIY0xkczBGc01Wa3JkWjJ6X2ZXRW1FbWd0X09kQm1B?oc=5",
-   "image": "",
-   "published": "2026-12-20T08:13:12Z",
-   "weight": 1
-  },
-  {
-   "id": "6ae838e2154d",
-   "region": "global",
-   "topics": [
-    "media"
-   ],
-   "title": "Google boosts free AI video quota on Google Vids to 25 clips a month",
-   "titleJa": "GoogleがGoogle Vidsの無料AI動画クォータを月25本に拡大",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Bangkok Post",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPelQybFVaM282cWRpN3ZwN0tRRWdJT09fN0hObXR3d1B5cHoxXzY4dmdLbTlTcVNkdWw4UDB2U0x3UDFaQks1U25VNVMwUURuMnhLSVdGMmdVUUpPMkttRVVmZ2ltRVB4c0l0UkcxeTdfdk5jNFYwTTNNeFJjbzJ2enV3eUczaXFiZ2VlNGZyd210aVZ1SzA2eVVQWDVrUzBCcWZ2eFlKaWpjNlY4eHFiMjZRckE?oc=5",
-   "image": "",
-   "published": "2026-12-20T08:13:00Z",
-   "weight": 1
-  },
-  {
-   "id": "2435c9f115bb",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "The AI policy nobody follows is costing HR more than having none",
-   "titleJa": "誰も守らないAIポリシーは、ポリシーがない場合よりも人事部門にとってコストがかかる",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "The HR Director",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMHF0NjVjLW82SUVKb0V1d0duUElVZmZBeEdCcXktdEljNFhzeW5Ic3NXM25NTF9jckhaNDZJYVVRUjdzVU1HQ3lwM3J4MXMySXlJVWVDOXhodFVaS1loWWMtLXpDaC1WOUxkQjJYT3hobmtuYWpnaV9HbkpTdXZTM1BVZ21FcF93TWZaZGU3dW52UkpLeVgwRWhUTjZabUpoYkJoOURMOA?oc=5",
-   "image": "",
-   "published": "2026-12-20T08:05:48Z",
-   "weight": 1
-  },
-  {
-   "id": "8598ca0870d8",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "OpenAI's New AI Model Can Read Lips And Even Guess Phone Passwords: Report",
-   "titleJa": "OpenAIの新しいAIモデルは口の動きを読み取り、さらには電話のパスワードを推測することも可能：報道",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "NDTV",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXBHNm9kYW9nVng5REdZdTRHWE1PYXdWcVQzbnBaTkpOeHFTb1g0NUJRbmJHVldhdUxyaEd3LVFFb2FEazRseTg5QzVPZUF0X09FbEVkbER5anJ3dmxlNVU3aVpNWlAyOWNsWXhoYWxnQ1NURDk3UTBWcWhUU2poRWQ3VmNMNG5lemM5YWljRTF2bXpNb1cwMFYzTENjOHhwcUQ3Q3ZqZHRhUU9iQkM4TEdMRdIBuwFBVV95cUxNeGtvZUJrVWdzaHhySXU1N2V1UE5wSWRxMS1vUW45UDRBQW5OaWZZRnBGcUVocW1TM2RmYW5ZZ2p6bnZ3ZTlGNG9odU9VbHV0NC1UY1ZLR3NDbDQ3X21hczZmRnh2UUJvakt0WDZJLWhpbl9TcTNqSDF5bXNLaFBXOUhxU29BQ1k4dFhBWl9QV1hPdWxRdld4YkFFelI1ZTI5Uk1uQzcyaEo5SG10MDFrdzBSQXg1STdVYllZ?oc=5",
-   "image": "",
-   "published": "2026-12-20T08:05:36Z",
-   "weight": 1
-  },
-  {
-   "id": "d7d32303cfdd",
-   "region": "japan",
-   "topics": [
-    "research",
-    "hardware",
-    "products"
-   ],
-   "title": "36万円超の折りたたみスマホ「iPhone Duo」の性能はiPhone 18 Proと互角なのか？処理性能・発熱・バッテリー持ちを検証してみた",
-   "titleJa": "36万円超の折りたたみスマホ「iPhone Duo」の性能はiPhone 18 Proと互角なのか？処理性能・発熱・バッテリー持ちを検証してみた",
-   "summary": "Appleの折りたたみ式スマートフォン「iPhone Duo」はiPhone 18 Proと同じSoC「A20 Pro」を搭載しています。しかし同じSoCを搭載していても、筐体の形状や内部の部品配置、放熱設計によって処理性能や発熱に差が生じる可能性があります。また、大小2つのディスプレイを備えるiPhone Duoでは、本体を開いた状態と閉じた状態でバッテリーの持ちがどれほど変わるのかも気になるところ。そこで、各種ベンチマークアプリを使ってiPhone DuoのCPUやGPU、AIの処理性能をiPhone 18 ProおよびiPhone 17 Proと比…",
-   "summaryJa": "Appleの折りたたみ式スマートフォン「iPhone Duo」はiPhone 18 Proと同じSoC「A20 Pro」を搭載しています。しかし同じSoCを搭載していても、筐体の形状や内部の部品配置、放熱設計によって処理性能や発熱に差が生じる可能性があります。また、大小2つのディスプレイを備えるiPhone Duoでは、本体を開いた状態と閉じた状態でバッテリーの持ちがどれほど変わるのかも気になるところ。そこで、各種ベンチマークアプリを使ってiPhone DuoのCPUやGPU、AIの処理性能をiPhone 18 ProおよびiPhone 17 Proと比…",
-   "lang": "ja",
-   "source": "GIGAZINE",
-   "url": "https://gigazine.net/news/20261220-apple-iphone-duo-benchmark/",
-   "image": "",
-   "published": "2026-12-20T08:00:00Z",
-   "weight": 1
-  },
-  {
-   "id": "b94c444920b6",
-   "region": "japan",
-   "topics": [
-    "agents"
-   ],
-   "title": "中国「豆包スマホ」のAI操作が終了 150以上のアプリが拒否、広告ビジネスの壁か",
-   "titleJa": "中国「豆包スマホ」のAI操作が終了 150以上のアプリが拒否、広告ビジネスの壁か",
-   "summary": "中国のバイトダンスは、スマホ「豆包スマホ」の目玉だったAIによるアプリの操作代行を終了した。150以上のアプリが自動操作を拒否した背景から、AIエージェントの利便性とアプリ事業者の利益の両立を考える。",
-   "summaryJa": "中国のバイトダンスは、スマホ「豆包スマホ」の目玉だったAIによるアプリの操作代行を終了した。150以上のアプリが自動操作を拒否した背景から、AIエージェントの利便性とアプリ事業者の利益の両立を考える。",
-   "lang": "ja",
-   "source": "ASCII.jp",
-   "url": "https://ascii.jp/elem/000/004/462/4462556/?rss",
-   "image": "",
-   "published": "2026-12-20T08:00:00Z",
-   "weight": 1
-  },
-  {
-   "id": "5c1229c27189",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "トレカプロ、生成AI活用普及協会（GUGA）に準会員として入会",
-   "titleJa": "トレカプロ、生成AI活用普及協会（GUGA）に準会員として入会",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "朝日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tb0VRMGtNSXBOMV9hajlza0hLeHBDVEt6Wlh6SVZDdW9TRE1wUUI1UVp5azJlSU5TYi1YbmY1ajNVMzgyeWtzT2tnNDVtUll2OUVwcG1wUGVOSGM?oc=5",
-   "image": "",
-   "published": "2026-12-20T07:38:10Z",
-   "weight": 1
-  },
-  {
-   "id": "40350c3d866c",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "検察の取り調べ適正化へ生成AIを導入 不適切な発言を検出",
-   "titleJa": "検察の取り調べ適正化へ生成AIを導入 不適切な発言を検出",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "Howl.link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE45UlpJZkdNUS1pd19MbWl2dDhNRVF4bHJFUzRER3BGcEM5SXp4cDl0MzZBYW9IcTY4aTBB?oc=5",
-   "image": "",
-   "published": "2026-12-20T07:32:06Z",
-   "weight": 1
-  },
-  {
-   "id": "b6415ffd2bf5",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "Timothée Chalamet Pleads for More AI Regulation on SNL",
-   "titleJa": "ティモシー・シャラメがSNLでAI規制の強化を訴える",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Mediaite",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNW1xYUk4NjFINUU1VUVfVFMtcHBoeFRCSm1TVnhic1BzbjA5S0RxaEdndU9pVUN1Umh4U1RrOEtzOTFpYnBHRkdfVW1mSy1UdkVUR3RlbVF6Y2pRTkc5MmJ4MlRYSVRyU2h5SjUwamNRNHN6VGdpdjRkYU1ZYnpiZzRla0M4UTJLSm1TeDZqXzNPRzZGXzBPem5mS3pERDdKV0FRZUV3cUVQVVNjMDdQS28wVW9GRTQ0ZnpfWDVxWFQxOVJtam9XdVdFdUpYZmdYeENwanZmMTVNVzdfMVE5MTFoLXRHU21XT25qWGZMSQ?oc=5",
-   "image": "",
-   "published": "2026-12-20T07:31:00Z",
-   "weight": 1
-  },
-  {
-   "id": "e0393944273e",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "Timothée Chalamet Pleads for More AI Regulation in Dramatic SNL Farewell: ‘I Basically Have No Clue What I’m Talking About, But…’",
-   "titleJa": "ティモシー・シャラメが、感動的なSNLの番組終了時にAI規制の強化を訴える：「正直なところ、何を言っているのか自分でもよくわかりませんが…」",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNVFQM25iSkhUckxCSC1FQ3BXUVZCV3RKNlY2WDNCM1JYRldDRHI0TnlqQTVxRXhPVnRUdFdQYl9pRmczeW5TZ2wtU1J2NkVlY054bE1JQndyS054THp4UzJ2ell1M3p4emVuYWdvNFRfa29URm9uc0xLQ3h0bktYb1dhNjNEb2s3V2g5eDdsTXhWWDJmQXo4R0ZnTGh3SENY?oc=5",
-   "image": "",
-   "published": "2026-12-20T07:31:00Z",
-   "weight": 1
-  },
-  {
-   "id": "36103e5d5f34",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "How to Replace Unusable Frames at the End of a Clip Using AI",
-   "titleJa": "AIを使用してクリップの最後にある使用できないフレームを置き換える方法",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "PW",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYjhYaTQzUUZVSEV5TG1xZTVma3ZwSjBZY19RdnRzbXJiU0ZWRDUyU3Z4MWtmWEJjMmxWdk1qN3pJRmJ2SGkyb0owZkhjQVpuWkp2M0RmandiU0hiS0pvN2JlQlVlZUlNT0xtRFpzWnREWXNDdGFGSWkyRm1EcVhhZEdlcUZLbUxxRnVuZGVTTGJ2cHEzQm9ucg?oc=5",
-   "image": "",
-   "published": "2026-12-20T07:29:42Z",
-   "weight": 1
-  },
-  {
-   "id": "f65610c147ce",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "How to Extend a Too-Short Clip with AI in Premiere Pro (Generative Extend, Step by Step)",
-   "titleJa": "Premiere ProでAIを使って短すぎるクリップを延長する方法（生成拡張、ステップバイステップ）",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "PW",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTXhsTlplbjAxNTFLNFcyTnN4dHA4Q2FpNnpzc09YeFZVZWpmV2UwWmlXNVJtZW1sRTZydW9EbFVpYU9oTV9abTVtbjdTQS1rdUxQQUNuNVc0RzQ5ZF9GU0kzTjNLb3p0UTRHODJzNVdZOW5TS3c3QUk3OXlOTmo2cEkxUWF4RUNSZFJTbkctUmo0WTNyLW9z?oc=5",
-   "image": "",
-   "published": "2026-12-20T07:29:42Z",
-   "weight": 1
-  },
-  {
-   "id": "e3aa572c4911",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "How to Edit a Two-Camera Interview Automatically with AI Multicam SmartSwitch",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "PW",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUGRfM1hMUjFLNTJRcUx0WHVTODVoMFYwclNSRS1BUlJwWllQck1UakFpWmJvWksxazQ5dTEydUMwRy1jYUp4RV9ZU0V5U2dGaDFCSkljLXd3clJ0TURTdDU1V0FDNDg0YVlQLTlKY21KSXVrSGRhU0dzU3l0ZDMyMWxZTEE1YXdKbjZIQkZCNkFiRXpMUzVOeFllRQ?oc=5",
-   "image": "",
-   "published": "2026-12-20T07:29:42Z",
-   "weight": 1
-  },
-  {
-   "id": "13ed68d266f4",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "消費財購入者の21.3%が生成AIを活用、ベビー・キッズ用品で35.5%に カテゴリー戦略総研調査",
-   "titleJa": "消費財購入者の21.3%が生成AIを活用、ベビー・キッズ用品で35.5%に カテゴリー戦略総研調査",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "Media Innovation",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQalhqWnNJdjJKZnNTdV81T2JJVnRCeHZzNUtiQWhnVFpna0pBLUlrNHNZVGZTNUljQndpV21IS3c3cUJHQUU2b3lOWEpRanhibm43d2lyRHRDLVdOLV9XallRNy0wajRpZ1E?oc=5",
-   "image": "",
-   "published": "2026-12-20T07:15:03Z",
-   "weight": 1
-  },
-  {
-   "id": "777dacf08f1d",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "消費財購入者の21.3%が生成AIを活用、ベビー・キッズ用品で35.5%に カテゴリー戦略総研調査 6枚目の写真・画像 - media-innovation.jp",
-   "titleJa": "消費財購入者の21.3%が生成AIを活用、ベビー・キッズ用品で35.5%に カテゴリー戦略総研調査 6枚目の写真・画像 - media-innovation.jp",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "media-innovation.jp",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JT3FkMjlGOEZfZjFPMEV5MGdHOVVxbzdIUG96SnFuSml1QjJDX3VDSVV6ZUtNMUtQdF90UkRzQ24yV2xwdmM5YXRRb2s1SGl2UmN0blJfUjlqd3ZlX0Faa2dxV0d5N2RYcS1OT01KVk1MdUNsQnVN?oc=5",
-   "image": "",
-   "published": "2026-12-20T07:15:03Z",
-   "weight": 1
-  },
-  {
-   "id": "57e2a7987217",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "消費財購入者の21.3%が生成AIを活用、ベビー・キッズ用品で35.5%に カテゴリー戦略総研調査 1枚目の写真・画像 - media-innovation.jp",
-   "titleJa": "消費財購入者の21.3%が生成AIを活用、ベビー・キッズ用品で35.5%に カテゴリー戦略総研調査 1枚目の写真・画像 - media-innovation.jp",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "media-innovation.jp",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44R0lHQVFRSEtFNThaS3lxRDhaVUlxMi1BbVJmWDBJVlh4OElEMjk3aElGOHJXUnA2dzRVSHByRDBaSWJyS0xVSHNZdzhCZkRhZnFsU1RXc1hpbzRiRkpWZllabzN4SHpWR2VRZ2FzYWpvVjVlYV93?oc=5",
-   "image": "",
-   "published": "2026-12-20T07:15:03Z",
-   "weight": 1
-  },
-  {
-   "id": "b669ccdad987",
-   "region": "global",
-   "topics": [
-    "media",
-    "products"
-   ],
-   "title": "ByteDance's Seedance 2.6 Launches to Immediate Partner Backlash as China's AI Video Model Race Shifts to Price and Ecosystem Battles",
-   "titleJa": "ByteDanceのSeedance 2.6がローンチされるやいなやパートナーから反発。中国のAIビデオモデル競争が価格とエコシステムの争いに移行",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02M3RDdENEWVdncnoyR2tUaVpaU0YzckZCMDdrTXlPRDZJQVFVSVNPcURSdHdiZzNydU9PWmhBR011dGdJZ1NsX2ZrRThuMTFuSkJ6R3kwMU5rMGVDckdKTURtUmN1TDBzZ3VvOUtCM3Q0Zmg1b1E?oc=5",
-   "image": "",
-   "published": "2026-12-20T07:05:00Z",
-   "weight": 1
-  },
-  {
-   "id": "b2549f8d4bcf",
-   "region": "japan",
-   "topics": [
-    "media",
-    "business",
-    "products"
-   ],
-   "title": "字節跳動の動画生成モデル「Seedance 2.6」、公開直後に提携先が「決別」表明 中国AI動画モデル競争は価格とエコシステムの攻防へ",
-   "titleJa": "字節跳動の動画生成モデル「Seedance 2.6」、公開直後に提携先が「決別」表明 中国AI動画モデル競争は価格とエコシステムの攻防へ",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "BigGo ファイナンス",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52R2ZkeFRHVnRiUUxoMWpOVmFrV0kwSzE5Qm5RZ0JYYXJxNUtpelZaVTZBa29scm8yTmxwVUR3V2pHSV9McnR3VGVKdjVVNHhrU1kzSUdiMkNFVVVBY0hEUnhsWldnMENqUmpOMnFvN01ma29F?oc=5",
-   "image": "",
-   "published": "2026-12-20T07:05:00Z",
-   "weight": 1
-  },
-  {
-   "id": "04c590413a59",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "個人向け自律型ＡＩ展開拡大 米オープンＡＩ、日本でも",
-   "titleJa": "個人向け自律型ＡＩ展開拡大 米オープンＡＩ、日本でも",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "山陽新聞",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lTkliVWRuVXU3c3hla2hISTRveDF3NGpENnFfT2pBV3RIbEt1eFlyUlJwbGxqMC0tYTBsYXZHMFFOM2hUV3JNMVJReXVHcFVuOVk3aVhiMFNWMmhMR2xBa2QtUQ?oc=5",
-   "image": "",
-   "published": "2026-12-20T06:57:19Z",
-   "weight": 1
-  },
-  {
-   "id": "187eea144083",
-   "region": "japan",
-   "topics": [
-    "products"
-   ],
-   "title": "法人向け「Notebook AI」、社内資料からマインドマップを自動生成する機能をリリース",
-   "titleJa": "法人向け「Notebook AI」、社内資料からマインドマップを自動生成する機能をリリース",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "山陽新聞",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aZl9lcGZIRnp1MXlyaE16Um5CSUJkbG9xYzZ3QUZkX0JLNWJQWWhqUG5OWU5sUnozcmtXZXN0T0c3T2lzUG5nRl83a2JDT1N3dVNMUjZWdEpnbjQ?oc=5",
-   "image": "",
-   "published": "2026-12-20T06:51:30Z",
-   "weight": 1
-  },
-  {
-   "id": "2c79e6a1b684",
-   "region": "global",
-   "topics": [
-    "media"
-   ],
-   "title": "Karnataka BJP’s AI Video Portrays Muslims as Cattle Smugglers and Police in Bad Light",
-   "titleJa": "カルナータカ州BJPのAI動画が、イスラム教徒を牛の密輸業者として、警察を悪者として描く",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Clarion India",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTzJuVnoybzVEQmVCaEVBcTAxM1ZvdzR0RlFRN250ZE1PUC1ZbkpYaVdJcERzSE9heDBBMHNiSHpGbTNqam5nMVgwNWlBZE8zRFVXWkJZdmJZeUlrRkpuR2tJTjg3QWVOWjFPWGM3X2FZd3Y5YzFJUklRTzQ0b09vLW5JOXpoNHdFX2NUSnB1Z1B0QXlsZHdpdk1VcFhqWUp6eFJaOWZ2UE5BVVgtZ2ln?oc=5",
-   "image": "",
-   "published": "2026-12-20T06:47:58Z",
-   "weight": 1
-  },
-  {
-   "id": "375c9da423ae",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "デジ庁、AIの法的責任検討着手 来年6月に取りまとめへ",
-   "titleJa": "デジ庁、AIの法的責任検討着手 来年6月に取りまとめへ",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "北海道新聞デジタル",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWlRKaGctMDI1X2xrZ3BaZzQzUnpfMGNScGk0czNkdzA4SmNEM3BFZ05aS3NTblYtMmtXa05SeHNRZEsyYThaX0FEby1pU0lvdUU1TEd6YmxwaDktdU0tY1JydHEyeENoYk5yWlJZUjlMVFBjamdsdm5IQW1RTlNlTWZMalFEclhi?oc=5",
-   "image": "",
-   "published": "2026-12-20T06:47:53Z",
-   "weight": 1
-  },
-  {
-   "id": "c51e533db760",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "生成AI（人工知能）を活用したシステムのイメージ - 検察の不適切発言をAIで検出 取り調べの検証で新システム導入 - 写真・画像(1/1)",
-   "titleJa": "生成AI（人工知能）を活用したシステムのイメージ - 検察の不適切発言をAIで検出 取り調べの検証で新システム導入 - 写真・画像(1/1)",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "西日本新聞me",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xcGJIeUhRT1RIbm0tZ1ZjYXVyMXQ0clNBZmxweFkzRF9BTmhhMGd4SVEwUkk2U0thZWNETWVXSjdzZ01fZ1lQWFBSQlhDQmlTT2h4RTMxOA?oc=5",
-   "image": "",
-   "published": "2026-12-20T06:25:14Z",
-   "weight": 1
-  },
-  {
-   "id": "8d70e4d1e3f4",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "検察の不適切発言をＡＩで検出",
-   "titleJa": "検察の不適切発言をＡＩで検出",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "カナロコ",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kaUU0YzBxeGhYcDZsUGVmanBEQWZxSXVrb2w0R3FfSFNQTWROVVVfaG9WUVQyX3pWRWYwUGdVdDlsMmxlTjF6WjZ2eDN2RVVhSmpQOVVBY01IaWhqeVFPUkszcTJjZmM?oc=5",
-   "image": "",
-   "published": "2026-12-20T06:10:12Z",
-   "weight": 1
-  },
-  {
-   "id": "74a2594a73a8",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "検察の不適切発言をＡＩで検出 取り調べの検証で新システム導入",
-   "titleJa": "検察の不適切発言をＡＩで検出 取り調べの検証で新システム導入",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "静岡新聞DIGITAL",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmX1IyRFZzMVc0TzdmNzJWWWk1ZmN5cERFaFNuWklsbkJBYWFIVFMySlpoWG1RaG5XSGZmd1NqclNMUm9LM085ZkJ1S3JGQQ?oc=5",
-   "image": "",
-   "published": "2026-12-20T06:10:00Z",
-   "weight": 1
-  },
-  {
-   "id": "63d12bad910d",
-   "region": "japan",
-   "topics": [
-    "agents"
-   ],
-   "title": "学校教育特化型AIエージェント「AI-Bou」、岡山県の高校教育改革先導拠点2校での導入事業に採択",
-   "titleJa": "学校教育特化型AIエージェント「AI-Bou」、岡山県の高校教育改革先導拠点2校での導入事業に採択",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "山陽新聞",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYX0cyel83OC1DWVpjMzM5dTNpT083bndQUzdSNEVzM21QOG9tS0JVNzk5WHlNRDJUTDlXWG1JOE1DV0tWZVZhazNVWktrNHE0cUE?oc=5",
-   "image": "",
-   "published": "2026-12-20T05:57:46Z",
-   "weight": 1
-  },
-  {
-   "id": "b213e087e16e",
-   "region": "global",
-   "topics": [
-    "models",
-    "products"
-   ],
-   "title": "DeepSeek Releases Updated AI Model With Stronger Performance",
-   "titleJa": "DeepSeekがパフォーマンスを強化した最新のAIモデルをリリース",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "خبرگزاری آنا",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZXM0V3c3UVhvdTl5bGoxNnExejdVZC1ibVYxSDUzWnl5dHFqQ0QwZk03bU5qMmdmamFKd0FXNGEtSF92RVJGYklxT1BkemF2b0RaVnNfbVZSMVM4cUsyamxKaFhmN2hISmZlXzhEVldhbDhVNFpBcDE2VnpTMHFwMnBNenVIU2JLSmJ6bXlLMkd0OU0?oc=5",
-   "image": "",
-   "published": "2026-12-20T05:30:01Z",
-   "weight": 1
-  },
-  {
-   "id": "7009ce16cdbf",
-   "region": "japan",
-   "topics": [
-    "products"
-   ],
-   "title": "「エンジニアを、スポットで気軽に頼める社会へ」Sanavia、社内システム・AI活用を最短1か月で形にする「エンスポット」提供開始",
-   "titleJa": "「エンジニアを、スポットで気軽に頼める社会へ」Sanavia、社内システム・AI活用を最短1か月で形にする「エンスポット」提供開始",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "ASCII.jp",
-   "url": "https://ascii.jp/elem/000/004/462/4462597/?rss",
-   "image": "",
-   "published": "2026-12-20T05:18:22Z",
-   "weight": 1
-  },
-  {
-   "id": "56965e480055",
-   "region": "global",
-   "topics": [
-    "models",
-    "products"
-   ],
-   "title": "Q.ANT Unveils NPU Gen 2+: Photonic Fourier Transforms Power Large Language Model",
-   "titleJa": "Q.ANTがNPU Gen 2+を発表：光フーリエ変換が大規模言語モデルを強化",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "TechPowerUp",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONzI3M19wZTNYVHo3bWYwZXRnblZkS2sxYWdQSGdtZzFROGI2dVpGTDE2cFBQT3BNMEJ6Z21wYVBsRkFzLWd5S0hKcEVJeW1tSjRpRjRZR2NKNGRkNHp6cmFKZ21hOWZwUnF4UmpXM1Aza3ljZlA0Y1R0LTVLREFocHFkeEs4UjJBZVFGOExEdHI5dV9BMFdOb2ZrNjY5cFFKUmdQT1I0cHg1Sk5KdkFQanF6LVFfNUY5YUhKRkY0V2FQSDdmUGdZ0gG4AUFVX3lxTE1aRW5NLVlMNGFVdkRUajl0WnVMc3hBTXo5WHNwVW9MUUdXdXVMM0tKUnFWREZUYmNXSmI2T244TzI5NTJsNklRY0Y5SWlPaFpKdjhKb1ZhV0d3UEFDcjhwT0RBcm5vd2VkQ2lfTzNvRFcyNnFrNjJ1LWhsN2FxOVFMcGtSMUpLUFhWc2NTazV6Vmc4c1JSU2pLVS01RnJIVHhPWXpVb01wNzB5bjJ5cUhhS3l5eHlseWw?oc=5",
-   "image": "",
-   "published": "2026-12-20T04:48:59Z",
-   "weight": 1
-  },
-  {
-   "id": "481a02afbe9c",
-   "region": "japan",
-   "topics": [
-    "products"
-   ],
-   "title": "生成AIの導入が進むほど「事例」、情報収集段階では「ツール」。情報ニーズは活用段階で変わる――WEELがアンケート結果を公開",
-   "titleJa": "生成AIの導入が進むほど「事例」、情報収集段階では「ツール」。情報ニーズは活用段階で変わる――WEELがアンケート結果を公開",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "Excite エキサイト",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1neFZSc0F3bGgzUWprOERTMGNVcFBTX0Fob0d3VTREQ0ZBRWQ5clNuMkpzLU5TNmZ0VTNiUm1MbEFvMXh3ZFROcEExblpUZ242bnd2OHVHSUY2R241T3pPeFVva1NlMklRbF9RMWNmZDJ6SGc?oc=5",
-   "image": "",
-   "published": "2026-12-20T04:10:00Z",
-   "weight": 1
-  },
-  {
-   "id": "c2b8ba4cbc0c",
-   "region": "global",
-   "topics": [
-    "models",
-    "products"
-   ],
-   "title": "Google Launches Gemini Helium, A Faster, Cheaper AI Model That Escalates Price War With OpenAI And Anthropic",
-   "titleJa": "Googleがより高速で低コストのAIモデル「Gemini Helium」をリリース。OpenAIやAnthropicとの価格競争が激化",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "International Business Times Australia",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NWDVpYm9MTkRPM1JEOXZOcmI4eFAtZmF2RU02UXZCU0Y4TzFKTkVUUVg3RlJZMElXakJvTjdGYzJRYU1JbS1ueEpIZTNFYmhDTlc2SkszQk9qQnlmMW0tdTh1ZDB6RTk2ZHhTd0hpMHpyQnhlX2xLQnlwNElNZw?oc=5",
-   "image": "",
-   "published": "2026-12-20T04:08:44Z",
-   "weight": 1
-  },
-  {
-   "id": "1a73e968f710",
-   "region": "japan",
-   "topics": [
-    "products"
-   ],
-   "title": "「Phosphene」、Macで音声付きAI動画・楽曲・画像を生成 [APP SPOT]",
-   "titleJa": "「Phosphene」、Macで音声付きAI動画・楽曲・画像を生成 [APP SPOT]",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "PRONEWS",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhbllmOXFBeGVVNTVQMW5vZ190dWZOOUtubm1IMG1NeW92SG5KU1NIcE1pSGRfZU1pcHNRT3Juc2xQWEhwOUFMSkViaWE5eDRtSTdoSWRNNU85bFdsdGRWZQ?oc=5",
-   "image": "",
-   "published": "2026-12-20T03:54:11Z",
-   "weight": 1
-  },
-  {
-   "id": "26ff80760822",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "Anthropic delays next AI model and calls for speed limits",
-   "titleJa": "Anthropicが次のAIモデルを延期し、速度制限を求める",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "ABC15 Arizona",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPczVBYWhyaVlHU0c4TFh4aU1JTXJtM2hJNER0S01GU25BaVJ0azYxZl81WlRFRkx2RFU0d0JNNy1tSkVvUVg3NXZOVi1PcUNsYTlUaFIwLVhBUUF0bVJRbnBsVW0tOTZIYmlvSURJalNVb3ctcVFRU05Zb21LRFhVZnpZVE5Ec1JsRVQyTEFET2F5Ui14c2ZJ?oc=5",
-   "image": "",
-   "published": "2026-12-20T03:53:33Z",
-   "weight": 1
-  },
-  {
-   "id": "66607a790787",
-   "region": "global",
-   "topics": [
-    "models"
-   ],
-   "title": "Google announces Gemini 4 flagship AI model after months of delays",
-   "titleJa": "Googleが数か月の遅延を経て、フラッグシップAIモデル「Gemini 4」を発表",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUs2Q2JnR3E0NUQxRmVnSGxNUXh1UnNVTExaQ085Y1dxNml3Q2JBN0ZocDNQZkRYZkFJc09hTzAxYWVSQ3FEWTRDdE5Md0xkaE5aeDYtTWJ2enNWVWtoRXEtNGsxbFlPSnlJWDQzcUE4dUlKRDJfdlJpYTJ1eXFOWGpxSkZINm1hNUtQUTBYZGl2OVFROE93?oc=5",
-   "image": "",
-   "published": "2026-12-20T03:50:02Z",
-   "weight": 1
-  },
-  {
-   "id": "6fc81f52d002",
-   "region": "japan",
-   "topics": [
-    "products"
-   ],
-   "title": "OpenAI、ChatGPTの回答を図解や操作画面に変える「Intelligent UI」の仕組みを公開",
-   "titleJa": "OpenAI、ChatGPTの回答を図解や操作画面に変える「Intelligent UI」の仕組みを公開",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2LUNYRlRmZjE3QmpuMkNCT0Y1T0x5TGhscHAzSkU4YlFnWGVCaXg4bThCSEdvdUFSSEVvOHlLN1dDR0dTV1M1RnlfdElid25qZ1Bj?oc=5",
-   "image": "",
-   "published": "2026-12-20T03:44:00Z",
-   "weight": 1
-  },
-  {
-   "id": "b6035fa90a4b",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "〝服を脱がすアプリ〟なぜAI画像の「印」は性的ディープフェイクの被害者を守れないのか（尾藤克之） - エキスパート",
-   "titleJa": "〝服を脱がすアプリ〟なぜAI画像の「印」は性的ディープフェイクの被害者を守れないのか（尾藤克之） - エキスパート",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRkV5ekgydW11aHItakNwZXZzZGh4bzNGVDdMMXhSalBxUTVsN3F1ZjcwNFZwZ0JMeUtheXN6WHMtbWEzTk9MWTRVeEFVR3g1RWxsLXFBYWJiRElKaEhKMnY1SUlBbHI4WUo1aURycFRiVmU3V2JlVlc4dzh5blN3bHE3dGVZZUZ3?oc=5",
-   "image": "",
-   "published": "2026-12-20T03:39:45Z",
-   "weight": 1
-  },
-  {
-   "id": "8d26a361b03c",
-   "region": "japan",
-   "topics": [
-    "policy"
-   ],
-   "title": "民主党が議会両院を奪還、米国のAI規制は転換へ：大手テック企業の自主規制時代の終焉",
-   "titleJa": "民主党が議会両院を奪還、米国のAI規制は転換へ：大手テック企業の自主規制時代の終焉",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "BigGo ファイナンス",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kTE5Va3RrYTkxVU5oSld4U2NQZjU4aWhhSW1sa2s1cDd1Q09SNVJVTEZlSERVRzhKRDhta09aVnBwNWMzMjhpWGNwNkExQ2I4empxMzNOb1V6UTR2OTJ1ZGIwajVTeGZUNkEtMTRRcHVyczFV?oc=5",
-   "image": "",
-   "published": "2026-12-20T03:35:00Z",
-   "weight": 1
-  },
-  {
-   "id": "c8bc9e912ab3",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "Democrats Retake Congress, US AI Regulation Shifts: The End of Big Tech's Self-Regulation Era",
-   "titleJa": "民主党が議会を奪還、米国のAI規制が変化：ビッグテックの自己規制時代の終わり",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84M2FyaHVrMlJ1aC1SLUpONl96TVp3eVM0Q2gxNTU4dGhpS21IVWhhUDZjbUpGS1pPbXBEQlBZcDB4Q1RCUkZBTGdRa0E3eHJfODhOU3JfM3hjN1ZtT19xSDNBTzItb2Q3bHpERGhpTjhMWUlROGc?oc=5",
-   "image": "",
-   "published": "2026-12-20T03:35:00Z",
-   "weight": 1
-  },
-  {
-   "id": "4abe8b6aad1d",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "Goldman Sachs says few hedge funds have used generative AI to improve returns",
-   "titleJa": "ゴールドマン・サックスによると、リターンを改善するために生成AIを使用したヘッジファンドは少ないとのことです。",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZEo4U29PTFRzWDJ1eFpGakIxNDJEUkdDbVc4SnRyQVJBT3B5dndSNS11LV9VYi0xd1JPenFXTGdPQXhJVGpXNE1aQjNHOGhTeEY1WFoyMkRYd3UwZ2xFaVlTaU1OZUQ3dXB1c1VSRml3Y2NDVGhCZEJxazlFdFdfaA?oc=5",
-   "image": "",
-   "published": "2026-12-20T03:33:32Z",
-   "weight": 1
-  },
-  {
-   "id": "7d229566153c",
-   "region": "japan",
-   "topics": [
-    "media",
-    "products"
-   ],
-   "title": "【今週のAIツール・ニュース総まとめ】Metaの動画・画像生成AIモデルとMuseの新機能/動画生成AI「Kling 4.5 Preview、PixVerse V7、Seedance 2.6」",
-   "titleJa": "【今週のAIツール・ニュース総まとめ】Metaの動画・画像生成AIモデルとMuseの新機能/動画生成AI「Kling 4.5 Preview、PixVerse V7、Seedance 2.6」",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "ライブドアニュース",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jQmxpeHhGcDdYcHdXUDdIaDVaM2E4bmJPTVBUMU5wWTBVS2lUYmpIUWIzMlNjb0pGdkJXNzd4OU5vRS1za3MyQ3laeUdtb001OXNBeW5YRGhLdUVXMUlZQjFBNkxxcGROb3lPdGRZV3dQaThaNVdKMXFn?oc=5",
-   "image": "",
-   "published": "2026-12-20T03:14:53Z",
-   "weight": 1
-  },
-  {
-   "id": "bd49064151b8",
-   "region": "global",
-   "topics": [
-    "media"
-   ],
-   "title": "“How I Wish I Could Still Put You on the Line”: Kim Mulkey Has a Cheeky Reply to Flau’jae Johnson’s Hilarious AI Video of Her",
-   "titleJa": "「まだあなたをコートに出場させられたらどんなに良かったか」：キム・マルキー監督が、フロージャ・ジョンソン選手が作成した彼女のユーモラスなAI動画に大胆なコメント",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "EssentiallySports",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQSkNuOXRuUXExaUpIVjk0R3NFc3ZWNVpoZ0xwQm50YkNCTXBLbzJLNDJVLXNleUxNY3J5cnJadmxHMVJRWThmVl9zQzR5R0E5NFh1aER0cHlOZjRzOEZEdWVBVktSVWpkNF9taVFpaVZKLXZ4VTN0aGFkbUo3U2lFc3VPRWxwRGYyOTJCMG9TNnBEcjNWVWMzV1VlOXlteGF4MXdhUURKdEoyN05jRjFsdFRYdEFBRjVUaUpCMm16Tmk5eGZzeURETE5sbThVZy0zNmJDWFk3QXRHaVdOVWlPRE9vcGJkWXYweUwyYWFIZzdiWFJSN2JJSXVpZXFfdElORzdyenpQYjVQQVJENEo2Z3BmWQ?oc=5",
-   "image": "",
-   "published": "2026-12-20T03:12:00Z",
-   "weight": 1
-  },
-  {
-   "id": "d747cf611477",
-   "region": "global",
-   "topics": [
-    "media",
-    "products"
-   ],
-   "title": "JiMeng Launches Seedance 2.6, ByteDance's Video AI Reclaims Global Leadership",
-   "titleJa": "",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "KuCoin",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUVMMDBwUWlYT1dJcFVwSG5zZF8zb0dhYTdHNE5FN3dtNW4zT2dTS0lQZlJiRHVkNEZ0Ny1WQ2VJSTZxcXI0WlNRd1c1Rl9jZXQ2SlpGU0s5bjlPVzZkZVJObGI4LU1fTkNKV2RsZ19rVXdFelBldHV6VXdDNllUWEZwZkVwbWN3aXg0ckZ2VHZFMkkwdnEwM2NkV1UzR0k3cl9YeER4VXc5UUgyZHdN?oc=5",
-   "image": "",
-   "published": "2026-12-20T03:03:54Z",
-   "weight": 1
-  },
-  {
-   "id": "c5b61047f22c",
-   "region": "japan",
-   "topics": [
-    "agents",
-    "policy"
-   ],
-   "title": "韓国、国産AIを全国民に無料開放 アプリ不要、電話をかけるだけでも使える",
-   "titleJa": "韓国、国産AIを全国民に無料開放 アプリ不要、電話をかけるだけでも使える",
-   "summary": "韓国政府は国産AIエージェントを無料で使える「AI for All」を開始した。電話やSMS、テレビ、カカオトークから利用でき、スマホの操作に不慣れな人にもAIの恩恵を広げる取り組みとして注目される。",
-   "summaryJa": "韓国政府は国産AIエージェントを無料で使える「AI for All」を開始した。電話やSMS、テレビ、カカオトークから利用でき、スマホの操作に不慣れな人にもAIの恩恵を広げる取り組みとして注目される。",
-   "lang": "ja",
-   "source": "ASCII.jp",
-   "url": "https://ascii.jp/elem/000/004/462/4462555/?rss",
-   "image": "",
-   "published": "2026-12-20T03:00:00Z",
-   "weight": 1
-  },
-  {
-   "id": "b28d213aba04",
-   "region": "japan",
-   "topics": [
-    "products"
-   ],
-   "title": "言葉で指示しなくても使える生成AI。音楽生成AI「Suno」の新機能とは",
-   "titleJa": "言葉で指示しなくても使える生成AI。音楽生成AI「Suno」の新機能とは",
-   "summary": "音楽生成AI「Suno」に、プロンプト不要の新機能「Spin」が登場。曲を聴きながら楽器やテンポ、ボーカルなどを選ぶと、次の曲に反映される。音楽の知識がなくても、自分好みの曲づくりを楽しめそうだ。",
-   "summaryJa": "音楽生成AI「Suno」に、プロンプト不要の新機能「Spin」が登場。曲を聴きながら楽器やテンポ、ボーカルなどを選ぶと、次の曲に反映される。音楽の知識がなくても、自分好みの曲づくりを楽しめそうだ。",
-   "lang": "ja",
-   "source": "ASCII.jp",
-   "url": "https://ascii.jp/elem/000/004/462/4462552/?rss",
-   "image": "",
-   "published": "2026-12-20T03:00:00Z",
-   "weight": 1
-  },
-  {
-   "id": "efd562fd9b9e",
-   "region": "japan",
-   "topics": [
-    "products"
-   ],
-   "title": "言葉で指示しなくても使える生成AI。音楽生成AI「Suno」の新機能とは（アスキー）",
-   "titleJa": "言葉で指示しなくても使える生成AI。音楽生成AI「Suno」の新機能とは（アスキー）",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vNFRpQjBNeVIzcy1XWGNucFZIOFl1RUEtQkhHNEtpZ3o3LUlyM2Mxc080SlVQSVdJZlpQZWpWNU1QYUZtUlA3NFFkRUlBWVhXNWo2REFkRXM1YXlZWVUtcXluNDBPNGRPQ1pETVVXS29SVGI5bm14QjVndzRGc2c?oc=5",
-   "image": "",
-   "published": "2026-12-20T03:00:00Z",
-   "weight": 1
-  },
-  {
-   "id": "55e57700dcb7",
-   "region": "japan",
-   "topics": [
-    "general"
-   ],
-   "title": "AIで月収100万円を目指すなら、まず「月3000円課金して質問を」…けいすけ氏が初心者に勧める、献立相談から始める練習法",
-   "titleJa": "AIで月収100万円を目指すなら、まず「月3000円課金して質問を」…けいすけ氏が初心者に勧める、献立相談から始める練習法",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "みんかぶ（マガジン）",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92NXVtU3hDVTVpWXZla3NURzJMY2ltdWozYllES3dia0ZjU1FadUppVXJnMmRmS1JCcU9xSkQ0V1gwQmJ3U0J5X3ptbw?oc=5",
-   "image": "",
-   "published": "2026-12-20T03:00:00Z",
-   "weight": 1
-  },
-  {
-   "id": "6b6d1875ca8e",
-   "region": "japan",
-   "topics": [
-    "products"
-   ],
-   "title": "ロジザード、ＡＩ・次世代物流の用語問題集を無料公開 - https://kabu-ir.com/",
-   "titleJa": "ロジザード、ＡＩ・次世代物流の用語問題集を無料公開 - https://kabu-ir.com/",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "ja",
-   "source": "https://kabu-ir.com/",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zczNKYzRTdktXc1JHM0d6c1o2aU1TRmJ2cGhiZF85dDRrMkFIM0JZYzFMNWJOVGdnc2o4ZnhMVi1lWEJwc1JBZjg0TVEzUkptQmhGTg?oc=5",
-   "image": "",
-   "published": "2026-12-20T03:00:00Z",
-   "weight": 1
-  },
-  {
-   "id": "f4e9efd77b68",
-   "region": "global",
-   "topics": [
-    "policy"
-   ],
-   "title": "In 2027, the two parties will join forces to tighten AI regulation.",
-   "titleJa": "2027年、両当事者はAI規制を強化するために協力します。",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "富途牛牛",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNDhLTUc5UDBIcDZHZkJSWFRLMHFXbEk0YV9RVjRPVENiZ3RsZkNmanRGM1hEd2NJV0xwNGpTRXhqOWdnUXRRVVJHdWZ4a2FmS2xyN0ttTFJkZF9jeDhpQk5WdmhONkNNQ1oyWmJXVHBQYlhjNWlQWDU5OFdyMC1BYWd0NUJyRW44MC1YeEZEdENLa0xzMU5zdnBn?oc=5",
-   "image": "",
-   "published": "2026-12-20T02:38:20Z",
-   "weight": 1
-  },
-  {
-   "id": "e2b109e5391b",
-   "region": "global",
-   "topics": [
-    "media",
-    "business",
-    "products"
-   ],
-   "title": "16-year-old US student builds AI video app overnight, generates nearly $23,000 in sales in one day",
-   "titleJa": "16歳の米国人学生が一夜にしてAIビデオアプリを開発し、1日で約2万3,000ドルの売上を達成",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "VnExpress International",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOLW1KUzFreksyZ0ZRVGJDTno1c2g5RVRYUWlnUU1lOXRBdGNrUmZIVWUtS0ZaM3F2eWJwXzRTd0tEQVRwZDhuNUx1MkdvWkNEY3phaHdkM2dzeTBQbWhGSTRLMGJyanh1SHRTV196TVd5QkNDMGFOa2pfUGRNaXU0WWxLVVdUQTlBLUZScXFUVWdpemx0MnM2UUNoNEpGUUF4c0FNTFJ2dkNORWJndlFfMkI0NXpHZ2lKMHFsN09tY3NBTHRDTENLelUwVW5PS1V0ZjhnNkNxdHJNTmV2RUwzcE15WF9CSHNpbEVNU0J3?oc=5",
-   "image": "",
-   "published": "2026-12-20T02:33:04Z",
-   "weight": 1
-  },
-  {
-   "id": "6a265466f907",
-   "region": "global",
-   "topics": [
-    "general"
-   ],
-   "title": "OMC | Connecting Businesses Through Generative AI",
-   "titleJa": "OMC | 生成AIで企業をつなぐ",
-   "summary": "",
-   "summaryJa": "",
-   "lang": "en",
-   "source": "World Trade Organization",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYa25lLUtGakowcnd6V3g3RHZHT3VycTVrUXF2ZnJpTTBqTlJrb1k4VXZtMWlmdjVsLUMtUkYxMUhHTF9wUGZMX1VJLWtnX1Rta0VnMWF1ZmFSNVhTczEzcHdkVGhMTHNFaGRfdXRGQU4?oc=5",
-   "image": "",
-   "published": "2026-12-20T02:29:13Z",
    "weight": 1
   }
  ]
